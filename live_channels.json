@@ -77,6 +77,13 @@
     "alive": true
   },
   {
+    "name": "ATV (Turkiye) (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"ATV.tr@SD\" tvg-logo=\"https://i.imgur.com/HyVUwFC.png\" group-title=\"General\",ATV (Turkiye) (1080p)",
+    "opts": [],
+    "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+    "alive": true
+  },
+  {
     "name": "ATV Alanya (1080p)",
     "extinf": "#EXTINF:-1 tvg-id=\"ATVAlanya.tr@SD\" tvg-logo=\"https://i.imgur.com/bUwarR0.png\" group-title=\"General\",ATV Alanya (1080p)",
     "opts": [],
@@ -553,6 +560,13 @@
     "alive": true
   },
   {
+    "name": "NOW (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"NOW.tr@SD\" tvg-logo=\"https://i.imgur.com/5EYjWK7.png\" group-title=\"Entertainment\",NOW (720p)",
+    "opts": [],
+    "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+    "alive": true
+  },
+  {
     "name": "NTV (Turkiye) (1080p)",
     "extinf": "#EXTINF:-1 tvg-id=\"NTV.tr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png\" group-title=\"General\",NTV (Turkiye) (1080p)",
     "opts": [],
@@ -730,13 +744,6 @@
     "alive": true
   },
   {
-    "name": "Tele 1 (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"Tele1.tr@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png\" group-title=\"Undefined\",Tele 1 (1080p)",
-    "opts": [],
-    "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
-    "alive": true
-  },
-  {
     "name": "Tempo TV (720p)",
     "extinf": "#EXTINF:-1 tvg-id=\"TempoTV.tr@SD\" tvg-logo=\"https://i.imgur.com/tZpx32y.png\" group-title=\"Undefined\",Tempo TV (720p)",
     "opts": [],
@@ -776,13 +783,6 @@
     "extinf": "#EXTINF:-1 tvg-id=\"TonTV.tr@SD\" tvg-logo=\"https://i.imgur.com/f0Soeob.png\" group-title=\"Undefined\",Ton TV (720p) [Not 24/7]",
     "opts": [],
     "url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
-    "alive": true
-  },
-  {
-    "name": "TRT 1 (1440p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"TRT1.tr@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png\" group-title=\"Undefined\",TRT 1 (1440p)",
-    "opts": [],
-    "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
     "alive": true
   },
   {
@@ -974,13 +974,6 @@
     "extinf": "#EXTINF:-1 tvg-id=\"MekameleenTV.tr@SD\" tvg-logo=\"https://i.imgur.com/q7iVchl.png\" group-title=\"News\",Mekameleen TV (1080p)",
     "opts": [],
     "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
-    "alive": true
-  },
-  {
-    "name": "NOW (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"NOW.tr@SD\" tvg-logo=\"https://i.imgur.com/5EYjWK7.png\" group-title=\"Entertainment\",NOW (720p)",
-    "opts": [],
-    "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
     "alive": true
   },
   {
@@ -1623,13 +1616,6 @@
     "alive": true
   },
   {
-    "name": "TRT 1",
-    "extinf": "#EXTINF:3228,TRT 1",
-    "opts": [],
-    "url": "https://tv-trt1.medya.trt.com.tr/master_720.m3u8",
-    "alive": true
-  },
-  {
     "name": "EURO D HD SS",
     "extinf": "#EXTINF:60,EURO D HD SS",
     "opts": [],
@@ -2127,13 +2113,6 @@
     "alive": true
   },
   {
-    "name": "TRT1",
-    "extinf": "#EXTINF:-1 Yedek=\"https://tv-trt1.medya.trt.com.tr/master_1440.m3u8\" Yedek2=\"http://176.65.146.171:9981/stream/channelid/602861748?profile=htsp\" Yedek3=\"https://tv-trt1.medya.trt.com.tr/master_1080.m3u8\" Yedek4=\"http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/2293/index.m3u8\" Yedek5=\"http://89.187.191.41/TRT-1-HD-TR/video.m3u8\" Yedek6=\"https://trt.daioncdn.net/trt-1/master_1080p.m3u8?app=web\" Yedek7=\"https://tv-trt1.medya.trt.com.tr/master_1440.m3u8\" Yedek8=\"https://vavoo.ahkm.workers.dev/?ID=2346924541a665ce2b020a\" Yedek9=\"http://87.246.54.249:8080/TRT1/index.m3u8\" tvg-id=\"TRT1 HD.tr\" Yedek10=\"https://helga.iptv2022.com/sh/trt_1/tracks-v4a1/mono.m3u8?filter.tracks=a1v1v2v3v4\" Yedek11=\"https://vavoo.to/vavoo-iptv/play/2346924541149e465206c7\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/6/6c/TRT_1_logo_%282012-2021%29.png\" group-title=\"ULUSAL\",TRT1",
-    "opts": [],
-    "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-    "alive": true
-  },
-  {
     "name": "KANAL D",
     "extinf": "#EXTINF:-1 Yedek=\"http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8\" Yedek2=\"http://89.187.191.41/Kanal-D-HD-TR/video.m3u8\" Yedek3=\"https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8\" Yedek4=\"http://176.65.146.171:9981/stream/channelid/23410162?profile=htsp\" Yedek5=\"http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/2326/index.m3u8\" Yedek6=\"https://vavoo.ahkm.workers.dev/?ID=1130441933d454b324b033\" Yedek7=\"http://95.174.71.114/TR-KANAL-D/index.m3u8\" tvg-id=\"KANAL D HD.tr\" tvg-logo=\"https://i.ibb.co/hf2mSz5/kanal-d.png\" group-title=\"ULUSAL\",KANAL D",
     "opts": [],
@@ -2334,13 +2313,6 @@
     "extinf": "#EXTINF:-1 tvg-id=\"AraxTV.ir@SD\" tvg-logo=\"\" group-title=\"Undefined\",Arax TV",
     "opts": [],
     "url": "https://araxhls.wns.live/hls/stream.m3u8",
-    "alive": true
-  },
-  {
-    "name": "Arko TV",
-    "extinf": "#EXTINF:-1 tvg-id=\"ArkoTV.ir@SD\" tvg-logo=\"\" group-title=\"Undefined\",Arko TV",
-    "opts": [],
-    "url": "https://arkhls.wns.live/hls/stream.m3u8",
     "alive": true
   },
   {
@@ -2785,13 +2757,6 @@
     "alive": true
   },
   {
-    "name": "Meta Film TV",
-    "extinf": "#EXTINF:-1 tvg-id=\"MetaFilmTV.ir@SD\" tvg-logo=\"\" group-title=\"Movies\",Meta Film TV",
-    "opts": [],
-    "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
-    "alive": true
-  },
-  {
     "name": "Mihan TV (1080p)",
     "extinf": "#EXTINF:-1 tvg-id=\"MihanTV.ir@SD\" tvg-logo=\"https://i.imgur.com/XEMsM7w.png\" group-title=\"News\",Mihan TV (1080p)",
     "opts": [],
@@ -2988,13 +2953,6 @@
     "alive": true
   },
   {
-    "name": "Persiana Medical",
-    "extinf": "#EXTINF:-1 tvg-id=\"PersianaMedical.fr@SD\" tvg-logo=\"\" group-title=\"Education\",Persiana Medical",
-    "opts": [],
-    "url": "https://phd2hls.persiana.live/hls/stream.m3u8",
-    "alive": true
-  },
-  {
     "name": "Persiana Nostalgia",
     "extinf": "#EXTINF:-1 tvg-id=\"PersianaNostalgia.fr@SD\" tvg-logo=\"https://i.imgur.com/SWO9CKA.png\" group-title=\"Classic;Music\",Persiana Nostalgia",
     "opts": [],
@@ -3016,24 +2974,10 @@
     "alive": true
   },
   {
-    "name": "Persiana Travel",
-    "extinf": "#EXTINF:-1 tvg-id=\"PersianaTravel.fr@SD\" tvg-logo=\"\" group-title=\"Documentary\",Persiana Travel",
-    "opts": [],
-    "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
-    "alive": true
-  },
-  {
     "name": "Persiana Vibe",
     "extinf": "#EXTINF:-1 tvg-id=\"PersianaVibe.fr@HD\" tvg-logo=\"\" group-title=\"Music\",Persiana Vibe",
     "opts": [],
     "url": "https://raphls.persiana.live/hls/stream.m3u8",
-    "alive": true
-  },
-  {
-    "name": "PMC",
-    "extinf": "#EXTINF:-1 tvg-id=\"PMC.ae@SD\" tvg-logo=\"https://i.imgur.com/AbrHI7K.png\" group-title=\"Music\",PMC",
-    "opts": [],
-    "url": "https://pmchls.wns.live/hls/stream.m3u8",
     "alive": true
   },
   {
@@ -3174,13 +3118,6 @@
     "extinf": "#EXTINF:-1 tvg-id=\"SL2.ir@SD\" tvg-logo=\"https://i.imgur.com/BVuUx5R.jpg\" group-title=\"Movies\",SL 2",
     "opts": [],
     "url": "https://sltwohls.wns.live/hls/stream.m3u8",
-    "alive": true
-  },
-  {
-    "name": "T2 TV",
-    "extinf": "#EXTINF:-1 tvg-id=\"T2TV.ir@SD\" tvg-logo=\"https://i.imgur.com/Wu8MBb7.png\" group-title=\"Music\",T2 TV",
-    "opts": [],
-    "url": "https://t2hls.wns.live/hls/stream.m3u8",
     "alive": true
   },
   {
@@ -3492,13 +3429,6 @@
     "alive": true
   },
   {
-    "name": "TRT 1",
-    "extinf": "#EXTINF:-1 tvg-name=\"TRT 1\" tvg-logo=\"https://i.imgur.com/j786OLG.png\" tvg-id=\"TRT1.tr\" tvg-chno=\"1\" tvg-country=\"TR\" group-title=\"Turkey\",TRT 1",
-    "opts": [],
-    "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-    "alive": true
-  },
-  {
     "name": "TRT Çocuk",
     "extinf": "#EXTINF:-1 tvg-name=\"TRT Çocuk\" tvg-logo=\"https://i.imgur.com/QLFmD6d.png\" tvg-id=\"TRTCocuk.tr\" tvg-chno=\"6\" tvg-country=\"TR\" group-title=\"Turkey\",TRT Çocuk",
     "opts": [],
@@ -3692,13 +3622,6 @@
     "extinf": "#EXTINF:-1 tvg-name=\"Press TV French\" tvg-logo=\"https://i.imgur.com/X3YP2Gg.png\" tvg-id=\"PressTVFrench.ir\" tvg-chno=\"14\" tvg-country=\"IR\" group-title=\"Iran\",Press TV French",
     "opts": [],
     "url": "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
-    "alive": true
-  },
-  {
-    "name": "TRT1 HD",
-    "extinf": "#EXTINF:-1 tvg-id=\"TRT1.tr\" tvg-name=\"TRT 1\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/ei_1787343615613-removebg-preview.png\" group-title=\"TURKSAT 6A\", TRT1 HD",
-    "opts": [],
-    "url": "https://tv-trt1.medya.trt.com.tr/master_1440.m3u8",
     "alive": true
   },
   {
@@ -4193,13 +4116,6 @@
     "extinf": "#EXTINF:-1 tvg-id=\"QazSport.kz\" tvg-logo=\"https://i.imgur.com/UDJ0P5Q.png\" group-title=\"İdman\",QazSport (480p)",
     "opts": [],
     "url": "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8",
-    "alive": true
-  },
-  {
-    "name": "TVP Sport (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"TVPSport.pl\" tvg-logo=\"https://i.imgur.com/JUZDOCO.png\" group-title=\"İdman\",TVP Sport (1080p)",
-    "opts": [],
-    "url": "https://tvpi.travny.workers.dev/tvpsport.m3u8",
     "alive": true
   },
   {
