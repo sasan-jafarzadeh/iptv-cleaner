@@ -18,7 +18,21 @@ PLAYLIST_URLS = [
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",  # Free-TV: منتخب رسمی ترکیه (16 کانال)
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iran.m3u8",    # Free-TV: منتخب ایران (26 کانال)
     "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",         # لیست به‌روز ترکی با لینک‌های فعلی ercdn و TRT (45 کانال)
-    "https://raw.githubusercontent.com/hesenrustamli/az-iptv/main/playlist.m3u"              # لیست ترکی خودت روی کلودفلر ورکر (249 کانال)
+    "https://raw.githubusercontent.com/hesenrustamli/az-iptv/main/playlist.m3u",  # پروژه مشابه خودت: آپدیت روزانه + چک سلامت؛ ترکی و آذری (108 کانال)
+    # ---- منابع جدید (2026-12-01، همه زنده چک شده‌اند) ----
+    # ایران:
+    "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/final.m3u",  # Persiana: IRIB 1/2/3/4، Varzesh، استانی، Persiana، GEM/MBC Persia (188 کانال)
+    "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/irib.m3u",   # فقط IRIB، شامل West Azerbaijan TV (58 کانال)
+    "https://dearbulut.github.io/iptv/playlists/country/ir.m3u",                   # لیست ایران با چک سلامت (119 کانال)
+    "https://dearbulut.github.io/iptv/playlists/language/fas.m3u",               # فارسی — بهترین برای کانال‌های فارسی خارج از ایران (205 کانال)
+    "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/languages/fa.m3u",  # فارسی، فقط کانال‌های تأییدشده (79 کانال)
+    "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/countries/ir.m3u",   # ایران، فقط کانال‌های تأییدشده — IRIB ندارد (29 کانال)
+    # ترکیه:
+    "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",  # ترکی، آپدیت روزانه (441 کانال)
+    "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u",   # ۵۰ کانال برتر ترکیه (49 کانال)
+    "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",                    # ترکی، TRT، NOW، TV8 و محلی‌ها (453 کانال)
+    "https://dearbulut.github.io/iptv/playlists/country/tr.m3u",                            # لیست ترکیه با چک سلامت (203 کانال)
+    "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/countries/tr.m3u"   # ترکیه، فقط کانال‌های تأییدشده (99 کانال)
 ]
 
 HEADERS = {
