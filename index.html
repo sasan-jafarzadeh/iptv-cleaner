@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>تلویزیون ساسان</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/dashjs@latest/dist/dash.all.min.js"></script>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --text:#f1f5f9; --dim:#94a3b8; --acc:#2563eb; --gold:#c89b3c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system, "Segoe UI", Tahoma, sans-serif; }
+  header { position:sticky; top:0; z-index:10; background:var(--bg); padding:12px 14px 8px; border-bottom:1px solid #263449; }
+  h1 { font-size:20px; margin-bottom:8px; }
+  h1 span { color:var(--gold); }
+  #search { width:100%; padding:12px 14px; font-size:16px; border-radius:12px; border:1px solid #334155; background:var(--card); color:var(--text); outline:none; }
+  .player-wrap { position:sticky; top:0; z-index:5; background:#000; }
+  video { width:100%; max-height:46vh; display:block; background:#000; }
+  .now { display:flex; align-items:center; gap:8px; padding:10px 14px; }
+  .now b { flex:1; font-size:16px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .btn { padding:10px 14px; border:none; border-radius:10px; background:var(--acc); color:#fff; font-size:15px; cursor:pointer; }
+  .btn.ghost { background:var(--card); color:var(--text); border:1px solid #334155; }
+  #groups { display:flex; gap:8px; overflow-x:auto; padding:10px 14px; scrollbar-width:none; }
+  #groups::-webkit-scrollbar { display:none; }
+  .chip { flex:0 0 auto; padding:8px 14px; border-radius:999px; border:1px solid #334155; background:var(--card); color:var(--text); font-size:14px; cursor:pointer; }
+  .chip.on { background:var(--acc); border-color:var(--acc); color:#fff; }
+  #status { padding:4px 14px 10px; color:var(--dim); font-size:13px; min-height:20px; }
+  #list { padding:0 10px 40px; }
+  .row { display:flex; align-items:center; gap:10px; width:100%; text-align:right; padding:13px 12px; margin-bottom:6px; border:1px solid #263449; border-radius:12px; background:var(--card); color:var(--text); font-size:16px; cursor:pointer; }
+  .row.playing { border-color:var(--gold); }
+  .row img { width:34px; height:34px; object-fit:contain; border-radius:8px; background:#0b1220; flex:0 0 auto; }
+  .row .nm { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .row .gr { font-size:12px; color:var(--dim); flex:0 0 auto; }
+  .star { font-size:20px; color:var(--dim); background:none; border:none; cursor:pointer; padding:2px 4px; }
+  .star.fav { color:var(--gold); }
+  footer { padding:0 14px 30px; color:var(--dim); font-size:12.5px; line-height:1.9; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📺 تلویزیون <span>ساسان</span></h1>
+  <input id="search" type="search" placeholder="جستجوی کانال…">
+</header>
+
+<div class="player-wrap">
+  <video id="video" controls playsinline preload="metadata"></video>
+</div>
+<div class="now">
+  <b id="now">یک کانال انتخاب کن</b>
+  <button class="btn ghost" id="favBtn" title="علاقه‌مندی">☆</button>
+  <button class="btn" id="fsBtn">تمام‌صفحه</button>
+</div>
+
+<div id="groups"></div>
+<div id="status">در حال خواندن لیست کانال‌ها…</div>
+<div id="list"></div>
+
+<footer>
+  نکته: بعضی کانال‌ها در هیچ مرورگری پخش نمی‌شوند — استریم‌های ترکیه که فقط
+  داخل ترکیه باز می‌شوند، کانال‌های مرده یا توکن‌دار، و HEVC (مثل BBC Persian
+  1080p). برای آن‌ها IPTVnator مطمئن‌تر است.
+  برای داشتن این صفحه مثل یک اپ: در Safari روی Share و بعد «Add to Home Screen» بزن.
+</footer>
+
+<script>
+// آدرس لیست خودت — اگر خواستی لیست دیگری بده، همین خط را عوض کن.
+const PLAYLIST_URL = "https://raw.githubusercontent.com/sasan-jafarzadeh/iptv-cleaner/refs/heads/main/live_list.m3u";
+
+// آدرس ورکر پروکسی (Cloudflare) — برای کانال‌هایی که مرورگر مستقیم نمی‌تواند
+// بخواند (Telewebion ، هاست‌های بدون CORS ، آدرس‌های http://).
+// اگر ورکرت دیپلوی شده، آدرسش را اینجا بگذار، مثلا:
+//   const PROXY_BASE = "https://sasan-web-player.jafarzadeh-sasan-tru.workers.dev";
+// اگر خالی بماند ("")، همه‌چیز مستقیم پخش می‌شود (روی Safari آیفون بهترین حالت).
+const PROXY_BASE = "";
+
+let channels = [];
+let group = "همه";
+let onlyFavs = false;
+let current = null;
+let hls = null;
+const favs = new Set(JSON.parse(localStorage.getItem("sasan-favs") || "[]"));
+const video = document.getElementById("video");
+const listEl = document.getElementById("list");
+const statusEl = document.getElementById("status");
+
+// ---------- خواندن و پارس لیست ----------
+function parseM3U(text) {
+  const lines = text.split("\n");
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+    if (!line.startsWith("#EXTINF")) continue;
+    const name = line.includes(",") ? line.split(",").slice(1).join(",").trim() : "بدون نام";
+    const group = (line.match(/group-title="([^"]*)"/) || [])[1] || "عمومی";
+    const logo = (line.match(/tvg-logo="([^"]*)"/) || [])[1] || "";
+    let url = "";
+    for (let j = i + 1; j < Math.min(i + 5, lines.length); j++) {
+      const n = lines[j].trim();
+      if (!n) continue;
+      if (n.startsWith("#")) continue;
+      if (n.startsWith("http")) { url = n; break; }
+      break;
+    }
+    if (url) out.push({ name, group, logo, url });
+  }
+  return out;
+}
+
+async function load() {
+  try {
+    const res = await fetch(PLAYLIST_URL);
+    if (!res.ok) throw new Error("list " + res.status);
+    const text = await res.text();
+    channels = parseM3U(text);
+    statusEl.textContent = channels.length + " کانال";
+    renderGroups();
+    renderList();
+    // ادامه‌ی آخرین کانال دیده‌شده
+    const last = JSON.parse(localStorage.getItem("sasan-last") || "null");
+    if (last) play(last, true);
+  } catch (e) {
+    statusEl.textContent = "لیست خوانده نشد — اینترنت را چک کن و صفحه را رفرش کن.";
+  }
+}
+
+// ---------- پخش ----------
+// اول پخش‌کننده‌ی داخلی مرورگر (Safari آیفون) امتحان می‌شود؛
+// اگر نبود hls.js. پخش داخلی برای Telewebion شانس بیشتری دارد.
+// آدرس‌هایی که مرورگر مستقیم نمی‌تواند بخواند، اگر PROXY_BASE پر باشد
+// از پروکسی ورکر رد می‌شوند: همه‌ی Telewebion و هاست‌های بدون CORS
+// (فقط وقتی hls.js لازم است) و همه‌ی آدرس‌های http:// (همیشه، برای mixed-content).
+function hostNeedsProxy(host) {
+  if (host.endsWith(".telewebion.ir")) return true;
+  if (host.endsWith(".daioncdn.net")) return true;
+  return ["tvsms.club", "live.duhnet.tv"].indexOf(host) !== -1;
+}
+function streamUrl(url, native) {
+  if (!PROXY_BASE) return url;
+  try {
+    const u = new URL(url);
+    if (u.protocol === "http:") return PROXY_BASE + "/p/?u=" + encodeURIComponent(url);
+    if (!native && hostNeedsProxy(u.hostname)) {
+      return PROXY_BASE + "/p/?u=" + encodeURIComponent(url);
+    }
+  } catch (e) {}
+  return url;
+}
+
+let dashPlayer = null;
+let triedNativeFallback = false;
+
+function play(ch, quiet) {
+  current = ch;
+  document.getElementById("now").textContent = ch.name;
+  document.getElementById("favBtn").textContent = favs.has(ch.url) ? "★" : "☆";
+  localStorage.setItem("sasan-last", JSON.stringify(ch));
+  if (hls) { hls.destroy(); hls = null; }
+  if (dashPlayer) { try { dashPlayer.reset(); } catch (e) {} dashPlayer = null; }
+  triedNativeFallback = false;
+  statusEl.textContent = "در حال پخش: " + ch.name;
+  const native = !!video.canPlayType("application/vnd.apple.mpegurl");
+  const src = streamUrl(ch.url, native);
+  if (src.toLowerCase().indexOf(".mpd") !== -1 && window.dashjs) {
+    // DASH (مثل BBC Persian) با dash.js
+    dashPlayer = dashjs.MediaPlayer().create();
+    dashPlayer.initialize(video, src, !quiet);
+  } else if (native) {
+    video.src = src;
+  } else if (window.Hls && Hls.isSupported()) {
+    hls = new Hls({ maxBufferLength: 30 });
+    hls.loadSource(src);
+    hls.attachMedia(video);
+    hls.on(Hls.Events.ERROR, function (_, data) {
+      if (!data.fatal) return;
+      if (!triedNativeFallback) {
+        // یک بار پخش داخلی را امتحان کن (رادیو و فرمت‌های غیر HLS).
+        triedNativeFallback = true;
+        try { hls.destroy(); } catch (e) {}
+        hls = null;
+        statusEl.textContent = "با hls نشد، پخش داخلی را امتحان می‌کنم…";
+        video.src = ch.url;
+        video.play().catch(function () {});
+      } else {
+        statusEl.textContent = "این کانال در مرورگر پخش نشد — کانال دیگری را امتحان کن.";
+      }
+    });
+  } else {
+    video.src = src;
+  }
+  if (!quiet) video.play().catch(function () {});
+  renderList();
+}
+
+video.addEventListener("error", function () {
+  statusEl.textContent = "این کانال در مرورگر پخش نشد — کانال دیگری را امتحان کن.";
+});
+
+// ---------- لیست، گروه، جستجو، علاقه‌مندی ----------
+function renderGroups() {
+  const groups = ["همه", "★ علاقه‌مندی‌ها"].concat(
+    [...new Set(channels.map(function (c) { return c.group; }))].sort()
+  );
+  const box = document.getElementById("groups");
+  box.innerHTML = "";
+  groups.forEach(function (g) {
+    const b = document.createElement("button");
+    b.className = "chip" + ((g === group || (g === "★ علاقه‌مندی‌ها" && onlyFavs)) ? " on" : "");
+    b.textContent = g;
+    b.onclick = function () {
+      if (g === "★ علاقه‌مندی‌ها") { onlyFavs = true; group = "همه"; }
+      else { onlyFavs = false; group = g; }
+      renderGroups(); renderList();
+    };
+    box.appendChild(b);
+  });
+}
+
+function renderList() {
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const rows = channels.filter(function (c) {
+    if (onlyFavs && !favs.has(c.url)) return false;
+    if (group !== "همه" && c.group !== group) return false;
+    if (q && c.name.toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+  statusEl.textContent = rows.length + " کانال" + (current ? " — در حال پخش: " + current.name : "");
+  listEl.innerHTML = "";
+  rows.forEach(function (c) {
+    const row = document.createElement("div");
+    row.className = "row" + (current && current.url === c.url ? " playing" : "");
+    const img = c.logo
+      ? '<img src="' + c.logo.replace(/"/g, "") + '" alt="" loading="lazy" onerror="this.remove()">'
+      : "";
+    row.innerHTML = img +
+      '<span class="nm"></span><span class="gr"></span>' +
+      '<button class="star' + (favs.has(c.url) ? " fav" : "") + '">' + (favs.has(c.url) ? "★" : "☆") + "</button>";
+    row.querySelector(".nm").textContent = c.name;
+    row.querySelector(".gr").textContent = c.group;
+    row.querySelector(".star").onclick = function (e) {
+      e.stopPropagation();
+      if (favs.has(c.url)) favs.delete(c.url); else favs.add(c.url);
+      localStorage.setItem("sasan-favs", JSON.stringify([...favs]));
+      renderList();
+    };
+    row.onclick = function () { play(c); window.scrollTo({ top: 0, behavior: "smooth" }); };
+    listEl.appendChild(row);
+  });
+}
+
+document.getElementById("search").addEventListener("input", renderList);
+document.getElementById("favBtn").onclick = function () {
+  if (!current) return;
+  if (favs.has(current.url)) favs.delete(current.url); else favs.add(current.url);
+  localStorage.setItem("sasan-favs", JSON.stringify([...favs]));
+  this.textContent = favs.has(current.url) ? "★" : "☆";
+  renderList();
+};
+document.getElementById("fsBtn").onclick = function () {
+  if (video.requestFullscreen) video.requestFullscreen();
+  else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+};
+
+load();
+</script>
+</body>
+</html>
