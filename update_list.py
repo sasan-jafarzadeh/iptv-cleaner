@@ -1,5 +1,7 @@
 import requests
 import json
+import re
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 # ==============================
@@ -42,14 +44,30 @@ HEADERS = {
 }
 
 PLAYLIST_TIMEOUT = 15
-STREAM_TIMEOUT   = 8
-RETRIES          = 2          # تلاش مجدد برای خطاهای لحظه‌ای شبکه
+PLAYLIST_RETRIES = 2           # تلاش مجدد برای دانلود لیست منبع
+STREAM_TIMEOUT   = 12          # بیشتر از قبل: سرور کند هم فرصت جواب دارد
+CHECK_ATTEMPTS   = 3           # هر URL تا ۳ بار چک می‌شود
+BACKOFF_SECONDS  = [1, 2]      # مکث بین تلاش‌ها (ثانیه) — قطع چندثانیه‌ای خودش خوب می‌شود
 OUTPUT_FILE      = "live_list.m3u"
 OUTPUT_JSON      = "live_channels.json"
 DROPPED_FILE     = "dropped_channels.txt"
+SUSPECT_FILE     = "suspect_channels.txt"
 MAX_THREADS      = 30
 
-# فلسفه این لیست: کانال حذف نمی‌شود.
+# یک Session مشترک: اتصال‌ها دوباره استفاده می‌شوند (هزاران TLS handshake
+# کمتر) و چک‌ها خیلی سریع‌تر تمام می‌شوند. رفتار/خروجی عوض نمی‌شود.
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
+
+# فلسفه این لیست: کانال به‌خاطر چند ثانیه تأخیر یا قطعی لحظه‌ای حذف نمی‌شود.
+# چک سه حالت دارد:
+#   live    — پلی‌لیست سالم برگشت.
+#   dead    — مرده‌ی قطعی: 404/410، یا محتوایی که بعد از چند تلاش هنوز پلی‌لیست نیست.
+#   unknown — معلوم نیست: تایم‌اوت، 403 (جیوبلاک؟)، 500، خطای شبکه.
+# فقط dead حذف می‌شود؛ unknown در لیست می‌ماند و دلیلش در
+# suspect_channels.txt نوشته می‌شود تا بعداً بررسی شود. چکی که از یک
+# کشور/شبکه دیگر انجام شود نمی‌تواند «مرده» را از «برای من بسته است»
+# تشخیص دهد، پس کانالی به خاطر سگمنت یا جیوبلاک حذف نمی‌شود.
 # وقتی یک کانال از چند منبع با لینک‌های متفاوت می‌آید، همه نگه داشته
 # می‌شوند تا برای هر کانال چند راه پخش وجود داشته باشد. فقط کپی‌های
 # کاملاً یکسان (اسم + لینک یکسان) حذف می‌شوند.
@@ -61,9 +79,9 @@ KEEP_NAME_DUPLICATES = True
 # ==============================
 
 def fetch_playlist(url):
-    for _ in range(RETRIES + 1):
+    for _ in range(PLAYLIST_RETRIES + 1):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=PLAYLIST_TIMEOUT, allow_redirects=True)
+            r = SESSION.get(url, timeout=PLAYLIST_TIMEOUT, allow_redirects=True)
             if r.status_code == 200 and "#EXTM3U" in r.text:
                 return r.text
         except Exception:
@@ -71,56 +89,105 @@ def fetch_playlist(url):
     return None
 
 # ==============================
-# CHECK STREAM (HLS-aware)
+# CHECK STREAM (HLS-aware, lenient)
 # ==============================
-# عمداً مثل نسخه خودت فقط در سطح پلی‌لیست چک می‌کند: چکی که از یک
-# کشور/شبکه دیگر انجام شود نمی‌تواند «مرده» را از «برای من بسته است»
-# تشخیص دهد، پس کانالی به خاطر سگمنت یا جیوبلاک حذف نمی‌شود.
+# برای HLS فقط چند کیلوبایت اول خوانده می‌شود (قبلاً کل بدنه دانلود می‌شد؛
+# پلی‌لیست Telewebion به‌تنهایی ~۶۰۰KB است و هر بار برای هر کانال کامل
+# دانلود می‌شد).
 
-def is_stream_alive(url):
-    for attempt in range(RETRIES + 1):
-        try:
-            url_lower = url.lower()
-            is_hls = (
-                ".m3u8" in url_lower or
-                "/stream?" in url_lower or
-                "playlist.m3u" in url_lower or
-                "/segment?" in url_lower
-            )
+DEAD_STATUSES = (404, 410)
 
-            if is_hls:
-                r = requests.get(url, headers=HEADERS, timeout=STREAM_TIMEOUT, allow_redirects=True)
+def _read_playlist_head(response, max_chunks=3, chunk_size=1024):
+    """چند تکه‌ی اول بدنه را می‌خواند؛ برای HLS فقط همین‌قدر لازم است."""
+    parts = []
+    try:
+        for chunk in response.iter_content(chunk_size):
+            if chunk:
+                parts.append(chunk)
+            if len(parts) >= max_chunks:
+                break
+    except Exception:
+        pass
+    return b"".join(parts).decode("utf-8", errors="ignore")
+
+def _check_once(url):
+    """یک بار چک. نتیجه: ("live" | "dead" | "invalid" | "unknown", دلیل)."""
+    url_lower = url.lower()
+    is_hls = (
+        ".m3u8" in url_lower or
+        "/stream?" in url_lower or
+        "playlist.m3u" in url_lower or
+        "/segment?" in url_lower
+    )
+    try:
+        if is_hls:
+            r = SESSION.get(url, timeout=STREAM_TIMEOUT, allow_redirects=True, stream=True)
+            try:
                 if r.status_code in (200, 206):
-                    try:
-                        content = r.content[:1000].decode("utf-8", errors="ignore")
-                    except Exception:
-                        content = ""
+                    content = _read_playlist_head(r)
                     if "#EXTM3U" in content or "#EXT-X-" in content or "#EXTINF" in content:
-                        return True
+                        return "live", f"HTTP {r.status_code}"
                     ct = r.headers.get("content-type", "")
                     if "mpegurl" in ct or "m3u" in ct:
-                        return True
-                # خطای سرور قطعی است؛ ارزش تلاش مجدد ندارد
-                if r.status_code in (400, 401, 403, 404, 410):
-                    return False
-            else:
-                r = requests.head(url, headers=HEADERS, timeout=STREAM_TIMEOUT, allow_redirects=True)
-                if r.status_code in (200, 206):
-                    return True
-                r = requests.get(url, headers=HEADERS, timeout=STREAM_TIMEOUT, stream=True, allow_redirects=True)
-                if r.status_code in (200, 206):
-                    return True
-                if r.status_code in (400, 401, 403, 404, 410):
-                    return False
+                        return "live", f"HTTP {r.status_code} ({ct})"
+                    return "invalid", f"HTTP {r.status_code} ولی محتوا پلی‌لیست نیست"
+                if r.status_code in DEAD_STATUSES:
+                    return "dead", f"HTTP {r.status_code}"
+                return "unknown", f"HTTP {r.status_code}"
+            finally:
+                r.close()
+        # غیر HLS (رادیو و ...): اول HEAD، اگر نشد GET
+        try:
+            r = SESSION.head(url, timeout=STREAM_TIMEOUT, allow_redirects=True)
+            if r.status_code in (200, 206):
+                return "live", f"HTTP {r.status_code} (HEAD)"
+            if r.status_code in DEAD_STATUSES:
+                return "dead", f"HTTP {r.status_code} (HEAD)"
         except Exception:
-            pass  # خطای شبکه/تایم‌اوت: تلاش مجدد
-    return False
+            pass  # بعضی سرورها HEAD را قبول نمی‌کنند؛ با GET ادامه بده
+        r = SESSION.get(url, timeout=STREAM_TIMEOUT, stream=True, allow_redirects=True)
+        try:
+            if r.status_code in (200, 206):
+                return "live", f"HTTP {r.status_code}"
+            if r.status_code in DEAD_STATUSES:
+                return "dead", f"HTTP {r.status_code}"
+            return "unknown", f"HTTP {r.status_code}"
+        finally:
+            r.close()
+    except requests.exceptions.Timeout:
+        return "unknown", "timeout"
+    except requests.exceptions.RequestException as e:
+        return "unknown", f"خطای شبکه: {type(e).__name__}"
+    except Exception as e:
+        return "unknown", f"خطا: {type(e).__name__}"
+
+def check_url(url):
+    """با تلاش مجدد و مکث بین تلاش‌ها. فقط مرگ قطعی dead است."""
+    last = ("unknown", "بدون تلاش")
+    for attempt in range(CHECK_ATTEMPTS):
+        status, reason = _check_once(url)
+        if status == "live":
+            return status, reason
+        if status == "dead":
+            return status, reason
+        # "invalid" و "unknown" ممکن است لحظه‌ای باشند؛ دوباره امتحان کن.
+        last = (status, reason)
+        if attempt < CHECK_ATTEMPTS - 1:
+            time.sleep(BACKOFF_SECONDS[min(attempt, len(BACKOFF_SECONDS) - 1)])
+    # محتوای غیرپلی‌لیست بعد از همه‌ی تلاش‌ها = مرده؛ بقیه = نامعلوم (می‌ماند).
+    if last[0] == "invalid":
+        return "dead", last[1]
+    return last
 
 # ==============================
 # PARSE M3U
 # ==============================
 # خطوط #EXTVLCOPT و #KODIPROP بین EXTINF و URL هم تحمل و هم در خروجی
 # حفظ می‌شوند (نسخه قبلی این کانال‌ها را بی‌صدا حذف می‌کرد).
+# لینک‌های جایگزین (Yedek, Yedek2, ...) داخل خط EXTINF هم خوانده می‌شوند:
+# اگر لینک اصلی مرده باشد ولی یک Yedek زنده باشد، Yedek جایگزین می‌شود.
+
+YEDEK_RE = re.compile(r'Yedek\d*="([^"]+)"')
 
 def parse_m3u(text):
     channels = []
@@ -142,11 +209,17 @@ def parse_m3u(text):
                     url = nxt
                 break
             if url:
+                backups = []
+                for b in YEDEK_RE.findall(line):
+                    b = b.strip()
+                    if b.startswith("http") and b != url and b not in backups:
+                        backups.append(b)
                 channels.append({
                     "name":   line.split(",", 1)[-1].strip() if "," in line else "Unknown",
                     "extinf": line,
                     "opts":   opts,
-                    "url":    url
+                    "url":    url,
+                    "backups": backups,
                 })
                 i = j
         i += 1
@@ -178,33 +251,75 @@ def main():
 
     print(f"\nTotal channels to check: {len(all_channels)}")
 
-    def check_channel(ch):
-        result = dict(ch)
-        result["alive"] = is_stream_alive(ch["url"])
-        return result
+    # هر URL یکتا (اصلی + Yedek) فقط یک بار چک می‌شود (قبلاً یک لینک که با
+    # چند اسم آمده بود چند بار چک می‌شد). نتیجه برای همه اسم‌های همان لینک
+    # یکی است، پس خروجی عوض نمی‌شود، فقط چک‌ها کمتر می‌شوند.
+    unique_urls = list(dict.fromkeys(
+        u for ch in all_channels for u in [ch["url"]] + ch.get("backups", [])
+    ))
+    verdicts = {}
 
-    # چک موازی است ولی نتایج با ترتیب منابع نگه داشته می‌شوند تا
-    # خروجی قطعی و پایدار باشد، نه وابسته به سرعت تمام‌شدن تردها.
-    results = [None] * len(all_channels)
+    def check_one(url):
+        return url, check_url(url)
+
     with ThreadPoolExecutor(max_workers=MAX_THREADS) as executor:
-        futures = {executor.submit(check_channel, ch): idx
-                   for idx, ch in enumerate(all_channels)}
+        futures = {executor.submit(check_one, url): url for url in unique_urls}
         for future in as_completed(futures):
-            results[futures[future]] = future.result()
+            url, verdict = future.result()
+            verdicts[url] = verdict
 
     live_channels = []
     dropped = []
+    suspect = []
     seen_exact = set()
     seen_names = set()
 
-    for res in results:
-        if res is None:
-            continue
-        if not res["alive"]:
-            dropped.append(res)
-            continue
-        name_norm = normalize_name(res["name"])
-        exact_key = (name_norm, res["url"])
+    for ch in all_channels:
+        main_status, main_reason = verdicts.get(ch["url"], ("unknown", "چک نشد"))
+        final_url = ch["url"]
+        status = None
+        reason = main_reason
+
+        if main_status == "live":
+            status = "live"
+        else:
+            # اول یک Yedek زنده را امتحان کن
+            swapped = False
+            for b in ch.get("backups", []):
+                b_status, _b_reason = verdicts.get(b, ("unknown", "چک نشد"))
+                if b_status == "live":
+                    final_url = b
+                    status = "backup"
+                    reason = f"لینک اصلی {main_status} ({main_reason})؛ Yedek زنده جایگزین شد"
+                    swapped = True
+                    break
+            if not swapped:
+                if main_status == "unknown":
+                    # نامعلوم = می‌ماند (تأخیر، قطعی لحظه‌ای، جیوبلاک؟)
+                    status = "kept-unknown"
+                else:
+                    # لینک اصلی مرده است؛ اگر Yedek نامعلوم هست، آن را نگه دار
+                    unk = None
+                    for b in ch.get("backups", []):
+                        if verdicts.get(b, ("unknown", ""))[0] == "unknown":
+                            unk = b
+                            break
+                    if unk is not None:
+                        final_url = unk
+                        status = "kept-unknown"
+                        reason = f"لینک اصلی مرده ({main_reason})؛ Yedek نامعلوم نگه داشته شد"
+                    else:
+                        # همه‌ی راه‌ها مرده‌اند — فقط این یکی حذف می‌شود
+                        dropped.append({
+                            "name": ch["name"],
+                            "url": ch["url"],
+                            "reason": main_reason,
+                            "backups": ch.get("backups", []),
+                        })
+                        continue
+
+        name_norm = normalize_name(ch["name"])
+        exact_key = (name_norm, final_url)
         if exact_key in seen_exact:
             continue  # کپی کاملاً یکسان؛ کانال حذف نشده، کپی‌اش حذف شده
         seen_exact.add(exact_key)
@@ -212,7 +327,17 @@ def main():
             if name_norm in seen_names:
                 continue
             seen_names.add(name_norm)
-        live_channels.append(res)
+
+        if status == "kept-unknown":
+            suspect.append({"name": ch["name"], "url": final_url, "reason": reason})
+
+        out = dict(ch)
+        out["url"] = final_url
+        out["status"] = status
+        out["reason"] = reason
+        if final_url != ch["url"]:
+            out["original_url"] = ch["url"]
+        live_channels.append(out)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write("#EXTM3U\n")
@@ -227,10 +352,17 @@ def main():
 
     with open(DROPPED_FILE, "w", encoding="utf-8") as f:
         for ch in dropped:
-            f.write(f"{ch['name']} | {ch['url']}\n")
+            f.write(f"{ch['name']} | {ch['url']} | {ch['reason']}\n")
 
-    print(f"\nTotal live channels: {len(live_channels)}")
-    print(f"Dropped (playlist check failed): {len(dropped)} (see {DROPPED_FILE})")
+    with open(SUSPECT_FILE, "w", encoding="utf-8") as f:
+        for ch in suspect:
+            f.write(f"{ch['name']} | {ch['url']} | {ch['reason']}\n")
+
+    n_live = sum(1 for ch in live_channels if ch["status"] == "live")
+    n_backup = sum(1 for ch in live_channels if ch["status"] == "backup")
+    print(f"\nTotal in list: {len(live_channels)} (live: {n_live}, backup Yedek: {n_backup}, kept-unknown: {len(suspect)})")
+    print(f"Dropped (proven dead only): {len(dropped)} (see {DROPPED_FILE})")
+    print(f"Kept but inconclusive: {len(suspect)} (see {SUSPECT_FILE})")
     print("Script completed successfully.")
 
 if __name__ == "__main__":
