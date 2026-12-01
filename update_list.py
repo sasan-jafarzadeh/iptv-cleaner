@@ -44,16 +44,24 @@ HEADERS = {
 
 PLAYLIST_TIMEOUT = 15
 PLAYLIST_RETRIES = 2           # تلاش مجدد برای دانلود لیست منبع
-CONNECT_TIMEOUT  = 5           # اگر سرور در ۳ ثانیه وصل نشد، تلاش بعدی (کند = نامعلوم، نه مرده)
-READ_TIMEOUT     = 8           # جواب کند هم تا ۸ ثانیه فرصت دارد
-CHECK_ATTEMPTS   = 5          # هر URL تا ۳ بار چک می‌شود، بدون مکث بین تلاش‌ها:
+CONNECT_TIMEOUT  = 5           # اگر سرور در ۵ ثانیه وصل نشد، تلاش بعدی (کند = نامعلوم، نه مرده)
+READ_TIMEOUT     = 10          # جواب کند هم تا ۱۰ ثانیه فرصت دارد
+CHECK_ATTEMPTS   = 5          # هر URL تا ۵ بار چک می‌شود، بدون مکث بین تلاش‌ها:
                                # هر تلاش خودش چند ثانیه طول می‌کشد، پس قطع چندثانیه‌ای
                                # معمولاً در همان تلاش دوم خوب شده است
 OUTPUT_FILE      = "live_list.m3u"
 OUTPUT_JSON      = "live_channels.json"
 DROPPED_FILE     = "dropped_channels.txt"
 SUSPECT_FILE     = "suspect_channels.txt"
-MAX_THREADS      = 50
+MAX_THREADS      = 30
+
+# EPG (راهنمای برنامه): فقط منبعی که واقعاً فایل آماده دارد.
+# Persiana یک all.xml آماده دارد (برنامه‌ی کانال‌های خودش: Persiana ،GEM و ...).
+# iptv-org دیگر فایل آماده هاست نمی‌کند — guides/ir.xml ،tr.xml و all.xml
+# همه 404 هستند؛ epg آن فقط یک ابزار است که باید خودت اجراش کنی.
+EPG_SOURCES = [
+    ("Persiana", "https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/all.xml"),
+]
 
 # یک Session مشترک: اتصال‌ها دوباره استفاده می‌شوند (هزاران TLS handshake
 # کمتر) و چک‌ها خیلی سریع‌تر تمام می‌شوند. رفتار/خروجی عوض نمی‌شود.
@@ -220,6 +228,7 @@ def check_url(url):
 # آن‌ها هم کاندید همان کانال‌اند و در انتخاب بهترین کیفیت شرکت می‌کنند.
 
 YEDEK_RE = re.compile(r'Yedek\d*="([^"]+)"')
+TVG_ID_RE = re.compile(r'tvg-id="([^"@]+)(?:@[^"]*)?"')
 
 def parse_m3u(text):
     channels = []
@@ -228,6 +237,9 @@ def parse_m3u(text):
     while i < len(lines):
         line = lines[i].strip()
         if line.startswith("#EXTINF"):
+            # tvg-id را برای EPG تمیز کن: «IRIB1.ir@SD» ← «IRIB1.ir»
+            # (پسوند @... فقط کیفیت فید است؛ برنامه برای SD و HD یکی است)
+            line = TVG_ID_RE.sub(r'tvg-id="\1"', line)
             opts = []
             url = None
             j = i + 1
@@ -285,6 +297,33 @@ def select_winner(cands, verdicts):
     winner = max(pool, key=rank)
     status = verdicts.get(winner["url"], ("unknown", "", 0, 0))[0]
     return winner, ("live" if status == "live" else "kept-unknown")
+
+# ==============================
+# EPG
+# ==============================
+
+def verify_epg_sources():
+    """کدام منبع EPG زنده است؟ فقط چند بایت اول خوانده می‌شود.
+    برمی‌گرداند لیست URLهای زنده."""
+    live = []
+    for name, url in EPG_SOURCES:
+        try:
+            r = SESSION.get(url, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT), stream=True, allow_redirects=True)
+            try:
+                if r.status_code != 200:
+                    print(f"  EPG {name}: HTTP {r.status_code} — رد شد")
+                    continue
+                head = _read_playlist_head(r, max_chunks=2)
+                if "<tv" in head or "<?xml" in head or "<programme" in head:
+                    live.append(url)
+                    print(f"  EPG {name}: OK")
+                else:
+                    print(f"  EPG {name}: محتوا XMLTV نیست — رد شد")
+            finally:
+                r.close()
+        except Exception as e:
+            print(f"  EPG {name}: {type(e).__name__} — رد شد")
+    return live
 
 # ==============================
 # MAIN
@@ -365,8 +404,14 @@ def main():
             out["original_url"] = entry["url"]
         live_channels.append(out)
 
+    print("\nChecking EPG sources...")
+    epg_urls = verify_epg_sources()
+
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write("#EXTM3U\n")
+        if epg_urls:
+            f.write(f'#EXTM3U x-tvg-url="{",".join(epg_urls)}"\n')
+        else:
+            f.write("#EXTM3U\n")
         for ch in live_channels:
             f.write(f"{ch['extinf']}\n")
             for opt in ch.get("opts", []):
@@ -387,6 +432,7 @@ def main():
     n_live = sum(1 for ch in live_channels if ch["status"] == "live")
     n_backup = sum(1 for ch in live_channels if ch["status"] == "backup")
     print(f"\nUnique channels: {len(live_channels)} (live: {n_live}, backup Yedek: {n_backup}, kept-unknown: {len(suspect)})")
+    print(f"EPG sources live: {len(epg_urls)}")
     print(f"Dropped names (all links dead): {len(dropped)} (see {DROPPED_FILE})")
     print(f"Kept but inconclusive: {len(suspect)} (see {SUSPECT_FILE})")
     print("Script completed successfully.")
