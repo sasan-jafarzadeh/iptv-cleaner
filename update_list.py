@@ -59,20 +59,23 @@ MAX_THREADS      = 30
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
-# فلسفه این لیست: کانال به‌خاطر چند ثانیه تأخیر یا قطعی لحظه‌ای حذف نمی‌شود.
-# چک سه حالت دارد:
+# فلسفه این لیست:
+# - هر کانال فقط یک بار در خروجی می‌آید: بهترین کیفیتی که واقعاً پخش می‌شود.
+#   «بهترین» یعنی اول live بودن، بعد بیشترین کیفیت، بعد بیشترین bitrate.
+#   کیفیت واقعی از روی master playlist خوانده می‌شود (RESOLUTION/BANDWIDTH)،
+#   نه از روی اسم — اسم‌ها گاهی دروغ می‌گویند (مثلاً «1080p» در اسم ولی
+#   master فقط تا 576p دارد). اگر master نبود، از روی عدد داخل آدرس/اسم
+#   (1080p ،720p ،1080p50 ...) استفاده می‌شود.
+# - کانال به‌خاطر چند ثانیه تأخیر یا قطعی لحظه‌ای حذف نمی‌شود. چک سه حالت دارد:
 #   live    — پلی‌لیست سالم برگشت.
 #   dead    — مرده‌ی قطعی: 404/410، یا محتوایی که بعد از چند تلاش هنوز پلی‌لیست نیست.
 #   unknown — معلوم نیست: تایم‌اوت، 403 (جیوبلاک؟)، 500، خطای شبکه.
-# فقط dead حذف می‌شود؛ unknown در لیست می‌ماند و دلیلش در
-# suspect_channels.txt نوشته می‌شود تا بعداً بررسی شود. چکی که از یک
-# کشور/شبکه دیگر انجام شود نمی‌تواند «مرده» را از «برای من بسته است»
-# تشخیص دهد، پس کانالی به خاطر سگمنت یا جیوبلاک حذف نمی‌شود.
-# وقتی یک کانال از چند منبع با لینک‌های متفاوت می‌آید، همه نگه داشته
-# می‌شوند تا برای هر کانال چند راه پخش وجود داشته باشد. فقط کپی‌های
-# کاملاً یکسان (اسم + لینک یکسان) حذف می‌شوند.
-# اگر رفتار قبلی (یک لینک برای هر اسم) را خواستی، این را False کن:
-KEEP_NAME_DUPLICATES = True
+#   فقط وقتی همه‌ی لینک‌های یک اسم dead باشند آن اسم حذف می‌شود؛ در غیر این
+#   صورت بهترین live (یا اگر live نبود، بهترین unknown) نگه داشته می‌شود و
+#   دلیلش در suspect_channels.txt نوشته می‌شود. چکی که از یک کشور/شبکه دیگر
+#   انجام شود نمی‌تواند «مرده» را از «برای من بسته است» تشخیص دهد، پس کانالی
+#   به خاطر سگمنت یا جیوبلاک حذف نمی‌شود.
+# - «TV 8» و «TV8» یک کانال‌اند (فاصله/نقطه/خط‌تیره در اسم نادیده گرفته می‌شود).
 
 # ==============================
 # FETCH PLAYLIST
@@ -97,6 +100,34 @@ def fetch_playlist(url):
 
 DEAD_STATUSES = (404, 410)
 
+QUALITY_NUM_RE = re.compile(r"(\d{3,4})\s*p", re.IGNORECASE)
+RESOLUTION_RE = re.compile(r"RESOLUTION=(\d+)x(\d+)", re.IGNORECASE)
+BANDWIDTH_RE = re.compile(r"BANDWIDTH=(\d+)", re.IGNORECASE)
+
+def quality_from_token(text):
+    """کیفیت از روی اسم/آدرس: 1080p ،720p ،1080p50 ... یا FHD/HD/SD/4K."""
+    if not text:
+        return 0
+    m = QUALITY_NUM_RE.search(text)
+    if m:
+        return int(m.group(1))
+    low = text.lower()
+    if "4k" in low or "uhd" in low:
+        return 2160
+    if "fhd" in low:
+        return 1080
+    if "hd" in low:
+        return 720
+    if "sd" in low:
+        return 480
+    return 0
+
+def quality_from_head(content):
+    """(بیشترین ارتفاع، بیشترین bitrate) از روی master playlist؛ اگر نبود (0, 0)."""
+    heights = [int(h) for _, h in RESOLUTION_RE.findall(content or "")]
+    bws = [int(b) for b in BANDWIDTH_RE.findall(content or "")]
+    return (max(heights) if heights else 0, max(bws) if bws else 0)
+
 def _read_playlist_head(response, max_chunks=3, chunk_size=1024):
     """چند تکه‌ی اول بدنه را می‌خواند؛ برای HLS فقط همین‌قدر لازم است."""
     parts = []
@@ -111,7 +142,7 @@ def _read_playlist_head(response, max_chunks=3, chunk_size=1024):
     return b"".join(parts).decode("utf-8", errors="ignore")
 
 def _check_once(url):
-    """یک بار چک. نتیجه: ("live" | "dead" | "invalid" | "unknown", دلیل)."""
+    """یک بار چک. نتیجه: (status, reason, master_height, bandwidth)."""
     url_lower = url.lower()
     is_hls = (
         ".m3u8" in url_lower or
@@ -126,57 +157,58 @@ def _check_once(url):
                 if r.status_code in (200, 206):
                     content = _read_playlist_head(r)
                     if "#EXTM3U" in content or "#EXT-X-" in content or "#EXTINF" in content:
-                        return "live", f"HTTP {r.status_code}"
+                        mh, bw = quality_from_head(content)
+                        return "live", f"HTTP {r.status_code}", mh, bw
                     ct = r.headers.get("content-type", "")
                     if "mpegurl" in ct or "m3u" in ct:
-                        return "live", f"HTTP {r.status_code} ({ct})"
-                    return "invalid", f"HTTP {r.status_code} ولی محتوا پلی‌لیست نیست"
+                        return "live", f"HTTP {r.status_code} ({ct})", 0, 0
+                    return "invalid", f"HTTP {r.status_code} ولی محتوا پلی‌لیست نیست", 0, 0
                 if r.status_code in DEAD_STATUSES:
-                    return "dead", f"HTTP {r.status_code}"
-                return "unknown", f"HTTP {r.status_code}"
+                    return "dead", f"HTTP {r.status_code}", 0, 0
+                return "unknown", f"HTTP {r.status_code}", 0, 0
             finally:
                 r.close()
         # غیر HLS (رادیو و ...): اول HEAD، اگر نشد GET
         try:
             r = SESSION.head(url, timeout=STREAM_TIMEOUT, allow_redirects=True)
             if r.status_code in (200, 206):
-                return "live", f"HTTP {r.status_code} (HEAD)"
+                return "live", f"HTTP {r.status_code} (HEAD)", 0, 0
             if r.status_code in DEAD_STATUSES:
-                return "dead", f"HTTP {r.status_code} (HEAD)"
+                return "dead", f"HTTP {r.status_code} (HEAD)", 0, 0
         except Exception:
             pass  # بعضی سرورها HEAD را قبول نمی‌کنند؛ با GET ادامه بده
         r = SESSION.get(url, timeout=STREAM_TIMEOUT, stream=True, allow_redirects=True)
         try:
             if r.status_code in (200, 206):
-                return "live", f"HTTP {r.status_code}"
+                return "live", f"HTTP {r.status_code}", 0, 0
             if r.status_code in DEAD_STATUSES:
-                return "dead", f"HTTP {r.status_code}"
-            return "unknown", f"HTTP {r.status_code}"
+                return "dead", f"HTTP {r.status_code}", 0, 0
+            return "unknown", f"HTTP {r.status_code}", 0, 0
         finally:
             r.close()
     except requests.exceptions.Timeout:
-        return "unknown", "timeout"
+        return "unknown", "timeout", 0, 0
     except requests.exceptions.RequestException as e:
-        return "unknown", f"خطای شبکه: {type(e).__name__}"
+        return "unknown", f"خطای شبکه: {type(e).__name__}", 0, 0
     except Exception as e:
-        return "unknown", f"خطا: {type(e).__name__}"
+        return "unknown", f"خطا: {type(e).__name__}", 0, 0
 
 def check_url(url):
     """با تلاش مجدد و مکث بین تلاش‌ها. فقط مرگ قطعی dead است."""
-    last = ("unknown", "بدون تلاش")
+    last = ("unknown", "بدون تلاش", 0, 0)
     for attempt in range(CHECK_ATTEMPTS):
-        status, reason = _check_once(url)
+        status, reason, mh, bw = _check_once(url)
         if status == "live":
-            return status, reason
+            return status, reason, mh, bw
         if status == "dead":
-            return status, reason
+            return status, reason, mh, bw
         # "invalid" و "unknown" ممکن است لحظه‌ای باشند؛ دوباره امتحان کن.
-        last = (status, reason)
+        last = (status, reason, mh, bw)
         if attempt < CHECK_ATTEMPTS - 1:
             time.sleep(BACKOFF_SECONDS[min(attempt, len(BACKOFF_SECONDS) - 1)])
     # محتوای غیرپلی‌لیست بعد از همه‌ی تلاش‌ها = مرده؛ بقیه = نامعلوم (می‌ماند).
     if last[0] == "invalid":
-        return "dead", last[1]
+        return "dead", last[1], last[2], last[3]
     return last
 
 # ==============================
@@ -185,7 +217,7 @@ def check_url(url):
 # خطوط #EXTVLCOPT و #KODIPROP بین EXTINF و URL هم تحمل و هم در خروجی
 # حفظ می‌شوند (نسخه قبلی این کانال‌ها را بی‌صدا حذف می‌کرد).
 # لینک‌های جایگزین (Yedek, Yedek2, ...) داخل خط EXTINF هم خوانده می‌شوند:
-# اگر لینک اصلی مرده باشد ولی یک Yedek زنده باشد، Yedek جایگزین می‌شود.
+# آن‌ها هم کاندید همان کانال‌اند و در انتخاب بهترین کیفیت شرکت می‌کنند.
 
 YEDEK_RE = re.compile(r'Yedek\d*="([^"]+)"')
 
@@ -226,11 +258,33 @@ def parse_m3u(text):
     return channels
 
 # ==============================
-# NORMALIZE NAME
+# BEST-QUALITY SELECTION
 # ==============================
 
-def normalize_name(name):
-    return " ".join(name.strip().lower().split())
+def group_key(name):
+    """کلید گروه: اسم بدون فاصله/نقطه/خط‌تیره — «TV 8» و «TV8» یک کانال‌اند."""
+    return re.sub(r"[\s.\-_]+", "", name.strip().lower())
+
+def candidate_quality(cand, verdicts):
+    """(ارتفاع، bitrate) واقعی یک کاندید: اول master، بعد اسم/آدرس."""
+    _status, _reason, mh, bw = verdicts.get(cand["url"], ("unknown", "", 0, 0))
+    height = mh or quality_from_token(cand["url"]) or quality_from_token(cand["entry"]["name"])
+    return height, bw
+
+def select_winner(cands, verdicts):
+    """بهترین کاندید یک اسم: اول liveها، بعد unknownها؛ در هر دسته
+    بیشترین کیفیت، بعد بیشترین bitrate، بعد اولین در ترتیب منابع.
+    برمی‌گرداند (winner, status) یا (None, "dead")."""
+    def rank(c):
+        h, bw = candidate_quality(c, verdicts)
+        return (h, bw, -c["order"])
+    live = [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "live"]
+    pool = live or [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "unknown"]
+    if not pool:
+        return None, "dead"
+    winner = max(pool, key=rank)
+    status = verdicts.get(winner["url"], ("unknown", "", 0, 0))[0]
+    return winner, ("live" if status == "live" else "kept-unknown")
 
 # ==============================
 # MAIN
@@ -249,7 +303,7 @@ def main():
         else:
             print(f"  -> Failed")
 
-    print(f"\nTotal channels to check: {len(all_channels)}")
+    print(f"\nTotal entries to check: {len(all_channels)}")
 
     # هر URL یکتا (اصلی + Yedek) فقط یک بار چک می‌شود (قبلاً یک لینک که با
     # چند اسم آمده بود چند بار چک می‌شد). نتیجه برای همه اسم‌های همان لینک
@@ -268,75 +322,47 @@ def main():
             url, verdict = future.result()
             verdicts[url] = verdict
 
+    # گروه‌بندی بر اساس اسم و انتخاب بهترین کیفیت برای هر کانال
+    groups = {}
+    for idx, ch in enumerate(all_channels):
+        key = group_key(ch["name"])
+        for url in [ch["url"]] + ch.get("backups", []):
+            groups.setdefault(key, []).append({
+                "entry": ch, "url": url, "order": idx,
+                "is_backup": url != ch["url"],
+            })
+
     live_channels = []
     dropped = []
     suspect = []
-    seen_exact = set()
-    seen_names = set()
 
-    for ch in all_channels:
-        main_status, main_reason = verdicts.get(ch["url"], ("unknown", "چک نشد"))
-        final_url = ch["url"]
-        status = None
-        reason = main_reason
-
-        if main_status == "live":
-            status = "live"
-        else:
-            # اول یک Yedek زنده را امتحان کن
-            swapped = False
-            for b in ch.get("backups", []):
-                b_status, _b_reason = verdicts.get(b, ("unknown", "چک نشد"))
-                if b_status == "live":
-                    final_url = b
-                    status = "backup"
-                    reason = f"لینک اصلی {main_status} ({main_reason})؛ Yedek زنده جایگزین شد"
-                    swapped = True
-                    break
-            if not swapped:
-                if main_status == "unknown":
-                    # نامعلوم = می‌ماند (تأخیر، قطعی لحظه‌ای، جیوبلاک؟)
-                    status = "kept-unknown"
-                else:
-                    # لینک اصلی مرده است؛ اگر Yedek نامعلوم هست، آن را نگه دار
-                    unk = None
-                    for b in ch.get("backups", []):
-                        if verdicts.get(b, ("unknown", ""))[0] == "unknown":
-                            unk = b
-                            break
-                    if unk is not None:
-                        final_url = unk
-                        status = "kept-unknown"
-                        reason = f"لینک اصلی مرده ({main_reason})؛ Yedek نامعلوم نگه داشته شد"
-                    else:
-                        # همه‌ی راه‌ها مرده‌اند — فقط این یکی حذف می‌شود
-                        dropped.append({
-                            "name": ch["name"],
-                            "url": ch["url"],
-                            "reason": main_reason,
-                            "backups": ch.get("backups", []),
-                        })
-                        continue
-
-        name_norm = normalize_name(ch["name"])
-        exact_key = (name_norm, final_url)
-        if exact_key in seen_exact:
-            continue  # کپی کاملاً یکسان؛ کانال حذف نشده، کپی‌اش حذف شده
-        seen_exact.add(exact_key)
-        if not KEEP_NAME_DUPLICATES:
-            if name_norm in seen_names:
-                continue
-            seen_names.add(name_norm)
-
+    for _key, cands in groups.items():
+        winner, status = select_winner(cands, verdicts)
+        if winner is None:
+            dropped.append({
+                "name": cands[0]["entry"]["name"],
+                "url": cands[0]["url"],
+                "reason": f"همه‌ی {len(cands)} لینک مرده‌اند",
+            })
+            continue
+        entry = winner["entry"]
+        final_url = winner["url"]
+        _st, reason, _mh, _bw = verdicts.get(final_url, ("unknown", "چک نشد", 0, 0))
+        if winner["is_backup"]:
+            reason = "Yedek: " + reason
+            if status == "live":
+                status = "backup"
         if status == "kept-unknown":
-            suspect.append({"name": ch["name"], "url": final_url, "reason": reason})
+            suspect.append({"name": entry["name"], "url": final_url, "reason": reason})
 
-        out = dict(ch)
+        out = dict(entry)
         out["url"] = final_url
         out["status"] = status
         out["reason"] = reason
-        if final_url != ch["url"]:
-            out["original_url"] = ch["url"]
+        out["quality"], out["bandwidth"] = candidate_quality(winner, verdicts)
+        out["candidates"] = len(cands)
+        if final_url != entry["url"]:
+            out["original_url"] = entry["url"]
         live_channels.append(out)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
@@ -360,8 +386,8 @@ def main():
 
     n_live = sum(1 for ch in live_channels if ch["status"] == "live")
     n_backup = sum(1 for ch in live_channels if ch["status"] == "backup")
-    print(f"\nTotal in list: {len(live_channels)} (live: {n_live}, backup Yedek: {n_backup}, kept-unknown: {len(suspect)})")
-    print(f"Dropped (proven dead only): {len(dropped)} (see {DROPPED_FILE})")
+    print(f"\nUnique channels: {len(live_channels)} (live: {n_live}, backup Yedek: {n_backup}, kept-unknown: {len(suspect)})")
+    print(f"Dropped names (all links dead): {len(dropped)} (see {DROPPED_FILE})")
     print(f"Kept but inconclusive: {len(suspect)} (see {SUSPECT_FILE})")
     print("Script completed successfully.")
 
