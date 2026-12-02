@@ -110,7 +110,7 @@ GEM Food | https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202 | HTTP 40
 GEM Junior | https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Kids | https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Life | https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202 | HTTP 403
-GEM Mifa | https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202 | timeout
+GEM Mifa | https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Mifa + | https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Nature | https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Onyx | https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202 | HTTP 403
@@ -153,7 +153,7 @@ Hamoon | https://ncdn.telewebion.com/hamoon/live/playlist.m3u8 | خطای شبک
 Health Media TV (720p) | https://6n3yowknl9ok-hls-live.5centscdn.com/HMN/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8 | خطای شبکه: SSLError
 iFilm Persian | https://live.presstv.ir/hls/ifilmfa.m3u8 | خطای شبکه: ConnectionError
 Iraneman | https://ncdn.telewebion.com/iraneman/live/playlist.m3u8 | خطای شبکه: ConnectionError
-ITN [Not 24/7] | https://ca-rt.onetv.app:8443/ITN/index-0.m3u8 | HTTP 403
+ITN [Not 24/7] | https://ca-rt.onetv.app:8443/ITN/index-0.m3u8 | timeout
 iTV Afrobeats Music | https://ca1.buximedia.com/itv/afrobeats/tracks-v1a1/mono.m3u8 | timeout
 iTV Latin Music | https://ca1.buximedia.com/itv/latin/tracks-v1a1/mono.m3u8 | timeout
 ITV Life (2160p) | https://ca1.buximedia.com/itv/life/tracks-v1a1/mono.m3u8 | timeout
@@ -176,7 +176,6 @@ Persiana Sport | https://spstr.abntv.live/hls/psstream.m3u8 | timeout
 Pooya TV Plus | https://ncdn.telewebion.com/javaneh/live/playlist.m3u8 | خطای شبکه: ConnectionError
 PRO Sport International | https://proshls.wns.live/hls/stream.m3u8 | خطای شبکه: ConnectionError
 Razavi TV | https://ncdn.telewebion.com/razavi/live/playlist.m3u8 | خطای شبکه: ConnectionError
-Roya TV | https://ncdn.telewebion.com/iribu/live/playlist.m3u8 | خطای شبکه: ConnectionError
 Sabz | https://ncdn.telewebion.com/sabz/live/playlist.m3u8 | خطای شبکه: ConnectionError
 Sarbedaran | https://ncdn.telewebion.com/sarbedaran/live/playlist.m3u8 | خطای شبکه: ConnectionError
 Sat7 Pars (1080p) | https://svs.itworkscdn.net/sat7parslive/sat7pars.smil/playlist.m3u8 | HTTP 403
@@ -200,7 +199,7 @@ CBC Sport (1080p) | https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports
 Baku.TV | https://rtmp.baku.tv/hls/bakutv.m3u8 | HTTP 403
 AnewZ TV | https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8 | HTTP 403
 Belarus-5 (1080p) | https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8 | خطای شبکه: ConnectionError
-Kanal Yek | https://ca-rt.onetv.app:8443/ChannelOne/index-0.m3u8?token=onetv202 | timeout
+Kanal Yek | https://ca-rt.onetv.app:8443/ChannelOne/index-0.m3u8?token=onetv202 | HTTP 403
 Iran Aryayi | https://oldkors-9u3p1.cfcross.workers.dev/?url=http://iranaryaee.icdndhcp.com/iranearyaeesd/index.m3u8 | خطای شبکه: ConnectionError
 Iran Mostaghel | https://ca-rt.onetv.app/hls/iranindtv/index.m3u8?token=onetv202 | HTTP 403
 Khabarbin | https://khbhls.wns.live/hls/stream.m3u8 | timeout
@@ -219,7 +218,6 @@ Line TV | https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8#all | خطای
 MTurk TV | https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8#all | خطای شبکه: SSLError
 TRT Genc | https://tv-trtgenc.medya.trt.com.tr/master.m3u8#all | HTTP 403
 TurkHaber TV | https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8#all | خطای شبکه: SSLError
-TV 1 | https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8#all | خطای شبکه: SSLError
 Afroturk TV (1080p) | https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8 | خطای شبکه: SSLError
 Al-Rafidain TV (720p) | https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8 | HTTP 502
 Altas TV (720p) | https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8 | خطای شبکه: SSLError
