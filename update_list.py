@@ -1301,6 +1301,9 @@ CHANNEL_GROUPS = {
     'TV100': ('Turkey', 'News'),
     'TV8': ('Turkey', 'Entertainment'),
     'TV8.5': ('Turkey', 'Entertainment'),
+    'TV 8': ('Turkey', 'Entertainment'),
+    'TV 8.5': ('Turkey', 'Entertainment'),
+    'TV 8bucuk': ('Turkey', 'Entertainment'),
     'TVNET': ('Turkey', 'News'),
     'TVP Sport': ('Other', 'Sports'),
     'TVP Sport (1080p)': ('Other', 'Sports'),
@@ -1576,9 +1579,24 @@ def parse_m3u(text, source_url=None):
 # BEST-QUALITY SELECTION
 # ==============================
 
+_COUNTRY_TAG_RE = re.compile(
+    r"\s*\((turkiye|turkey|iran|persian|azerbaijan|azerbaycan)\)\s*$",
+    re.IGNORECASE)
+
 def group_key(name):
-    """کلید گروه: اسم بدون فاصله/نقطه/خط‌تیره — «TV 8» و «TV8» یک کانال‌اند."""
-    return re.sub(r"[\s.\-_]+", "", name.strip().lower())
+    """کلید گروه: اسم بدون فاصله/نقطه/خط‌تیره — «TV 8» و «TV8» یک کانال‌اند.
+    پسوند کیفیت (HD و...) و برچسب کشور («(Turkiye)») جزو هویت کانال نیستند:
+    «TV 8.5 HD» = «TV8.5» و «TV8 (Turkiye)» = «TV8». پرانتزهای دیگر دست
+    نمی‌خورند («Channel One (576p)» جدا می‌ماند)."""
+    base = (name or "").strip()
+    while True:
+        new = _QUALITY_WORD_RE.sub("", base).strip()
+        new = _COUNTRY_TAG_RE.sub("", new).strip()
+        if new == base:
+            break
+        base = new
+    key = re.sub(r"[\s.\-_]+", "", base.lower())
+    return key.replace("bucuk", "5")  # TV8bucuk = TV8.5
 
 def candidate_quality(cand, verdicts):
     """(ارتفاع، bitrate) واقعی یک کاندید: اول master، بعد اسم/آدرس."""
@@ -1586,18 +1604,91 @@ def candidate_quality(cand, verdicts):
     height = mh or quality_from_token(cand["url"]) or quality_from_token(cand["entry"]["name"])
     return height, bw
 
-def select_winner(cands, verdicts):
+def _rank_key(cand, verdicts):
+    h, bw = candidate_quality(cand, verdicts)
+    return (h, bw, -cand["order"])
+
+def _finalist_pool(cands, verdicts):
+    """کاندیدهایی که برای برنده‌شدن رقابت می‌کنند: اول liveها، وگرنه unknownها."""
+    live = [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "live"]
+    return live or [c for c in cands
+                    if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "unknown"]
+
+def probe_segment(url, _depth=0):
+    """آیا این لینک سگمنت واقعی تحویل می‌دهد؟ فقط سیگنال مثبت است:
+    True یعنی حتماً پخش می‌شود؛ False یعنی «ثابت نشد» (ممکن است geo-block
+    باشد، مثل Telewebion از دیتاسنتر) و هرگز باعث حذف یا تنزل نمی‌شود.
+    نمونه: TV8 روی daioncdn پلی‌لیستش 200 است ولی سگمنتش 401 (قفل توکن)."""
+    if _depth > 2:
+        return False
+    url_lower = url.lower()
+    if not (".m3u8" in url_lower or "/stream?" in url_lower
+            or "playlist.m3u" in url_lower or "/segment?" in url_lower):
+        return False
+    try:
+        from urllib.parse import urljoin
+        r = SESSION.get(url, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT),
+                        stream=True, allow_redirects=True)
+        try:
+            if r.status_code not in (200, 206):
+                return False
+            body = b""
+            for chunk in r.iter_content(65536):
+                if chunk:
+                    body += chunk
+                if len(body) > 512_000:
+                    break
+            final_url = r.url
+        finally:
+            r.close()
+        text = body.decode("utf-8", "ignore")
+        if "#EXTM3U" not in text and "#EXT-X-" not in text:
+            return False
+        variants = re.findall(r"#EXT-X-STREAM-INF:([^\n]*)\n([^\n]+)", text)
+        if variants:
+            def _bw(v):
+                m = re.search(r"BANDWIDTH=(\d+)", v[0])
+                return int(m.group(1)) if m else 0
+            vurl = urljoin(final_url, max(variants, key=_bw)[1].strip())
+            return probe_segment(vurl, _depth + 1)
+        segs = [s.strip() for s in text.splitlines()
+                if s.strip() and not s.startswith("#")]
+        if not segs:
+            return False
+        surl = urljoin(final_url, segs[-1])
+        r = SESSION.get(surl, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT),
+                        stream=True, allow_redirects=True,
+                        headers={"Range": "bytes=0-1023"})
+        try:
+            if r.status_code not in (200, 206):
+                return False
+            head = next(r.iter_content(1024), b"")
+        finally:
+            r.close()
+        # TS sync byte, fMP4 box, or MP3 tag = real media, not an error page
+        return head[:1] == b"\x47" or b"ftyp" in head[:12] or head[:3] == b"ID3"
+    except Exception:
+        return False
+
+def select_winner(cands, verdicts, verified=None):
     """بهترین کاندید یک اسم: اول liveها، بعد unknownها؛ در هر دسته
     بیشترین کیفیت، بعد بیشترین bitrate، بعد اولین در ترتیب منابع.
-    برمی‌گرداند (winner, status) یا (None, "dead")."""
-    def rank(c):
-        h, bw = candidate_quality(c, verdicts)
-        return (h, bw, -c["order"])
-    live = [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "live"]
-    pool = live or [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "unknown"]
+    اگر بین سه کاندید اول یکی سگمنتِ تأییدشده داشته باشد (verified)،
+    همان برنده است — حتی اگر کیفیتش کمتر باشد؛ لینکی که واقعاً پخش
+    می‌شود از لینک باکیفیتِ قفل‌شده بهتر است. برمی‌گرداند
+    (winner, status) یا (None, "dead")."""
+    pool = _finalist_pool(cands, verdicts)
     if not pool:
         return None, "dead"
-    winner = max(pool, key=rank)
+    ranked = sorted(pool, key=lambda c: _rank_key(c, verdicts), reverse=True)
+    winner = ranked[0]
+    if verified:
+        for cand in ranked[:3]:
+            if cand["url"] in verified:
+                winner = cand
+                break
+        if winner["url"] in verified:
+            return winner, "live"
     status = verdicts.get(winner["url"], ("unknown", "", 0, 0))[0]
     return winner, ("live" if status == "live" else "kept-unknown")
 
@@ -1868,12 +1959,34 @@ def main():
                 "is_backup": url != ch["url"],
             })
 
+    # Segment-verify the finalists (positive-only): a candidate whose segment
+    # really delivers media beats a higher-quality one that only opens its
+    # playlist (e.g. TV8 on daioncdn: playlist 200, segment 401 token-lock).
+    # A failed probe proves nothing (geo-block, e.g. Telewebion from a
+    # datacenter) and never demotes or drops a channel.
+    probe_targets = set()
+    for cands in groups.values():
+        pool = _finalist_pool(cands, verdicts)
+        if len(pool) < 2:
+            continue
+        ranked = sorted(pool, key=lambda c: _rank_key(c, verdicts), reverse=True)
+        for cand in ranked[:3]:
+            probe_targets.add(cand["url"])
+    verified = set()
+    if probe_targets:
+        with ThreadPoolExecutor(max_workers=MAX_THREADS) as executor:
+            futures = {executor.submit(probe_segment, u): u for u in probe_targets}
+            for future in as_completed(futures):
+                if future.result():
+                    verified.add(futures[future])
+    print(f"Segment-verified finalists: {len(verified)}/{len(probe_targets)}")
+
     live_channels = []
     dropped = []
     suspect = []
 
     for _key, cands in groups.items():
-        winner, status = select_winner(cands, verdicts)
+        winner, status = select_winner(cands, verdicts, verified)
         if winner is None:
             dropped.append({
                 "name": cands[0]["entry"]["name"],
