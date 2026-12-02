@@ -26,6 +26,6 @@ jobs:
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
           # This line below now tells GitHub to save both file types
-          git add live_channels.json live_list.m3u sources_health.txt
+          git add live_channels.json live_list.m3u sources_health.txt dropped_channels.txt suspect_channels.txt untransliterated.txt
           git commit -m "Update JSON and M3U channel lists" || exit 0
           git push
