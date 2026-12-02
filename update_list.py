@@ -427,6 +427,7 @@ CHANNEL_GROUPS = {
     'A Haber': ('Turkey', 'News'),
     'A Spor': ('Turkey', 'Sports'),
     'A2': ('Turkey', 'Series'),
+    'A2TV': ('Turkey', 'Series'),
     'Abadan': ('Iran', 'General'),
     'Abadan TV': ('Iran', 'General'),
     'Abadan TV (1080p)': ('Iran', 'General'),
@@ -1825,10 +1826,13 @@ def dedupe_by_url(rows, verdicts):
     گروه (Country | Topic) از بهترینِ گروه‌بندی‌شده‌ی هم‌نام‌ها می‌آید:
     ردیفی که اسمش جدول تأییدشده (CHANNEL_GROUPS) را می‌زند؛ اگر هیچ‌کدام
     نزنند، گروهِ ردیفِ برنده می‌ماند. اسم نمایشی (JSON و EXTINF) از نو
-    ساخته می‌شود."""
+    ساخته می‌شود. کلید dedup آدرس بدون fragment است: بعضی منابع همان
+    استریم را با برچسب fragment تکرار می‌کنند («...a2tv.m3u8#all») و
+    fragment به سرور نمی‌رسد، پس یک استریم‌اند؛ آدرس ردیف برنده همان‌طور
+    که هست می‌ماند."""
     by_url = {}
     for ch in rows:
-        by_url.setdefault(ch["url"], []).append(ch)
+        by_url.setdefault(ch["url"].split("#")[0], []).append(ch)
     out_rows = []
     for url, group in by_url.items():
         def rank(ch):
@@ -1846,17 +1850,19 @@ def dedupe_by_url(rows, verdicts):
             if verified_group(ch.get("name", "")) is not None:
                 best_grouped = ch
                 break
-        if (best_grouped is not None and best_grouped is not kept
-                and best_grouped.get("country") and best_grouped.get("topic")):
-            country, topic = best_grouped["country"], best_grouped["topic"]
-            kept["country"], kept["topic"] = country, topic
-            value = f"{country} | {topic}"
-            if GROUP_TITLE_RE.search(kept["extinf"] or ""):
-                kept["extinf"] = GROUP_TITLE_RE.sub(
-                    f'group-title="{value}"', kept["extinf"], count=1)
-            else:
-                kept["extinf"] = (kept["extinf"] or "").replace(
-                    "#EXTINF:-1", f'#EXTINF:-1 group-title="{value}"', 1)
+        if best_grouped is not None:
+            # The override itself is the truth, not the sibling's stored
+            # group (which inference may have set before the override hit).
+            country, topic = verified_group(best_grouped.get("name", ""))
+            if (kept.get("country"), kept.get("topic")) != (country, topic):
+                kept["country"], kept["topic"] = country, topic
+                value = f"{country} | {topic}"
+                if GROUP_TITLE_RE.search(kept["extinf"] or ""):
+                    kept["extinf"] = GROUP_TITLE_RE.sub(
+                        f'group-title="{value}"', kept["extinf"], count=1)
+                else:
+                    kept["extinf"] = (kept["extinf"] or "").replace(
+                        "#EXTINF:-1", f'#EXTINF:-1 group-title="{value}"', 1)
         bases = [(strip_quality_tokens(ch.get("name", "")), ch.get("_order", 0),
                   ch.get("name", "")) for ch in group]
         canonical = _pick_canonical(bases)
