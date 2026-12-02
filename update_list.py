@@ -143,10 +143,11 @@ def quality_from_token(text):
     return 0
 
 def quality_from_head(content):
-    """(بیشترین ارتفاع، بیشترین bitrate) از روی master playlist؛ اگر نبود (0, 0)."""
+    """(بیشترین ارتفاع، بیشترین bitrate، HEVC؟) از روی master playlist."""
     heights = [int(h) for _, h in RESOLUTION_RE.findall(content or "")]
     bws = [int(b) for b in BANDWIDTH_RE.findall(content or "")]
-    return (max(heights) if heights else 0, max(bws) if bws else 0)
+    hevc = bool(re.search(r'CODECS="[^"]*(hvc1|hev1)', content or ""))
+    return (max(heights) if heights else 0, max(bws) if bws else 0, hevc)
 
 def _read_playlist_head(response, max_chunks=3, chunk_size=1024):
     """چند تکه‌ی اول بدنه را می‌خواند؛ برای HLS فقط همین‌قدر لازم است."""
@@ -162,7 +163,7 @@ def _read_playlist_head(response, max_chunks=3, chunk_size=1024):
     return b"".join(parts).decode("utf-8", errors="ignore")
 
 def _check_once(url):
-    """یک بار چک. نتیجه: (status, reason, master_height, bandwidth)."""
+    """یک بار چک. نتیجه: (status, reason, master_height, bandwidth, hevc)."""
     url_lower = url.lower()
     is_hls = (
         ".m3u8" in url_lower or
@@ -177,57 +178,57 @@ def _check_once(url):
                 if r.status_code in (200, 206):
                     content = _read_playlist_head(r)
                     if "#EXTM3U" in content or "#EXT-X-" in content or "#EXTINF" in content:
-                        mh, bw = quality_from_head(content)
-                        return "live", f"HTTP {r.status_code}", mh, bw
+                        mh, bw, hevc = quality_from_head(content)
+                        return "live", f"HTTP {r.status_code}", mh, bw, hevc
                     ct = r.headers.get("content-type", "")
                     if "mpegurl" in ct or "m3u" in ct:
-                        return "live", f"HTTP {r.status_code} ({ct})", 0, 0
-                    return "invalid", f"HTTP {r.status_code} ولی محتوا پلی‌لیست نیست", 0, 0
+                        return "live", f"HTTP {r.status_code} ({ct})", 0, 0, False
+                    return "invalid", f"HTTP {r.status_code} ولی محتوا پلی‌لیست نیست", 0, 0, False
                 if r.status_code in DEAD_STATUSES:
-                    return "dead", f"HTTP {r.status_code}", 0, 0
-                return "unknown", f"HTTP {r.status_code}", 0, 0
+                    return "dead", f"HTTP {r.status_code}", 0, 0, False
+                return "unknown", f"HTTP {r.status_code}", 0, 0, False
             finally:
                 r.close()
         # غیر HLS (رادیو و ...): اول HEAD، اگر نشد GET
         try:
             r = SESSION.head(url, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT), allow_redirects=True)
             if r.status_code in (200, 206):
-                return "live", f"HTTP {r.status_code} (HEAD)", 0, 0
+                return "live", f"HTTP {r.status_code} (HEAD)", 0, 0, False
             if r.status_code in DEAD_STATUSES:
-                return "dead", f"HTTP {r.status_code} (HEAD)", 0, 0
+                return "dead", f"HTTP {r.status_code} (HEAD)", 0, 0, False
         except Exception:
             pass  # بعضی سرورها HEAD را قبول نمی‌کنند؛ با GET ادامه بده
         r = SESSION.get(url, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT), stream=True, allow_redirects=True)
         try:
             if r.status_code in (200, 206):
-                return "live", f"HTTP {r.status_code}", 0, 0
+                return "live", f"HTTP {r.status_code}", 0, 0, False
             if r.status_code in DEAD_STATUSES:
-                return "dead", f"HTTP {r.status_code}", 0, 0
-            return "unknown", f"HTTP {r.status_code}", 0, 0
+                return "dead", f"HTTP {r.status_code}", 0, 0, False
+            return "unknown", f"HTTP {r.status_code}", 0, 0, False
         finally:
             r.close()
     except requests.exceptions.Timeout:
-        return "unknown", "timeout", 0, 0
+        return "unknown", "timeout", 0, 0, False
     except requests.exceptions.RequestException as e:
-        return "unknown", f"خطای شبکه: {type(e).__name__}", 0, 0
+        return "unknown", f"خطای شبکه: {type(e).__name__}", 0, 0, False
     except Exception as e:
-        return "unknown", f"خطا: {type(e).__name__}", 0, 0
+        return "unknown", f"خطا: {type(e).__name__}", 0, 0, False
 
 def check_url(url):
     """با تلاش مجدد و مکث بین تلاش‌ها. فقط مرگ قطعی dead است."""
-    last = ("unknown", "بدون تلاش", 0, 0)
+    last = ("unknown", "بدون تلاش", 0, 0, False)
     for attempt in range(CHECK_ATTEMPTS):
-        status, reason, mh, bw = _check_once(url)
+        status, reason, mh, bw, hevc = _check_once(url)
         if status == "live":
-            return status, reason, mh, bw
+            return status, reason, mh, bw, hevc
         if status == "dead":
-            return status, reason, mh, bw
+            return status, reason, mh, bw, hevc
         # "invalid" و "unknown" ممکن است لحظه‌ای باشند؛ دوباره امتحان کن
         # (بدون مکث: تلاش بعدی فوراً شروع می‌شود).
-        last = (status, reason, mh, bw)
+        last = (status, reason, mh, bw, hevc)
     # محتوای غیرپلی‌لیست بعد از همه‌ی تلاش‌ها = مرده؛ بقیه = نامعلوم (می‌ماند).
     if last[0] == "invalid":
-        return "dead", last[1], last[2], last[3]
+        return ("dead",) + last[1:]
     return last
 
 # ==============================
@@ -1608,19 +1609,26 @@ def group_key(name):
 
 def candidate_quality(cand, verdicts):
     """(ارتفاع، bitrate) واقعی یک کاندید: اول master، بعد اسم/آدرس."""
-    _status, _reason, mh, bw = verdicts.get(cand["url"], ("unknown", "", 0, 0))
+    _status, _reason, mh, bw, _hevc = verdicts.get(cand["url"], ("unknown", "", 0, 0, False))
     height = mh or quality_from_token(cand["url"]) or quality_from_token(cand["entry"]["name"])
     return height, bw
 
 def _rank_key(cand, verdicts):
+    """رتبه‌ی کیفیتِ قابل‌پخش: بالای 1080 روی تلویزیون 1080p فرقی ندارد
+    و HEVC را بعضی پلیرها باز نمی‌کنند (فقط صدا می‌آید، مثل TV8 روی
+    2160p)، پس کیفیت مؤثر سقف 1080 دارد و HEVC نصف حساب می‌شود."""
     h, bw = candidate_quality(cand, verdicts)
-    return (h, bw, -cand["order"])
+    verdict = verdicts.get(cand["url"], ("unknown", "", 0, 0, False))
+    eff = min(h, 1080)
+    if len(verdict) > 4 and verdict[4]:
+        eff //= 2
+    return (eff, bw, -cand["order"])
 
 def _finalist_pool(cands, verdicts):
     """کاندیدهایی که برای برنده‌شدن رقابت می‌کنند: اول liveها، وگرنه unknownها."""
-    live = [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "live"]
+    live = [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0, False))[0] == "live"]
     return live or [c for c in cands
-                    if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "unknown"]
+                    if verdicts.get(c["url"], ("unknown", "", 0, 0, False))[0] == "unknown"]
 
 def _finalists(pool, verdicts):
     """تا ۵ فینالیست برای تست سگمنت، از بین ۱۲ کاندید اولِ رتبه‌بندی،
@@ -1713,7 +1721,7 @@ def select_winner(cands, verdicts, verified=None):
                 break
         if winner["url"] in verified:
             return winner, "live"
-    status = verdicts.get(winner["url"], ("unknown", "", 0, 0))[0]
+    status = verdicts.get(winner["url"], ("unknown", "", 0, 0, False))[0]
     return winner, ("live" if status == "live" else "kept-unknown")
 
 # ==============================
@@ -1801,7 +1809,7 @@ def build_display_name(base, row, verdicts):
     """اسم نمایشی خروجی: اسم پایه + کیفیتِ تأییدشده + علامت نامشخص.
     ارتفاع: اول master (تأییدشده)، اگر نبود عددِ پسوندِ اسمِ برنده؛ بعد
     به پله‌ی استاندارد گرد می‌شود. کانال نامشخص « [?]» می‌گیرد."""
-    master_h = verdicts.get(row["url"], ("unknown", "", 0, 0))[2]
+    master_h = verdicts.get(row["url"], ("unknown", "", 0, 0, False))[2]
     height = master_h or quality_from_token(row.get("name", ""))
     height = snap_height(height)
     name = base
@@ -1930,7 +1938,7 @@ def source_health(all_channels, verdicts):
         if src not in stats:
             stats[src] = {"fetched": 0, "live": 0, "unknown": 0, "dead": 0}
         stats[src]["fetched"] += 1
-        status = verdicts.get(ch["url"], ("unknown", "", 0, 0))[0]
+        status = verdicts.get(ch["url"], ("unknown", "", 0, 0, False))[0]
         if status in ("live", "unknown", "dead"):
             stats[src][status] += 1
         else:
@@ -2019,7 +2027,7 @@ def main():
             continue
         entry = winner["entry"]
         final_url = winner["url"]
-        _st, reason, _mh, _bw = verdicts.get(final_url, ("unknown", "چک نشد", 0, 0))
+        _st, reason, _mh, _bw, _hevc = verdicts.get(final_url, ("unknown", "چک نشد", 0, 0, False))
         if winner["is_backup"]:
             reason = "Yedek: " + reason
             if status == "live":
