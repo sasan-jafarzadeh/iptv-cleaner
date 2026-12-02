@@ -835,6 +835,7 @@ CHANNEL_GROUPS = {
     'Korea': ('Persian', 'Series'),
     'Kral Pop TV': ('Turkey', 'Music'),
     'KRT': ('Turkey', 'News'),
+    'KTV Konya': ('Turkey', 'General'),
     'KTV Sport': ('Other', 'Sports'),
     'KTV Sport (1080p)': ('Other', 'Sports'),
     'Kurdistan TV': ('Other', 'General'),
@@ -874,6 +875,7 @@ CHANNEL_GROUPS = {
     'Meltem TV': ('Turkey', 'News'),
     'Mercan TV': ('Turkey', 'General'),
     'Meta Film TV': ('Iran', 'Movies'),
+    'Metropol TV': ('Turkey', 'General'),
     'Mihan': ('Persian', 'News'),
     'Mihan TV': ('Persian', 'News'),
     'Mihan TV (1080p)': ('Persian', 'News'),
@@ -1177,6 +1179,7 @@ CHANNEL_GROUPS = {
     'Tabarestan': ('Iran', 'General'),
     'Tabarestan TV': ('Iran', 'General'),
     'Tabarestan TV (576p)': ('Iran', 'General'),
+    'Tabii': ('Turkey', 'Series'),
     'TAGESSCHAU 24': ('Other', 'News'),
     'Tamasha': ('Iran', 'Series'),
     'Tamasha (1080p)': ('Iran', 'Series'),
@@ -1490,6 +1493,30 @@ def normalize_group(extinf, finglish_name, original_name="", source_url=None):
 YEDEK_RE = re.compile(r'Yedek\d*="([^"]+)"')
 TVG_ID_RE = re.compile(r'tvg-id="([^"@]+)(?:@[^"]*)?"')
 
+_LEAKED_ATTR_RE = re.compile(r'[A-Za-z][\w-]*="[^"]*"')
+
+def _repair_leaked_attrs(head, disp):
+    """A malformed source line can leak attributes past the display-name
+    comma into the name part, e.g.
+      #EXTINF:-1 tvg-id="iFilm2.ir",iFilm 2 group-title="Iran | Movies"
+      #EXTINF:-1 tvg-id="Ahaber.tr" ...,group-title="TURKSAT 6A", A HABER (720p)
+    Move every key="value" fragment back into the EXTINF head as a real
+    attribute and return the cleaned display name. Without this, the
+    fragment is transliterated into the name, the group is read from the
+    wrong place, and the later dedup rewrite chops the rewritten
+    group-title off entirely (it sits after the first comma)."""
+    frags = _LEAKED_ATTR_RE.findall(disp or "")
+    if not frags:
+        return head, disp
+    name = disp
+    for frag in frags:
+        name = name.replace(frag, "", 1)
+    # stray commas/spaces left behind by the removed fragments
+    name = re.sub(r"\s*,\s*", " ", name)
+    name = re.sub(r"\s+", " ", name).strip(" ,")
+    head = (head or "").rstrip() + " " + " ".join(frags)
+    return head, name
+
 def parse_m3u(text, source_url=None):
     channels = []
     lines = text.splitlines()
@@ -1519,6 +1546,12 @@ def parse_m3u(text, source_url=None):
                     if b.startswith("http") and b != url and b not in backups:
                         backups.append(b)
                 _head, _disp = _extinf_split(line)
+                # A malformed source line may have leaked attributes into
+                # the display name — move them back to the head first.
+                _rhead, _rdisp = _repair_leaked_attrs(_head, _disp)
+                if (_rhead, _rdisp) != (_head, _disp):
+                    _head, _disp = _rhead, _rdisp
+                    line = _head + "," + _disp
                 orig_name = _disp.strip() or "Unknown"
                 name = to_finglish(orig_name)
                 if name != orig_name:
@@ -1651,21 +1684,41 @@ def build_display_name(base, row, verdicts):
 def dedupe_by_url(rows, verdicts):
     """یک ردیف برای هر URL. رتبه‌بندی مثل select_winner است: اول liveها،
     بعد بیشترین کیفیت، بعد بیشترین bitrate، بعد اولین در ترتیب منابع.
-    گروه (Country | Topic) از ردیفِ برنده همان‌طور که هست می‌ماند؛ فقط
-    اسم نمایشی (JSON و EXTINF) از نو ساخته می‌شود."""
+    گروه (Country | Topic) از بهترینِ گروه‌بندی‌شده‌ی هم‌نام‌ها می‌آید:
+    ردیفی که اسمش جدول تأییدشده (CHANNEL_GROUPS) را می‌زند؛ اگر هیچ‌کدام
+    نزنند، گروهِ ردیفِ برنده می‌ماند. اسم نمایشی (JSON و EXTINF) از نو
+    ساخته می‌شود."""
     by_url = {}
     for ch in rows:
         by_url.setdefault(ch["url"], []).append(ch)
     out_rows = []
     for url, group in by_url.items():
-        if len(group) == 1:
-            kept = group[0]
-        else:
-            def rank(ch):
-                live_rank = 1 if ch.get("status") in ("live", "backup") else 0
-                return (live_rank, ch.get("quality", 0),
-                        ch.get("bandwidth", 0), -ch.get("_order", 0))
-            kept = max(group, key=rank)
+        def rank(ch):
+            live_rank = 1 if ch.get("status") in ("live", "backup") else 0
+            return (live_rank, ch.get("quality", 0),
+                    ch.get("bandwidth", 0), -ch.get("_order", 0))
+        kept = max(group, key=rank) if len(group) > 1 else group[0]
+        # Group from the best-grouped sibling: the winner's name often
+        # misses the official-site override while a sibling's name hits
+        # it (e.g. "A2TV (1080p)" -> None, "A2 HD" -> Turkey | Series).
+        # Among override-hitting entries, the winner-rank order decides;
+        # if none hits, the winner's group stays.
+        best_grouped = None
+        for ch in sorted(group, key=rank, reverse=True):
+            if verified_group(ch.get("name", "")) is not None:
+                best_grouped = ch
+                break
+        if (best_grouped is not None and best_grouped is not kept
+                and best_grouped.get("country") and best_grouped.get("topic")):
+            country, topic = best_grouped["country"], best_grouped["topic"]
+            kept["country"], kept["topic"] = country, topic
+            value = f"{country} | {topic}"
+            if GROUP_TITLE_RE.search(kept["extinf"] or ""):
+                kept["extinf"] = GROUP_TITLE_RE.sub(
+                    f'group-title="{value}"', kept["extinf"], count=1)
+            else:
+                kept["extinf"] = (kept["extinf"] or "").replace(
+                    "#EXTINF:-1", f'#EXTINF:-1 group-title="{value}"', 1)
         bases = [(strip_quality_tokens(ch.get("name", "")), ch.get("_order", 0),
                   ch.get("name", "")) for ch in group]
         canonical = _pick_canonical(bases)
@@ -1832,7 +1885,8 @@ def main():
         live_channels.append(out)
 
     # URL-based dedup: the same stream under several names -> one row.
-    # (Grouping stays exactly as computed from the winner entry's name.)
+    # (The group comes from the best-grouped sibling entry, not
+    # necessarily from the winner entry's name — see dedupe_by_url.)
     live_channels = dedupe_by_url(live_channels, verdicts)
 
     # Publish guard: never replace a good list with a shrunken one
