@@ -83,6 +83,9 @@ SESSION.headers.update(HEADERS)
 #   نه از روی اسم — اسم‌ها گاهی دروغ می‌گویند (مثلاً «1080p» در اسم ولی
 #   master فقط تا 576p دارد). اگر master نبود، از روی عدد داخل آدرس/اسم
 #   (1080p ،720p ،1080p50 ...) استفاده می‌شود.
+# - یک استریم فقط یک ردیف دارد، هرچند با چند اسم آمده باشد؛ اسم نمایشی از
+#   نو ساخته می‌شود: کوتاه‌ترین اسم پایه + کیفیتِ تأییدشده (به پله‌ی
+#   استاندارد گرد می‌شود؛ 1082←1080) + « [?]» اگر کانال نامشخص است.
 # - کانال به‌خاطر چند ثانیه تأخیر یا قطعی لحظه‌ای حذف نمی‌شود. چک سه حالت دارد:
 #   live    — پلی‌لیست سالم برگشت.
 #   dead    — مرده‌ی قطعی: 404/410، یا محتوایی که بعد از چند تلاش هنوز پلی‌لیست نیست.
@@ -1566,6 +1569,115 @@ def select_winner(cands, verdicts):
     return winner, ("live" if status == "live" else "kept-unknown")
 
 # ==============================
+# URL-BASED DEDUP + DISPLAY NAMES
+# ==============================
+# یک استریم گاهی با چند اسم در منابع آمده (مثلاً «A2 HD» / «A2TV» /
+# «A2TV (1080p)» هر سه یک لینک‌اند). خروجی فقط یک ردیف برای هر URL دارد،
+# و اسم نمایشی آن از نو ساخته می‌شود: کوتاه‌ترین اسم پایه + کیفیتِ
+# تأییدشده + « [?]» اگر کانال نامشخص است.
+
+STANDARD_HEIGHTS = (2160, 1440, 1080, 720, 576, 480, 360, 240)
+
+_QUALITY_PAREN_RE = re.compile(r"\s*\(\s*\d{3,4}\s*p\d*\s*\)\s*$", re.IGNORECASE)
+_BARE_QUALITY_RE = re.compile(r"\s*\d{3,4}\s*p\s*$", re.IGNORECASE)
+_QUALITY_WORD_RE = re.compile(r"\s+(HD|FHD|UHD|4K|SD)\s*$", re.IGNORECASE)
+_FLAG_BRACKET_RE = re.compile(r"\s*\[[^\]]*\]\s*$")
+
+def strip_quality_tokens(name):
+    """اسم پایه: پسوندهای کیفیت («(1080p)»، «(1080p50)»، « HD»، « FHD»...)
+    و برچسب‌های [...] از انتهای اسم حذف می‌شوند. پرانتزهای غیرکیفیتی
+    (مثل «(Azarbayjan Sharghi)») دست نمی‌خورند."""
+    key = (name or "").strip()
+    while True:
+        for rx in (_QUALITY_PAREN_RE, _BARE_QUALITY_RE,
+                   _QUALITY_WORD_RE, _FLAG_BRACKET_RE):
+            m = rx.search(key)
+            if m:
+                key = key[:m.start()].strip()
+                break
+        else:
+            break
+    if not key:
+        return (name or "").strip()
+    return key
+
+def snap_height(height):
+    """ارتفاع را به نزدیک‌ترین پله‌ی استاندارد به سمت پایین ببر
+    (1082 ← 1080، 900 ← 720). زیر 240 پله‌ای نیست ← 0 (بدون پسوند)."""
+    if not height:
+        return 0
+    for rung in STANDARD_HEIGHTS:
+        if height >= rung:
+            return rung
+    return 0
+
+def _pick_canonical(bases):
+    """bases: لیست (اسم پایه، ترتیب در منابع، اسم اصلی). کوتاه‌ترین اسم پایه
+    برنده است؛ مساوی ← اولین در ترتیب منابع. اگر کوتاه‌ترین اسم، پیشوندِ
+    کاملِ اسم بلندتر دیگری باشد و خودش به‌تنهایی اسم هیچ ردیفی نباشد
+    (مثل «A2» از «A2 HD» در برابر «A2TV»)، اثر جانبیِ حذف پسوند است و
+    کنار گذاشته می‌شود — وگرنه مثال A2 به‌جای «A2TV» به «A2» ختم می‌شد.
+    اما اگر اسم کوتاه به‌تنهایی هم آمده باشد (مثل «AS TV» در برابر
+    «AS TV (Turkiye)»)، اسم واقعی است و می‌ماند."""
+    uniq = {}
+    for base, order, _orig in bases:
+        key = base.lower()
+        if key not in uniq or order < uniq[key][1]:
+            uniq[key] = (base, order)
+    cands = list(uniq.values())
+    originals = {o.lower() for _b, _o, o in bases}
+    def _is_prefix(a, b):
+        return len(a) < len(b) and b.lower().startswith(a.lower())
+    kept = [c for c in cands
+            if c[0].lower() in originals
+            or not any(_is_prefix(c[0], o[0]) for o in cands if o is not c)]
+    pool = kept if kept else cands
+    return min(pool, key=lambda c: (len(c[0]), c[1]))[0]
+
+def build_display_name(base, row, verdicts):
+    """اسم نمایشی خروجی: اسم پایه + کیفیتِ تأییدشده + علامت نامشخص.
+    ارتفاع: اول master (تأییدشده)، اگر نبود عددِ پسوندِ اسمِ برنده؛ بعد
+    به پله‌ی استاندارد گرد می‌شود. کانال نامشخص « [?]» می‌گیرد."""
+    master_h = verdicts.get(row["url"], ("unknown", "", 0, 0))[2]
+    height = master_h or quality_from_token(row.get("name", ""))
+    height = snap_height(height)
+    name = base
+    if height:
+        name += f" ({height}p)"
+    if row.get("status") == "kept-unknown":
+        name += " [?]"
+    return name
+
+def dedupe_by_url(rows, verdicts):
+    """یک ردیف برای هر URL. رتبه‌بندی مثل select_winner است: اول liveها،
+    بعد بیشترین کیفیت، بعد بیشترین bitrate، بعد اولین در ترتیب منابع.
+    گروه (Country | Topic) از ردیفِ برنده همان‌طور که هست می‌ماند؛ فقط
+    اسم نمایشی (JSON و EXTINF) از نو ساخته می‌شود."""
+    by_url = {}
+    for ch in rows:
+        by_url.setdefault(ch["url"], []).append(ch)
+    out_rows = []
+    for url, group in by_url.items():
+        if len(group) == 1:
+            kept = group[0]
+        else:
+            def rank(ch):
+                live_rank = 1 if ch.get("status") in ("live", "backup") else 0
+                return (live_rank, ch.get("quality", 0),
+                        ch.get("bandwidth", 0), -ch.get("_order", 0))
+            kept = max(group, key=rank)
+        bases = [(strip_quality_tokens(ch.get("name", "")), ch.get("_order", 0),
+                  ch.get("name", "")) for ch in group]
+        canonical = _pick_canonical(bases)
+        display = build_display_name(canonical, kept, verdicts)
+        kept["name"] = display
+        kept["extinf"] = _extinf_split(kept["extinf"])[0] + "," + display
+        out_rows.append(kept)
+    for ch in out_rows:
+        ch.pop("_order", None)
+    return out_rows
+
+# ==============================
 # EPG
 # ==============================
 
@@ -1597,11 +1709,19 @@ def verify_epg_sources():
 # ==============================
 
 def _previous_channel_count(path=OUTPUT_FILE):
-    """#EXTINF lines in the previous live_list.m3u, or None if no
-    previous file exists (then no guard applies)."""
+    """Distinct stream URLs in the previous live_list.m3u, or None if no
+    previous file exists (then no guard applies). Row counts would lie:
+    the same stream can appear under several names, and after URL dedup
+    the new list has ~2/3 the rows of a pre-dedup list for the same
+    streams."""
     try:
         with open(path, encoding="utf-8") as f:
-            return sum(1 for line in f if line.startswith("#EXTINF"))
+            urls = set()
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith("#"):
+                    urls.add(line)
+            return len(urls)
     except (FileNotFoundError, OSError):
         return None
 
@@ -1706,13 +1826,20 @@ def main():
         out["reason"] = reason
         out["quality"], out["bandwidth"] = candidate_quality(winner, verdicts)
         out["candidates"] = len(cands)
+        out["_order"] = winner["order"]  # برای رتبه‌بندیِ dedup؛ قبل از نوشتن JSON حذف می‌شود
         if final_url != entry["url"]:
             out["original_url"] = entry["url"]
         live_channels.append(out)
 
+    # URL-based dedup: the same stream under several names -> one row.
+    # (Grouping stays exactly as computed from the winner entry's name.)
+    live_channels = dedupe_by_url(live_channels, verdicts)
+
     # Publish guard: never replace a good list with a shrunken one
     # (e.g. a mass source outage). Refuse and exit 2, writing nothing.
-    new_count = len(live_channels)
+    # Counts DISTINCT stream URLs, not rows: after URL dedup one row is
+    # one URL, and a previous list built before dedup has many rows per URL.
+    new_count = len({ch["url"] for ch in live_channels})
     prev_count = _previous_channel_count()
     if prev_count is not None and new_count < PUBLISH_GUARD_MIN_RATIO * prev_count:
         pct = 100.0 * new_count / prev_count if prev_count else 0.0
@@ -1757,14 +1884,18 @@ def main():
         for ch in suspect:
             f.write(f"{ch['name']} | {ch['url']} | {ch['reason']}\n")
 
-    if _UNMAPPED:
-        with open(UNTRANSLITERATED_FILE, "w", encoding="utf-8") as f:
+    # Always written (even empty) so the workflow can safely git-add it.
+    with open(UNTRANSLITERATED_FILE, "w", encoding="utf-8") as f:
+        if _UNMAPPED:
             for w in sorted(_UNMAPPED):
                 f.write(w + "\n")
+        else:
+            f.write("# no unmapped words\n")
 
     n_live = sum(1 for ch in live_channels if ch["status"] == "live")
     n_backup = sum(1 for ch in live_channels if ch["status"] == "backup")
-    print(f"\nUnique channels: {len(live_channels)} (live: {n_live}, backup Yedek: {n_backup}, kept-unknown: {len(suspect)})")
+    n_unknown = sum(1 for ch in live_channels if ch["status"] == "kept-unknown")
+    print(f"\nUnique channels: {len(live_channels)} (live: {n_live}, backup Yedek: {n_backup}, kept-unknown: {n_unknown})")
     print(f"EPG sources live: {len(epg_urls)}")
     if _UNMAPPED:
         print(f"Untransliterated words (need dictionary entries): {len(_UNMAPPED)} (see {UNTRANSLITERATED_FILE})")
