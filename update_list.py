@@ -1593,6 +1593,13 @@ def group_key(name):
         new = _QUALITY_WORD_RE.sub("", base).strip()
         new = _COUNTRY_TAG_RE.sub("", new).strip()
         if new == base:
+            # «TV8 (Turkiye) (1080p)»: کیفیتِ پرانتزی بعد از برچسب کشور آمده؛
+            # فقط وقتی برش می‌خورد که برچسب کشور زیرش باشد، تا
+            # «Channel One (576p)» با «Channel One» یکی نشود.
+            cand = _QUALITY_PAREN_RE.sub("", base).strip()
+            if cand != base and _COUNTRY_TAG_RE.search(cand):
+                new = cand
+        if new == base:
             break
         base = new
     key = re.sub(r"[\s.\-_]+", "", base.lower())
@@ -1613,6 +1620,22 @@ def _finalist_pool(cands, verdicts):
     live = [c for c in cands if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "live"]
     return live or [c for c in cands
                     if verdicts.get(c["url"], ("unknown", "", 0, 0))[0] == "unknown"]
+
+def _finalists(pool, verdicts):
+    """تا ۵ فینالیست برای تست سگمنت، از بین ۱۲ کاندید اولِ رتبه‌بندی،
+    با حداکثر ۲ تا از هر هاست — تا لینک‌های یک هاستِ قفل‌شده (مثل
+    daioncdn) جای لینک سالمِ هاست دیگر را نگیرند."""
+    ranked = sorted(pool, key=lambda c: _rank_key(c, verdicts), reverse=True)
+    picked, per_host = [], {}
+    for cand in ranked[:12]:
+        host = re.sub(r"https?://([^/]+)/.*", r"\1", cand["url"])
+        if per_host.get(host, 0) >= 2:
+            continue
+        per_host[host] = per_host.get(host, 0) + 1
+        picked.append(cand)
+        if len(picked) >= 5:
+            break
+    return picked
 
 def probe_segment(url, _depth=0):
     """آیا این لینک سگمنت واقعی تحویل می‌دهد؟ فقط سیگنال مثبت است:
@@ -1673,7 +1696,7 @@ def probe_segment(url, _depth=0):
 def select_winner(cands, verdicts, verified=None):
     """بهترین کاندید یک اسم: اول liveها، بعد unknownها؛ در هر دسته
     بیشترین کیفیت، بعد بیشترین bitrate، بعد اولین در ترتیب منابع.
-    اگر بین سه کاندید اول یکی سگمنتِ تأییدشده داشته باشد (verified)،
+    اگر بین فینالیست‌ها یکی سگمنتِ تأییدشده داشته باشد (verified)،
     همان برنده است — حتی اگر کیفیتش کمتر باشد؛ لینکی که واقعاً پخش
     می‌شود از لینک باکیفیتِ قفل‌شده بهتر است. برمی‌گرداند
     (winner, status) یا (None, "dead")."""
@@ -1683,7 +1706,7 @@ def select_winner(cands, verdicts, verified=None):
     ranked = sorted(pool, key=lambda c: _rank_key(c, verdicts), reverse=True)
     winner = ranked[0]
     if verified:
-        for cand in ranked[:3]:
+        for cand in ranked[:12]:
             if cand["url"] in verified:
                 winner = cand
                 break
@@ -1969,8 +1992,7 @@ def main():
         pool = _finalist_pool(cands, verdicts)
         if len(pool) < 2:
             continue
-        ranked = sorted(pool, key=lambda c: _rank_key(c, verdicts), reverse=True)
-        for cand in ranked[:3]:
+        for cand in _finalists(pool, verdicts):
             probe_targets.add(cand["url"])
     verified = set()
     if probe_targets:
