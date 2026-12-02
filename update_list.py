@@ -1,7 +1,9 @@
 import requests
 import json
 import re
+import sys
 import unicodedata
+from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 # ==============================
@@ -55,6 +57,10 @@ OUTPUT_JSON      = "live_channels.json"
 DROPPED_FILE     = "dropped_channels.txt"
 SUSPECT_FILE     = "suspect_channels.txt"
 UNTRANSLITERATED_FILE = "untransliterated.txt"
+SOURCES_HEALTH_FILE = "sources_health.txt"
+# Publish guard: refuse to publish if the new list is smaller than this
+# fraction of the previous live_list.m3u (e.g. a mass source outage).
+PUBLISH_GUARD_MIN_RATIO = 0.70
 MAX_THREADS      = 30
 
 # EPG (راهنمای برنامه): فقط منبعی که واقعاً فایل آماده دارد.
@@ -1587,6 +1593,37 @@ def verify_epg_sources():
     return live
 
 # ==============================
+# PUBLISH GUARD + SOURCE HEALTH
+# ==============================
+
+def _previous_channel_count(path=OUTPUT_FILE):
+    """#EXTINF lines in the previous live_list.m3u, or None if no
+    previous file exists (then no guard applies)."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return sum(1 for line in f if line.startswith("#EXTINF"))
+    except (FileNotFoundError, OSError):
+        return None
+
+def source_health(all_channels, verdicts):
+    """Per-source fetched/live/unknown/dead counts, keyed by source URL.
+    Each fetched entry is classified by the verdict of its main URL
+    (the verdicts the checker already computed)."""
+    stats = {url: {"fetched": 0, "live": 0, "unknown": 0, "dead": 0}
+             for url in PLAYLIST_URLS}
+    for ch in all_channels:
+        src = ch.get("source")
+        if src not in stats:
+            stats[src] = {"fetched": 0, "live": 0, "unknown": 0, "dead": 0}
+        stats[src]["fetched"] += 1
+        status = verdicts.get(ch["url"], ("unknown", "", 0, 0))[0]
+        if status in ("live", "unknown", "dead"):
+            stats[src][status] += 1
+        else:
+            stats[src]["unknown"] += 1
+    return stats
+
+# ==============================
 # MAIN
 # ==============================
 
@@ -1673,14 +1710,30 @@ def main():
             out["original_url"] = entry["url"]
         live_channels.append(out)
 
+    # Publish guard: never replace a good list with a shrunken one
+    # (e.g. a mass source outage). Refuse and exit 2, writing nothing.
+    new_count = len(live_channels)
+    prev_count = _previous_channel_count()
+    if prev_count is not None and new_count < PUBLISH_GUARD_MIN_RATIO * prev_count:
+        pct = 100.0 * new_count / prev_count if prev_count else 0.0
+        print(f"REFUSING TO PUBLISH: new list {new_count} channels is {pct:.1f}% "
+              f"of previous {prev_count} — keeping old list")
+        return 2
+
+    health = source_health(all_channels, verdicts)
+
     print("\nChecking EPG sources...")
     epg_urls = verify_epg_sources()
 
+    build_stamp = datetime.now(timezone.utc).isoformat()
+    n_sources = len(PLAYLIST_URLS)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         if epg_urls:
             f.write(f'#EXTM3U x-tvg-url="{",".join(epg_urls)}"\n')
         else:
             f.write("#EXTM3U\n")
+        # "#" comment line: safe for M3U players, shows when this list was built.
+        f.write(f"# Built: {build_stamp} | {len(live_channels)} channels | {n_sources} sources\n")
         for ch in live_channels:
             f.write(f"{ch['extinf']}\n")
             for opt in ch.get("opts", []):
@@ -1689,6 +1742,12 @@ def main():
 
     with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
         json.dump(live_channels, f, indent=2, ensure_ascii=False)
+
+    with open(SOURCES_HEALTH_FILE, "w", encoding="utf-8") as f:
+        for url in PLAYLIST_URLS:
+            s = health[url]
+            f.write(f"{url} | fetched: {s['fetched']} | live: {s['live']} | "
+                    f"unknown: {s['unknown']} | dead: {s['dead']}\n")
 
     with open(DROPPED_FILE, "w", encoding="utf-8") as f:
         for ch in dropped:
@@ -1711,7 +1770,9 @@ def main():
         print(f"Untransliterated words (need dictionary entries): {len(_UNMAPPED)} (see {UNTRANSLITERATED_FILE})")
     print(f"Dropped names (all links dead): {len(dropped)} (see {DROPPED_FILE})")
     print(f"Kept but inconclusive: {len(suspect)} (see {SUSPECT_FILE})")
+    print(f"Per-source health: see {SOURCES_HEALTH_FILE}")
     print("Script completed successfully.")
+    return 0
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
