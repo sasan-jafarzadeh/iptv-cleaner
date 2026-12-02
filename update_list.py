@@ -1616,6 +1616,21 @@ _BARE_QUALITY_RE = re.compile(r"\s*\d{3,4}\s*p\s*$", re.IGNORECASE)
 _QUALITY_WORD_RE = re.compile(r"\s+(HD|FHD|UHD|4K|SD)\s*$", re.IGNORECASE)
 _FLAG_BRACKET_RE = re.compile(r"\s*\[[^\]]*\]\s*$")
 
+# اسم‌های درست برای ردیف‌هایی که قانون کوتاه‌ترین اسم، اسم اشتباهی می‌دهد.
+# کلید: tvg-id (بدون پسوند @...)؛ مقدار: اسم نمایشیِ درست.
+# نمونه: لینک GEM Entertainment تو یک سورس با اسم «TV 5» هم آمده، پس
+# قانون کوتاه‌ترین اسم «TV 5» را برمی‌گزید؛ این جدول اسم درست را برمی‌گرداند.
+CHANNEL_NAMES = {
+    "GEMEntertainment.tr": "GEM Entertainment",
+}
+
+def verified_name(extinf):
+    """tvg-id ردیف را در جدول اسم‌های تأییدشده بگرد؛ اگر بود اسم درست را برگردان."""
+    m = TVG_ID_RE.search(extinf or "")
+    if not m:
+        return None
+    return CHANNEL_NAMES.get(m.group(1))
+
 def strip_quality_tokens(name):
     """اسم پایه: پسوندهای کیفیت («(1080p)»، «(1080p50)»، « HD»، « FHD»...)
     و برچسب‌های [...] از انتهای اسم حذف می‌شوند. پرانتزهای غیرکیفیتی
@@ -1722,6 +1737,17 @@ def dedupe_by_url(rows, verdicts):
         bases = [(strip_quality_tokens(ch.get("name", "")), ch.get("_order", 0),
                   ch.get("name", "")) for ch in group]
         canonical = _pick_canonical(bases)
+        # Name override: when the shortest-name rule picks a wrong label
+        # (e.g. the GEM Entertainment stream is also listed as "TV 5",
+        # so "TV 5" wins as shortest), a tvg-id-keyed override restores
+        # the right name. First hit in winner-rank order, like best_grouped.
+        override = None
+        for ch in sorted(group, key=rank, reverse=True):
+            override = verified_name(ch.get("extinf", ""))
+            if override:
+                break
+        if override:
+            canonical = override
         display = build_display_name(canonical, kept, verdicts)
         kept["name"] = display
         kept["extinf"] = _extinf_split(kept["extinf"])[0] + "," + display
