@@ -1583,22 +1583,23 @@ _COUNTRY_TAG_RE = re.compile(
     r"\s*\((turkiye|turkey|iran|persian|azerbaijan|azerbaycan)\)\s*$",
     re.IGNORECASE)
 
+# اسم‌هایی که پرانتز کیفیتشان تنها تفاوت دو کانال متفاوت است؛ این‌ها
+# جدا می‌مانند (Channel One آمریکایی در برابر روسی، NTV ترکیه در برابر روسی).
+_PROTECTED_KEYS = {"channel one (576p)", "ntv (1080p)"}
+
 def group_key(name):
     """کلید گروه: اسم بدون فاصله/نقطه/خط‌تیره — «TV 8» و «TV8» یک کانال‌اند.
-    پسوند کیفیت (HD و...) و برچسب کشور («(Turkiye)») جزو هویت کانال نیستند:
-    «TV 8.5 HD» = «TV8.5» و «TV8 (Turkiye)» = «TV8». پرانتزهای دیگر دست
-    نمی‌خورند («Channel One (576p)» جدا می‌ماند)."""
+    پسوند کیفیت («HD»، «(1080p)») و برچسب کشور («(Turkiye)») جزو هویت
+    کانال نیستند: «TV8 (1080p)» = «TV8 (Turkiye) (1080p)» = «TV8».
+    پرانتزهای دیگر دست نمی‌خورند."""
     base = (name or "").strip()
+    if base.lower() in _PROTECTED_KEYS:
+        return re.sub(r"[\s.\-_]+", "", base.lower())
     while True:
         new = _QUALITY_WORD_RE.sub("", base).strip()
         new = _COUNTRY_TAG_RE.sub("", new).strip()
-        if new == base:
-            # «TV8 (Turkiye) (1080p)»: کیفیتِ پرانتزی بعد از برچسب کشور آمده؛
-            # فقط وقتی برش می‌خورد که برچسب کشور زیرش باشد، تا
-            # «Channel One (576p)» با «Channel One» یکی نشود.
-            cand = _QUALITY_PAREN_RE.sub("", base).strip()
-            if cand != base and _COUNTRY_TAG_RE.search(cand):
-                new = cand
+        new = _QUALITY_PAREN_RE.sub("", new).strip()
+        new = _BARE_QUALITY_RE.sub("", new).strip()
         if new == base:
             break
         base = new
