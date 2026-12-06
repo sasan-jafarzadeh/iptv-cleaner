@@ -37,7 +37,6 @@ TV 1 (Turkiye) (720p) | https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8 | �
 TV 41 (720p) [Not 24/7] | http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8 | timeout
 TV 52 (720p) [Not 24/7] | https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8 | خطای شبکه: SSLError
 Al-Rafidain TV (720p) [Not 24/7] | https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8 | HTTP 502
-KN Music TV (1080p) | https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8 | HTTP 403
 Natural TV (720p) [Not 24/7] | http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8 | خطای شبکه: ConnectionError
 Qaf TV (1080p) | https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8 | HTTP 204
 TRT 4K | http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/4001/index.m3u8 | خطای شبکه: ConnectionError
@@ -67,7 +66,6 @@ TURKHABER | https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8 | خطا�
 TH TURK HABER TV | https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8 | خطای شبکه: SSLError
 TiViTURK | https://stream.tiviturk.de/live/tiviturk.m3u8 | خطای شبکه: ConnectionError
 SEMERKAND TV WAY | https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_6409fdaa68111.smil/playlist.m3u8 | HTTP 502
-REHBER TV | https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8 | HTTP 403
 KANAL ON 4 TV | https://edge1.socialsmart.tv/on4/bant1/chunks.m3u8 | خطای شبکه: SSLError
 Al QURAN KAREEM - KABE CANLI | https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8 | خطای شبکه: SSLError
 BODRUM KENT TV | https://edge1.socialsmart.tv/bodrumkenttv/bant1/chunks.m3u8 | خطای شبکه: SSLError
@@ -91,18 +89,18 @@ FX 1 | https://fxtvhls.wns.live/hls/stream.m3u8 | timeout
 GEM 24B | https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Bollywood | https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Classic | https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202 | HTTP 403
-GEM Comedy | https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202 | timeout
+GEM Comedy | https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Drama | https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Drama + | https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Entertainment | https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Film | https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Fit | https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Food | https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202 | HTTP 403
-GEM Junior | https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202 | timeout
+GEM Junior | https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Kids | https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Life | https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Mifa | https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202 | HTTP 403
-GEM Mifa + | https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202 | timeout
+GEM Mifa + | https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Nature | https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Onyx | https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202 | HTTP 403
 GEM Pixel | https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8 | خطای شبکه: ConnectionError
@@ -175,6 +173,8 @@ Yonhap News TV | http://placeholder-link.m3u8 | خطای شبکه: ConnectionErr
 Ictimai TV | https://live.itv.az/itv.m3u8 | timeout
 CBC Sport (1080p) | https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8 | HTTP 403
 AnewZ TV | https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8 | HTTP 403
+TVP Sport (1080p) | https://tvpi.travny.workers.dev/tvpsport.m3u8 | HTTP 403
+ServusTV (576p) | https://s6.hopslan.com/servuz1/index.m3u8 | timeout
 Kanal Yek | https://ca-rt.onetv.app:8443/ChannelOne/index-0.m3u8?token=onetv202 | HTTP 403
 Iran Aryayi | https://oldkors-9u3p1.cfcross.workers.dev/?url=http://iranaryaee.icdndhcp.com/iranearyaeesd/index.m3u8 | خطای شبکه: ConnectionError
 Iran Mostaghel | https://ca-rt.onetv.app/hls/iranindtv/index.m3u8?token=onetv202 | HTTP 403
