@@ -36,7 +36,9 @@ PLAYLIST_URLS = [
     "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u",   # ۵۰ کانال برتر ترکیه (49 کانال)
     "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",                    # ترکی، TRT، NOW، TV8 و محلی‌ها (453 کانال)
     "https://dearbulut.github.io/iptv/playlists/country/tr.m3u",                            # لیست ترکیه با چک سلامت (203 کانال)
-    "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/countries/tr.m3u"   # ترکیه، فقط کانال‌های تأییدشده (99 کانال)
+    "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/countries/tr.m3u",   # ترکیه، فقط کانال‌های تأییدشده (99 کانال)
+    # OneElevate TV channel index (2026-12-11): JSON, converted in fetch_playlist
+    "https://cdnw-onetv.github.io/geoindex.json",
 ]
 
 HEADERS = {
@@ -105,11 +107,35 @@ def fetch_playlist(url):
     for _ in range(PLAYLIST_RETRIES + 1):
         try:
             r = SESSION.get(url, timeout=(5, PLAYLIST_TIMEOUT), allow_redirects=True)
+            if r.status_code == 200 and url.endswith("geoindex.json"):
+                return onetv_to_m3u(r.json())
             if r.status_code == 200 and "#EXTM3U" in r.text:
                 return r.text
         except Exception:
             pass
     return None
+
+def onetv_to_m3u(data):
+    """OneElevate TV geoindex.json -> M3U text (main + backup URLs)."""
+    cats = ["persian_tv", "kurdish_tv", "turkish_tv", "arabic_tv",
+             "irib_sepehr_tv", "english_tv", "afghan_tv", "others_tv"]
+    lines = ["#EXTM3U"]
+    for cat in cats:
+        for row in data.get(cat, []):
+            title = (row.get("title") or "").strip()
+            if not title:
+                continue
+            logo = row.get("remoteImageResource") or ""
+            group = (row.get("description") or "").strip()
+            for key in ("url", "backupUrl", "backupUrl1", "backupUrl2", "url2"):
+                u = (row.get(key) or "").strip()
+                if not u.startswith("http") or ".m3u8" not in u:
+                    continue
+                if "youtube" in u:
+                    continue
+                lines.append(f'#EXTINF:-1 tvg-logo="{logo}" group-title="{group}",{title}')
+                lines.append(u)
+    return "\n".join(lines)
 
 # ==============================
 # CHECK STREAM (HLS-aware, lenient)
