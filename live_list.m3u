@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/all.xml"
-# Built: 2026-12-11T10:57:21.577756+00:00 | 699 channels | 22 sources
+# Built: 2026-12-11T22:57:34.013685+00:00 | 883 channels | 23 sources
 #EXTINF:-1 tvg-id="24TV.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Turkey | News",24 TV (720p)
 https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png" group-title="Turkey | Series",A2TV (1080p)
@@ -20,14 +20,14 @@ https://live.al-zahratv.com/live/playlist.m3u8
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
 #EXTINF:-1 tvg-id="AltasTV.tr" tvg-logo="https://i.imgur.com/XaJ7fp6.png" group-title="Turkey | General",Altas TV (1080p) [?]
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="AnadoluNetTV.tr" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Turkey | General",Anadolu Net TV (1080p)
-https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+#EXTINF:-1 tvg-name="Anadolu Net TV" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Turkey | General",Anadolu Net TV (1080p)
+https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8#all
 #EXTINF:-1 tvg-id="ArasTV.tr" tvg-logo="https://i.imgur.com/JsDCyWG.png" group-title="Turkey | General",Aras TV (720p)
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="AS TV" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="Turkey | General",AS TV (1080p)
-https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8#all
+#EXTINF:-1 tvg-id="ASTV.tr" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="Turkey | General",AS TV (Turkiye) (1080p)
+https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-id="ATV.HD.tr" tvg-name="ATV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/atv-tr.png" group-title="Turkey | General",ATV (1080p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8#all
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8#top50
 #EXTINF:-1 group-title="Turkey | General",ALANYA ATV (720p)
 https://helga.iptv2022.com/sh/AlanyaTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ATVAvrupa.tr" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" group-title="Turkey | General",ATV Avrupa (576p) [?]
@@ -58,8 +58,8 @@ https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="BursaTV.tr" tvg-logo="https://i.imgur.com/9cl1MR8.png" group-title="Turkey | News",Bursa TV (720p) [?]
 https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
-#EXTINF:-1 tvg-id="CARTOON.NETWORK.tr" tvg-name="Cartoon Network" tvg-logo="https://www.cartoonnetwork.com.tr/static/img/cn-logo.png" group-title="Turkey | Kids",Cartoon Network
-http://176.65.153.40:6002/play/a013/index.m3u8#top50
+#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Turkey | Kids",Cartoon Network (Turkiye)
+http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="CayTV.tr" tvg-chno="7923" tvg-name="Cay TV" tvg-logo="https://i.imgur.com/ndupxwu.png" tvg-country="TR" tvg-language="tur" group-title="Turkey | News" nexus-score="0",Cay TV (1080i) (720p) [?]
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="CekmekoyTV.tr" tvg-logo="https://i.imgur.com/sjAGFWu.png" group-title="Turkey | General",Cekmekoy TV (1080p) [?]
@@ -76,7 +76,7 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 http://85.117.61.84/cnnturk/index.m3u8#all
 #EXTINF:-1 tvg-name="Deniz Postasi TV" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Turkey | General",Deniz Postasi TV (720p)
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8#all
-#EXTINF:-1 tvg-id="DHA.tr" tvg-logo="https://i.imgur.com/VZhag2x.png" group-title="Turkey | News",DHA (720p)
+#EXTINF:-1 tvg-id="DHA.tr" tvg-logo="https://i.imgur.com/VZhag2x.png" group-title="Turkey | News",DHA (720p) [?]
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyJr.tr" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" group-title="Turkey | Kids",Disney Jr. (Turkiye) (1080p) [?]
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
@@ -96,8 +96,8 @@ https://canli.edessatv.com/hls/stream.m3u8
 https://cdn.ekoturk.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="ERTV.tr" tvg-logo="https://i.imgur.com/VDGEPrD.png" group-title="Turkey | General",ERTV (1080p)
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:-1 tvg-id="ESTV.tr" tvg-logo="https://i.imgur.com/epAEBrp.png" group-title="Turkey | General",ES TV (720p)
-https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
+#EXTINF:-1 tvg-name="ES TV" tvg-logo="https://i.imgur.com/epAEBrp.png" group-title="Turkey | General",ES TV (720p)
+https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8#all
 #EXTINF:-1 tvg-name="ETV Kayseri" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" group-title="Turkey | General",ETV Kayseri (720p)
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="ETVManisa.tr" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="Turkey | General",ETV Manisa (1080p) [?]
@@ -112,7 +112,7 @@ https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FinansTurkTV.tr" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" group-title="Turkey | News",Finans Turk TV (720p)
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:-1 tvg-id="FinestTV.de" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="Turkey | Music",Finest TV (240p)
+#EXTINF:-1 tvg-id="FinestTV.de" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="Turkey | Music",Finest TV (240p) [?]
 https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="FlashHaberTV.tr" tvg-logo="" group-title="Turkey | News",Flash Haber TV (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
@@ -146,8 +146,8 @@ http://live.al-zahratv.com/live/playlist.m3u8
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-logo="https://i.imgur.com/wlfyj5l.png" group-title="Turkey | Entertainment",Kanal 7 Avrupa (1080p)
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-#EXTINF:-1 tvg-id="Kanal12.tr" tvg-logo="https://i.imgur.com/51xCkXG.png" group-title="Turkey | Religious",Kanal 12 (720p)
-https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
+#EXTINF:-1 tvg-name="Kanal 12" tvg-logo="https://i.imgur.com/51xCkXG.png" group-title="Turkey | Religious",Kanal 12 (720p)
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8#all
 #EXTINF:-1 tvg-id="Kanal15.tr" tvg-logo="https://i.imgur.com/wb1Cdc9.png" group-title="Turkey | General",Kanal 15 (720p)
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal23.tr" tvg-logo="https://i.imgur.com/3br8RCq.png" group-title="Turkey | News",Kanal 23 (1080p)
@@ -170,18 +170,18 @@ http://38.250.174.39:8199/play/a03r/index.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8#all
 #EXTINF:-1 tvg-id="KanalHayat.tr" tvg-logo="https://i.imgur.com/eikZj19.png" group-title="Turkey | Religious",Kanal Hayat (1080p) [?]
 https://tbn02a.ltnschedule.com/hls/nx21i.m3u8
-#EXTINF:-1 tvg-id="KanalV.tr" tvg-logo="https://i.imgur.com/7RNjTno.png" group-title="Turkey | General",Kanal V (720p)
-https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
+#EXTINF:-1 tvg-name="Kanal V" tvg-logo="https://i.imgur.com/7RNjTno.png" group-title="Turkey | General",Kanal V (720p)
+https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="KayTV.tr" tvg-logo="https://i.imgur.com/MymuDJ1.png" group-title="Turkey | General",Kay TV (720p)
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 #EXTINF:-1 tvg-name="Kayi TV" tvg-logo="https://www.kayitv.tv/assets/kayi-tv-logo.png" group-title="Turkey | General",Kayi TV (1080p)
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8#all
-#EXTINF:-1 tvg-name="Kent Turk" tvg-logo="https://i.imgur.com/FQKPjsm.png" group-title="Turkey | General",Kent Turk (1080p)
-https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8#all
+#EXTINF:-1 tvg-id="KentTurk.tr" tvg-logo="https://i.imgur.com/FQKPjsm.png" group-title="Turkey | General",Kent Turk (1080p)
+https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="KocaeliTV.tr" tvg-logo="https://i.imgur.com/LeTP4zq.png" group-title="Turkey | News",Kocaeli TV (1080p)
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="KonyaOlayTV.tr" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Turkey | General",Konya Olay TV (720p)
-https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
+#EXTINF:-1 tvg-name="Konya Olay TV" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Turkey | General",Konya Olay TV (720p)
+https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8#all
 #EXTINF:-1 group-title="Turkey | Music",KRAL POP (1080p)
 http://dygvideo.dygdigital.com/live/hls/kralpop
 #EXTINF:-1 tvg-id="KRT.tr" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Turkey | News",KRT TV (1080p)
@@ -202,8 +202,8 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91
 http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-name="MaviKaradeniz TV" tvg-logo="https://i.imgur.com/wyWappU.png" group-title="Turkey | News",MaviKaradeniz TV (720p)
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8#all
-#EXTINF:-1 group-title="Turkey | General",MC TV (720p)
-https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
+#EXTINF:-1 tvg-name="MC TV" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E" group-title="Turkey | General",MC TV (720p)
+https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8#all
 #EXTINF:-1 tvg-id="MeltemTV.tr" tvg-logo="https://i.imgur.com/C3m6w5S.png" group-title="Turkey | News",Meltem TV (720p)
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 #EXTINF:-1 tvg-id="MercanTV.tr" tvg-logo="https://i.imgur.com/3CWV8bS.png" group-title="Turkey | General",Mercan TV (576p)
@@ -220,7 +220,7 @@ https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Turkey | Documentary",National Geographic Wild (Turkiye) (1080p) [?]
 https://saran-live.ercdn.net/natgeowild/index.m3u8
-#EXTINF:-1 tvg-id="NOW TV"  group-title="Turkey | Entertainment",NOW (720p)
+#EXTINF:-1 tvg-id="NOW TV"  group-title="Turkey | Entertainment",NOW TV (720p)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Turkey | News",NTV (Turkiye) (1080p)
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
@@ -228,36 +228,36 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number1Damar.tr" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="Turkey | Music",NR1 DAMAR (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-name="Number 1 Dance" tvg-logo="https://i.ibb.co/kXFSFTN/nr1-dance.png" group-title="Turkey | Music",NR1 DANCE (720p)
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8#all
+#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-logo="https://i.imgur.com/ZM4PSyq.png" group-title="Turkey | Music",NR1 DANCE (720p)
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 #EXTINF:-1 tvg-id="Number1TV.tr" tvg-logo="https://i.imgur.com/02cDIBi.png" group-title="Turkey | Music",Number 1 TV (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="Turkey | News",OLAY TURK (1080p)
-https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:-1 tvg-id="On4TV.tr" tvg-logo="https://i.imgur.com/qGRa1KI.png" group-title="Turkey | Religious",On4 TV (1080p) [?]
-https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="OLAY TURK" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="Turkey | News",OLAY TURK (1080p)
+https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8#all
+#EXTINF:-1 tvg-id="On4TV.tr" tvg-name="On4 TV" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/qGRa1KI.png" group-title="Turkey | Religious" x-tier="community" x-status="verified" x-quality="720p",On4 TV (720p)
+https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PatiTV.tr" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png" group-title="Turkey | Documentary",Pati TV (1080p)
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-id="PersianaTurkiye.fr" tvg-logo="" group-title="Persian | Entertainment",Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PowerDance.tr" tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="Turkey | Music",Power Dance (1080p)
-https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 group-title="Turkey | Music",POWER LOVE (1080p)
-https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="POWER DANCE" tvg-logo="https://i.ibb.co/5hwZ7xw/power-dance.png" group-title="Turkey | Music",POWER DANCE (1080p)
+https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8#all
+#EXTINF:-1 tvg-name="POWER LOVE" tvg-logo="https://i.ibb.co/bJL1VnX/power-love.png" group-title="Turkey | Music",POWER LOVE (1080p)
+https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8#all
 #EXTINF:-1 tvg-id="PowerTV.tr" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="Turkey | Music",Power TV (Turkiye) (1080p)
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurkAkustik.tr" tvg-logo="https://i.imgur.com/driabBO.png" group-title="Turkey | Music",PowerTurk Akustik (1080p)
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 group-title="Turkey | Music",POWER TV AKUSTiK (1080p)
+https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="PowerTurk Slow" tvg-logo="https://i.ibb.co/R4pcKqK/powerturk-slow.png" group-title="Turkey | Music",PowerTurk Slow (1080p)
 https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8#all
 #EXTINF:33,POWER TURK TAPTAZE (1080p)
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-logo="https://i.imgur.com/9OPoXQG.png" group-title="Turkey | Music",PowerTurk TV (1080p)
-https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-logo="https://i.imgur.com/ZMKPAho.png" group-title="Other | Documentary",RTG TV (720p) [?]
 http://31.148.48.15/RTG_HD/index.m3u8
-#EXTINF:-1 tvg-id="Sat7Turk.cy" tvg-logo="https://i.imgur.com/cKQIK4i.png" group-title="Turkey | General",Sat 7 Turk (720p)
-https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Sat 7 Turk (1080p)
+https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ScienceVieTV.fr" tvg-logo="https://i.imgur.com/9ELsSMI.png" group-title="Other | Documentary",Science & Vie TV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="SemerkandTV.tr" tvg-logo="https://i.imgur.com/UVGGrQd.png" group-title="Turkey | General",Semerkand TV (1080p)
@@ -277,20 +277,20 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718
 #EXTINF:-1 tvg-id="StingrayNaturescape.ca" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Turkey | Music",Stingray Naturescape (1080p)
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="SunRTV.tr" tvg-logo="https://i.imgur.com/64tph9N.png" group-title="Turkey | General",SUN TV (720p)
-https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sun RTV" tvg-logo="https://i.imgur.com/64tph9N.png" group-title="Turkey | General",SUN TV (720p)
+https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="TBMMTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png" group-title="Turkey | News",TBMM TV (720p)
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 tvg-name="Tele1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tele1-tr.png" group-title="Turkey | News",Tele1
-https://tele1-live.ercdn.net/tele1/tele1.m3u8#top50
+#EXTINF:-1 tvg-id="Tele1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Turkey | General",Tele 1 (1080p)
+https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="TempoTV.tr" tvg-logo="https://i.imgur.com/tZpx32y.png" group-title="Turkey | General",Tempo TV (720p)
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 #EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-logo="https://i.imgur.com/VwWTnf0.png" group-title="Turkey | Documentary",TGRT Belgesel (576p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turkey | News",TGRT HABER (1080p)
 https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
-#EXTINF:-1 tvg-name="Tivi 6" tvg-logo="https://i.ibb.co/9H3DMWz/tivi6.png" group-title="Turkey | General",Tivi 6 (720p)
-https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8#all
+#EXTINF:-1 tvg-id="Tivi6.tr" tvg-logo="https://i.imgur.com/Mbi0jbz.png" group-title="Turkey | General",Tivi 6 (720p)
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 #EXTINF:-1 tvg-id="TivibuSpor.tr" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="Turkey | Sports",Tivibu Spor (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-id="TJKTV2.tr" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Turkey | Sports",TJK TV 2 (1080p) [?]
@@ -301,20 +301,20 @@ https://tjktv-live.tjk.org/tjktv.m3u8
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8#all
 #EXTINF:-1 tvg-id="TrabzonBuyuksehirBelediyesiTV.tr" tvg-logo="https://tbbweb.tv/img/logo.png" group-title="Turkey | General",Trabzon Buyuksehir Belediyesi TV
 https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8
-#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Turkey | Entertainment",TRT 1 (1440p)
-https://trt.daioncdn.net/trt-1/master.m3u8?app=web
-#EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Turkey | Documentary",TRT 2 (1440p)
+#EXTINF:-1 Yedek="https://tv-trt1.medya.trt.com.tr/master_1440.m3u8" Yedek2="http://176.65.146.171:9981/stream/channelid/602861748?profile=htsp" Yedek3="https://tv-trt1.medya.trt.com.tr/master_1080.m3u8" Yedek4="http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/2293/index.m3u8" Yedek5="http://89.187.191.41/TRT-1-HD-TR/video.m3u8" Yedek6="https://trt.daioncdn.net/trt-1/master_1080p.m3u8?app=web" Yedek7="https://tv-trt1.medya.trt.com.tr/master_1440.m3u8" Yedek8="https://vavoo.ahkm.workers.dev/?ID=2346924541a665ce2b020a" Yedek9="http://87.246.54.249:8080/TRT1/index.m3u8" tvg-id="TRT1 HD.tr" Yedek10="https://helga.iptv2022.com/sh/trt_1/tracks-v4a1/mono.m3u8?filter.tracks=a1v1v2v3v4" Yedek11="https://vavoo.to/vavoo-iptv/play/2346924541149e465206c7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/TRT_1_logo_%282012-2021%29.png" group-title="Turkey | Entertainment",TRT1 (720p)
+http://89.187.191.41/TRT-1-HD-TR/video.m3u8
+#EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Turkey | Documentary",TRT 2 G (1440p) [?]
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT3.tr" tvg-logo="https://i.imgur.com/JrWFwBd.png" group-title="Turkey | Sports",TRT 3 / TBMM TV (720p)
 https://tv-trt3.live.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTArabi.tr" tvg-logo="https://i.imgur.com/dEfI2M9.png" group-title="Turkey | News",TRT Arabi (1440p)
+#EXTINF:-1 tvg-id="TRTArabi.tr" tvg-logo="https://i.imgur.com/dEfI2M9.png" group-title="Turkey | News",TRT Arabi (1080p)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Turkey | General",TRT Avaz (1440p)
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Turkey | Documentary",TRT Belgesel (720p) [?]
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT.ÇOCUK.HD.tr" tvg-name="TRT Çocuk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-cocuk-tr.png" group-title="Turkey | Kids",TRT Cocuk (1440p)
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8#all
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Turkey | Kids",TRT Cocuk (1440p)
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="Turkey | Kids",TRT Diyanet Cocuk (1440p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTEBA.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png" group-title="Turkey | General",TRT EBA ORTAKUL (720p)
@@ -325,7 +325,7 @@ https://tv-e-okul00.medya.trt.com.tr/master.m3u8
 https://tv-e-okul02.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTGenc.tr" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Turkey | General",TRT Genc (1440p) [?]
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Turkey | News",TRT Haber (1440p)
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Turkey | News",TRT Haber (1080p)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="Turkey | Music",TRT Muzik (1440p)
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
@@ -355,19 +355,19 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee2
 http://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 tvg-id="TVNET.tr" tvg-name="TVNET" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tvnet-tr.png" group-title="Turkey | News",TVNET (1080p)
 https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8#all
-#EXTINF:-1 tvg-id="ÜLKE.TV.HD.tr" tvg-name="Ülke TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ulke-tv-tr.png" group-title="Turkey | News",Ulke TV (720p)
-https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8#all
-#EXTINF:-1 tvg-name="Urfa Natik TV" tvg-logo="https://i.imgur.com/8KO0uxn.png" group-title="Turkey | General",Urfa Natik TV (1080p)
-https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8#all
-#EXTINF:-1 tvg-id="Van65TV.tr" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" group-title="Turkey | General",Van 65 TV (720p)
-https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
+#EXTINF:-1 group-title="Turkey | News",ULKE TV (720p)
+https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
+#EXTINF:-1 tvg-id="UrfaNatikTV.tr" tvg-logo="https://i.imgur.com/8KO0uxn.png" group-title="Turkey | General",Urfa Natik TV (1080p)
+https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Van 65 TV" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" group-title="Turkey | General",Van 65 TV (720p)
+https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8#all
 #EXTINF:-1 tvg-id="VavTV.tr" tvg-logo="https://i.imgur.com/jw0gB8L.png" group-title="Turkey | Religious",Vav TV (1080p)
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WestAzerbaijanTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="Iran | General",Azarbayjan Gharbi (576p)
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 #EXTINF:-1 tvg-id="YOLTV.de" tvg-logo="https://i.imgur.com/rTBX6lS.png" group-title="Turkey | General",YOL TV (720p)
 https://live.yoltv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="4UTV.tr" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="Persian | Entertainment",4U TV (720p)
+#EXTINF:-1 tvg-id="4UTV.tr" tvg-logo="https://i.imgur.com/PexhKwp.png" group-title="Persian | Entertainment",4U (720p)
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="Turkey | News",A News (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
@@ -395,8 +395,8 @@ https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec
 #EXTINF:-1 tvg-id="RTGint.ru" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Other | Documentary",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
-#EXTINF:-1 tvg-name="Thaqalayn TV" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Turkey | General",Thaqalayn TV (480p)
-http://62.60.207.173:8080/hls/thaqalayn/index.m3u8#all
+#EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Turkey | Religious",Thaqalayn TV (480p)
+http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 #EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Turkey | General",TRT Kurdi (1440p)
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ZarokTV.tr" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="Turkey | Kids",Zarok TV Kurtce (1080p)
@@ -459,9 +459,9 @@ https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8#al
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 #EXTINF:-1 group-title="Turkey | General",PAZARCIK TV [?]
 https://pazarciktv.ozelip.net:3962/hybrid/play.m3u8
-#EXTINF:-1 group-title="Turkey | General",ORDU BEL TV (1080p)
-https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8
-#EXTINF:-1 group-title="Turkey | General",FiNEST TV
+#EXTINF:-1 tvg-name="Ordu Bel TV" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EOBT%3C/text%3E%3C/svg%3E" group-title="Turkey | General",Ordu Bel TV (1080p)
+https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8#all
+#EXTINF:-1 group-title="Turkey | General",FiNEST TV [?]
 http://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 group-title="Turkey | General",DAMAR TV
 https://tvsms.club/tv.php?kanal=damar&file=.m3u8
@@ -519,14 +519,12 @@ https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8
 #EXTINF:-1 group-title="Turkey | News",HABER 61 (720p)
 http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Turkey | Music",NR 1 TURK
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",NR1 Turk [?]
+https://stream-04.nyc.dailymotion.com/sec(yMMZhXcH3F9vUXdVEAQnDNP3hJ4V2z78wTX4NIALDYw)/dm/3/x67cguc/s/live-0.m3u8
 #EXTINF:-1 group-title="Turkey | General",NR 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
 #EXTINF:-1 group-title="Turkey | General",POWER TURK (1080p)
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
-#EXTINF:-1 group-title="Turkey | General",POWER TV AKUSTiK (1080p)
-https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turkey | General",TiViTURK [?]
 https://stream.tiviturk.de/live/tiviturk.m3u8
 #EXTINF:-1 group-title="Turkey | General",ISVICRE TV
@@ -535,10 +533,8 @@ https://i41.ozelip.com:3269/hybrid/play.m3u8
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 #EXTINF:-1 group-title="Turkey | General",SEMERKAND TV (1080p)
 http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-#EXTINF:-1 group-title="Turkey | General",SEMERKAND TV WAY [?]
-https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_6409fdaa68111.smil/playlist.m3u8
-#EXTINF:-1 group-title="Turkey | General",REHBER TV (720p)
-https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Rehber TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/rehber-tv-tr.png" group-title="Turkey | General",Rehber TV (720p)
+https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8#all
 #EXTINF:-1 group-title="Turkey | General",KANAL ON 4 TV [?]
 https://edge1.socialsmart.tv/on4/bant1/chunks.m3u8
 #EXTINF:-1 group-title="Turkey | General",MUKABELE TV (1080p)
@@ -557,10 +553,10 @@ https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8
 #EXTINF:-1 group-title="Turkey | News",GRT GAZIANTEP TV
 https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
-#EXTINF:-1 group-title="Turkey | General",GURBET 24 TV (1080p)
-http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8
-#EXTINF:-1 tvg-name="Hunat TV" tvg-logo="https://i.imgur.com/NrxHGnb.png" group-title="Turkey | News",Hunat TV (720p)
-https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8#all
+#EXTINF:-1 tvg-name="Gurbet 24 TV" tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EG2T%3C/text%3E%3C/svg%3E" group-title="Turkey | General",Gurbet 24 TV (1080p)
+http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8#all
+#EXTINF:-1 group-title="Turkey | News",HUNAT TV (720p)
+https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
 #EXTINF:-1 group-title="Turkey | General",IZMIR TIME 35 TV (1080p)
 https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8
 #EXTINF:-1 group-title="Turkey | General",IKRA TV
@@ -573,8 +569,8 @@ https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8
 https://cdn-tokattv.yayin.com.tr/tokattv/tokattv/chunklist.m3u8
 #EXTINF:-1 group-title="Turkey | General",BELEMTURK [?]
 https://edge.socialsmart.tv/belemturktv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-name="NR1 FASHION ONE" tvg-logo="https://i.ibb.co/HV0x9JZ/fashion-one.png" group-title="Turkey | General",NR1 FASHION ONE (720p)
-http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8#all
+#EXTINF:-1 tvg-name="NR1 FASHION ONE" tvg-id="" tvg-logo="https://i.ibb.co/HV0x9JZ/fashion-one.png" group-title="Turkey | Music",NR1 FASHION ONE (720p)
+http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
 #EXTINF:-1 Yedek="http://stream.tvcdn.net/eglence/a2.m3u8" Yedek2="http://95.174.71.114/TR-A2/index.m3u8" Yedek3="https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8" Yedek4="http://89.187.191.41/A2-HD-TR/video.m3u8" Yedek5="https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8" tvg-id="A2 HD.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/e/e8/A2_logosu.jpg" group-title="Turkey | Series",A2 (1080p)
 http://89.187.191.41/A2-HD-TR/video.m3u8
 #EXTINF:-1 tvg-id="Tlc.tr" tvg-name="Tlc tv" tvg-logo="https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/dfkb47c-ad6b340f-7b45-4330-b683-e1ecdbce7cbb-2363553490.jpg" group-title="Turkey | Entertainment",TLC (720p)
@@ -639,7 +635,7 @@ https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8
 https://bravoohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CafeFilm.ir" tvg-logo="" group-title="Iran | Movies",Cafe Film
 https://cafefhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="CafeTradeTV.ir" tvg-logo="https://i.ibb.co/GW4cMfc/cafe-trade-tv.png" group-title="Iran | General",Cafe Trade TV [?]
+#EXTINF:-1 tvg-id="CafeTradeTV.ir" tvg-logo="https://i.ibb.co/GW4cMfc/cafe-trade-tv.png" group-title="Iran | General",Cafe Trade [?]
 https://cafetradehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.us" tvg-logo="https://i.imgur.com/igskUo0.png" group-title="Other | News",Channel One [?]
 https://pemirateshls.persiana.live/hls/stream.m3u8
@@ -667,7 +663,7 @@ https://ncdn.telewebion.ir/fars/live/playlist.m3u8
 https://fxtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FX2.ir" tvg-logo="" group-title="Iran | Entertainment",FX 2
 https://toonixhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="GanjeHozourTV.us" tvg-logo="https://i.imgur.com/TnQYtKh.png" group-title="Persian | Religious",Ganj e Hozour TV (1080p)
+#EXTINF:-1 tvg-id="GanjeHozourTV.us" tvg-logo="https://i.imgur.com/TnQYtKh.png" group-title="Persian | Religious",Ganje Hozour (1080p)
 https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GEM24B.tr" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="Persian | Music",GEM 24B [?]
 https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
@@ -785,8 +781,8 @@ https://ncdn.telewebion.ir/irinn/live/playlist.m3u8
 https://ncdn.telewebion.ir/esfahan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="JahanbinTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/4/4a/Shahrekord_Jahanbin.svg/960px-Shahrekord_Jahanbin.svg.png" group-title="Iran | General",Jahanbin (576p)
 https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8
-#EXTINF:-1 tvg-id="KalemehTV.uk" tvg-chno="8458" tvg-name="Kalemeh TV" tvg-logo="https://i.imgur.com/RsKKULI.png" tvg-country="UK" tvg-language="fas" group-title="Persian | Religious" nexus-score="100",Kalemeh TV
-https://klmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/kalemeh_tv.png" group-title="Persian | Religious",Kalemeh TV (1080p)
+https://player.kalemeh.tv/live/ngrp:kalemeh_all/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalJadid.uk" tvg-logo="https://i.imgur.com/7oGGgfD.png" group-title="Persian | General",Kanal Jadid
 https://kjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="KermanTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kerman_irib_logo_%28blue_version%29.png/960px-Kerman_irib_logo_%28blue_version%29.png" group-title="Iran | General",Kerman (576p)
@@ -817,7 +813,7 @@ https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202
 https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MBC Persia" tvg-logo="https://www.aparatchi.com/images/chanells-logo/mbcpersia.svg" group-title="Persian | Entertainment",MBC Persia (1080p)
 https://hls.mbcpersia.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MetaFilmTV.ir" tvg-logo="" group-title="Iran | Movies",Meta Film TV
+#EXTINF:-1 tvg-id="MetaFilmTV.ir" tvg-logo="" group-title="Iran | Movies",Meta Film
 https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MihanTV.ir" tvg-logo="https://i.imgur.com/XEMsM7w.png" group-title="Persian | News",Mihan (1080p)
 https://iptv.mihantv.com/mihantv/playlist.m3u8
@@ -843,7 +839,7 @@ https://ncdn.telewebion.ir/noor/live/playlist.m3u8
 https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
 #EXTINF:-1 tvg-id="OfoghTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/fe/Ofogh_TV_logo.svg/960px-Ofogh_TV_logo.svg.png" group-title="Iran | Documentary",Ofogh (1080p)
 https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8
-#EXTINF:-1 tvg-id="OmideIranTV.us" tvg-logo="https://i.imgur.com/CeMf68L.png" group-title="Persian | Entertainment",Omide Iran
+#EXTINF:-1 tvg-id="OmideIranTV.us" tvg-logo="https://i.imgur.com/CeMf68L.png" group-title="Persian | Entertainment",Omid Iran
 https://oitnhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="OXIRTV.ir" tvg-logo="https://i.imgur.com/MGMhUDx.png" group-title="Iran | Entertainment",OXIR TV
 https://hls.oxir.live/hls/stream.m3u8
@@ -877,13 +873,13 @@ https://irhls.persiana.live/hls/stream.m3u8
 https://junhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaKorea.fr" tvg-logo="https://i.imgur.com/si2ZnIA.png" group-title="Persian | Series",Korea
 https://korhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PersianaLatino.fr" tvg-logo="" group-title="Persian | Movies",Persiana Latino [?]
-https://latinohls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/persiana_latino_1.png" group-title="Persian | Movies",Persiana Latino
+https://ca.onetvapi.win:8443/latinohls.persiana.live/hls/stream.m3u8?token=onetv202
 #EXTINF:-1 tvg-id="PersianaMedical.fr" tvg-logo="" group-title="Persian | General",Medical
 https://phd2hls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaNostalgia.fr" tvg-logo="https://i.imgur.com/SWO9CKA.png" group-title="Persian | Music",Nostalgia
 https://noshls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PersianaPlus.fr" tvg-logo="https://i.imgur.com/0xttibX.png" group-title="Persian | Movies",Persiana+
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/persiana_hd_1.png" group-title="Persian | Movies",Persiana+ (720p)
 https://euhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaReality.fr" tvg-logo="" group-title="Persian | Entertainment",Persiana Reality [?]
 https://twohls.persiana.live/hls/stream.m3u8
@@ -893,7 +889,7 @@ https://onehls.persiana.live/hls/stream.m3u8
 https://kphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaTravel.fr" tvg-logo="" group-title="Persian | Documentary",Travel
 https://ptravelhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PersianaVibe.fr" tvg-logo="" group-title="Persian | Music",Persiana Vibe
+#EXTINF:-1 tvg-id="PersianaVibe.fr" tvg-logo="" group-title="Persian | Music",Persiana Rap
 https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PMC.ae" tvg-logo="https://i.imgur.com/AbrHI7K.png" group-title="Persian | Music",PMC (1080p)
 https://pmchls.wns.live/hls/stream.m3u8
@@ -909,6 +905,8 @@ https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RaheNejatTV.us" tvg-logo="" group-title="Persian | Religious",Rahe Nejat TV (720p)
 https://hls.rahenejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RasoulallahTv.ir" tvg-logo="https://i.imgur.com/Jh5ADee.png" group-title="Iran | Religious",RasoulallahTv (1080p)
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="RazaviTV.ir" tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default" group-title="Iran | General",Razavi (720p)
 https://ncdn.telewebion.ir/razavi/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RJTV.us" tvg-logo="https://i.imgur.com/a1zuW2C.png" group-title="Persian | Music",RJTV (1080p)
@@ -959,13 +957,13 @@ https://ncdn.telewebion.com/tekyemadahi/live/playlist.m3u8
 https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 #EXTINF:-1 tvg-id="TMTV.us" tvg-logo="https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png" group-title="Persian | General",TM TV (United States) (720p)
 https://hls.tmtv.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="TVITN.ir" tvg-logo="https://i.imgur.com/U4sKHWy.png" group-title="Iran | Entertainment",TV ITN
+#EXTINF:-1 tvg-id="TVITN.ir" tvg-logo="https://i.imgur.com/U4sKHWy.png" group-title="Iran | Entertainment",ITN
 https://itnhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVANava.ir" tvg-logo="https://i.imgur.com/JRxrsrw.png" group-title="Iran | General",TVA Nava (720p)
 https://ncdn.telewebion.ir/nava/live/playlist.m3u8
 #EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" group-title="Iran | Sports",Varzesh (1080p)
 https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
-#EXTINF:-1 tvg-id="VelayatTVNetwork.us" tvg-logo="https://i.imgur.com/bRQSzhs.png" group-title="Iran | Religious",Velayat TV Network (480p) [?]
+#EXTINF:-1 tvg-id="VelayatTVNetwork.us" tvg-logo="https://i.imgur.com/bRQSzhs.png" group-title="Iran | Religious",Velayat TV Network (480p)
 https://nl.livekadeh.com/hls2/velayattv.m3u8
 #EXTINF:-1 tvg-id="VoATVPersian.us" tvg-logo="https://i.imgur.com/TmqComb.png" group-title="Persian | News",VOA Persian (1080p)
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
@@ -975,7 +973,7 @@ https://ncdn.telewebion.ir/taban/live/playlist.m3u8
 https://live.yourtime.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ZagrosTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" group-title="Iran | General",Zagros (576p)
 https://ncdn.telewebion.ir/zagros/live/playlist.m3u8
-#EXTINF:-1 tvg-id="AlWilayah.ir" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="Iran | Religious",Al Wilayah (720p) [?]
+#EXTINF:-1 tvg-id="AlWilayah.ir" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="Iran | Religious",Al Wilayah (720p)
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 #EXTINF:-1 tvg-id="AsilTV.ir" tvg-logo="https://i.imgur.com/gROQqFD.png" group-title="Iran | General",Asil TV (576p)
 https://live.asil.tv/asiltv/index.m3u8
@@ -987,12 +985,18 @@ https://live.presstv.co.uk/hls/ifilmen.m3u8
 https://ncdn.telewebion.ir/presstv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="Iran | News",Press TV French (1080p)
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="WiseHumanTv.ir" tvg-logo="https://i.imgur.com/BT7EtfB.png" group-title="Iran | Religious",WiseHumanTv (1080p)
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:0 tvg-country="IR" tvg-logo="" group-title="Persian | News",Iran International1 (720p)
 https://live.playstop.live/LS-63503-1/tracks-v2a1/mono.m3u8
 #EXTINF:-1 tvg-id="4Sports.fr" tvg-logo="https://i.ibb.co/RTVXW2gj/Screenshot-2025-05-18-231648.png" group-title="Other | Sports",4 Sport [?]
 https://pepsi.abntv.live/hls/4spstream.m3u8
-#EXTINF:-1 tvg-id="AraTV.ir" tvg-logo="https://i.ibb.co/dwSHt2SG/Ara.png" group-title="Iran | General",Ara [?]
-https://ncdn.telewebion.com/ara/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Aflak (576p)
+https://ncdn.telewebion.net/aflak/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Amouzesh (576p)
+https://ncdn.telewebion.net/amouzesh/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Iran | General",Ara (720p)
+https://ncdn.telewebion.net/ara/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir" tvg-logo="https://i.postimg.cc/s2NY6ZrF/assirattv.png" group-title="Iran | Religious",Assirat TV (1080p)
 https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 #EXTINF:-1 tvg-id="GEMDramaPlus.tr" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_7.png" group-title="Persian | Series",GEM Drama Plus [?]
@@ -1007,8 +1011,8 @@ https://still-mud-3642.nqanzvyuupxwcahtfq.workers.dev/?url=https://ca-rt.onetv.a
 https://wild-dawn-81ef.srmhoburfqyupzwxbu.workers.dev/?url=https://ca-rt.onetv.app/gemseries/index-0.m3u8
 #EXTINF:-1 tvg-id="GEMSeriesPlus.tr" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_33.png" group-title="Persian | Series",GEM Series Plus [?]
 https://still-mud-3642.nqanzvyuupxwcahtfq.workers.dev/?url=https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8
-#EXTINF:-1 tvg-id="HamoonTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/b/bc/Zahedan_Hamoon.png" group-title="Iran | General",Hamoon [?]
-https://ncdn.telewebion.com/hamoon/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Iran | General",Hamoon (576p)
+https://ncdn.telewebion.net/hamoon/live/playlist.m3u8
 #EXTINF:-1 tvg-id="HealthMediaTV.us" tvg-logo="https://i.imgur.com/x3lIyG9.png" group-title="Other | General",Health Media TV (720p) [?]
 https://6n3yowknl9ok-hls-live.5centscdn.com/HMN/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-logo="https://i.imgur.com/pDdUvz7.png" group-title="Persian | Religious",Imam Hussein TV 1 (1080p)
@@ -1033,14 +1037,14 @@ https://ca1.buximedia.com/itv/love2/tracks-v1a1/mono.m3u8
 https://ncdn.telewebion.com/karoon/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Ketabnama.ir" tvg-logo="https://static.telewebion.com/channelsLogo/cd0ff86a-5976-402b-b953-96ede1f79caa/default" group-title="Iran | General",Ketabnama [?]
 http://ncdn.telewebion.com/ketabnama/live/playlist.m3u8
-#EXTINF:-1 tvg-id="KhalijeFarsTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/7/7c/Bandar_KHALI_J_e_FARS_TV.svg/290px-Bandar_KHALI_J_e_FARS_TV.svg.png" group-title="Iran | General",Khalij-e Fars [?]
-https://ncdn.telewebion.com/khalijefars/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Khalije Fars (576p)
+https://ncdn.telewebion.net/khalijefars/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NamaTV.ir" tvg-logo="https://i.ibb.co/WvrqnrZ5/nama.png" group-title="Iran | General",Nama TV [?]
 https://ncdn.telewebion.com/nama/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NamaquranTV.ir" tvg-logo="https://static.telewebion.com/channelsLogo/32904008-39bd-48a6-b4c7-2ea26f4a4eb8/default" group-title="Iran | Religious",Namaquran [?]
 https://ncdn.telewebion.com/namaquran/live/playlist.m3u8
-#EXTINF:-1 tvg-id="NoorTV.ir" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/288px-Qum_Noor_TV.svg.png" group-title="Iran | General",Noor [?]
-https://ncdn.telewebion.com/noor/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Iran | General",Noor (576p)
+https://ncdn.telewebion.net/noor/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Palestinetv.ir" tvg-logo="https://i.ibb.co/svrZNZTX/Palestine.png" group-title="Iran | General",Palestine [?]
 https://ncdn.telewebion.com/palestine/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ParnianTV.ca" tvg-logo="https://i.imgur.com/J8ejADF.png" group-title="Persian | General",Parnian TV (720p) [?]
@@ -1059,6 +1063,8 @@ https://tixbolt.com/royaltv/index.fmp4.m3u8
 https://ncdn.telewebion.com/sabz/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SarbedaranTV.ir" tvg-logo="https://static.telewebion.com/channelsLogo/ad6e035d-4215-4d88-a25e-da6ff8e0526f/default" group-title="Iran | General",Sarbedaran [?]
 https://ncdn.telewebion.com/sarbedaran/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Sepehr (720p)
+https://ncdn.telewebion.net/sepehr/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SolhSports.af" tvg-logo="https://www.lyngsat.com/logo/tv/ss/solhsports-af.png" group-title="Other | Sports",Solh Sports [?]
 https://wo.cma.footballii.ir/hls2/solh.m3u8
 #EXTINF:-1 tvg-id="TekyesokhanraniTV.ir" tvg-logo="https://static.telewebion.com/channelsLogo/9a33a2de-40df-479c-9d29-c4a55122faab/default" group-title="Iran | General",Tekyesokhanrani [?]
@@ -1119,8 +1125,6 @@ https://operativmm.az/tvs/space/stream8/index.m3u8
 https://operativmm.az/tvs/arb24/stream/index.m3u8
 #EXTINF:-1 tvg-id="AzadTV.az" tvg-logo="https://i.imgur.com/rDYSoRL.png" group-title="Azerbaijan | General",Azad TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-id="SesTV.az" tvg-logo="https://static-media.streema.com/media/cache/3e/fb/3efb133741549123233a38b37113c293.jpg" group-title="Azerbaijan | General",Ses TV [?]
-http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
 #EXTINF:-1 tvg-id="ShowPlusTV.az" tvg-logo="https://i.imgur.com/Je2DGSG.jpg" group-title="Azerbaijan | Entertainment",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 tvg-id="FREEDOM.ua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png" group-title="Other | News",FREEDOM (1080p)
@@ -1132,7 +1136,7 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=20
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Other | Sports",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Other | Sports",Belarus-5 (1080p)
-https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Other | Sports",NHL Network (1080p)
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="M4Sport.hu" tvg-logo="https://i.imgur.com/TQ4uJZk.png" group-title="Other | Sports",M4 Sport (1080p)
@@ -1141,7 +1145,7 @@ http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="Other | Sports",L'Equipe (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:-1 tvg-id="QazSport.kz" tvg-logo="https://i.imgur.com/UDJ0P5Q.png" group-title="Other | Sports",QazSport (480p)
+#EXTINF:-1 tvg-id="QazSport.kz" tvg-logo="https://i.imgur.com/UDJ0P5Q.png" group-title="Other | Sports",QazSport (1080p)
 https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPSport.pl" tvg-logo="https://i.imgur.com/JUZDOCO.png" group-title="Other | Sports",TVP Sport (720p)
 http://91.226.96.110:5555/tvpsport/index.m3u8
@@ -1159,7 +1163,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
 https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 #EXTINF:-1 tvg-id="FloHockey.us" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="Other | Sports",FloHockey (1080p)
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Other | Sports",FUEL TV (1080p)
+#EXTINF:-1 tvg-id="FUELTV.pt" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Other | Sports",FUEL TV (720p)
 https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Other | Sports",Trace Sport Stars (1080p)
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
@@ -1171,6 +1175,8 @@ https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSport.se" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" group-title="Other | Sports",Pluto TV Sport
 https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
+#EXTINF:-1 tvg-id="FightNetwork.ca" tvg-logo="https://i.imgur.com/vlKPZHR.png" group-title="Azerbaijan | General",Fight Network (720p)
+https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Other | Sports",Fubo Sports Network (1080p)
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="Azerbaijan | Sports",NBC Sports NOW (1080p)
@@ -1187,8 +1193,6 @@ https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/0734ee9d-7417-4f53-a092-e29d6e8146ee-width200-quality90.jpeg" group-title="Other | Sports",Monster Jam (720p)
 https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
-#EXTINF:-1 tvg-id="NauticalChannel.it" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Azerbaijan | General",Nautical Channel (720p)
-https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Other | Kids",Carousel (576p)
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-logo="https://i.imgur.com/AOaZmlS.png" group-title="Azerbaijan | General",MTV Biggest Pop (1080p)
@@ -1231,8 +1235,8 @@ https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Other | News",Euronews russian (720p)
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" group-title="Other | News",Al Jazeera (1080p)
-https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aljazeera English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Al_Jazeera_English_Logo.png/320px-Al_Jazeera_English_Logo.png" group-title="Other | News",Aljazeera (1080p)
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 #EXTINF:-1 tvg-id="SkyNews.ie" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="Other | News",Sky News (1080p)
 https://xumo-drct-skynews-nc91a.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" group-title="Other | News",France 24 (1080p)
@@ -1279,8 +1283,6 @@ https://ncdn.telewebion.ir/radiotehran/live/playlist.m3u8
 https://ncdn.telewebion.ir/radioziarat/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="رادیو فرهنگ" tvg-logo="https://static.telewebion.ir/channelsLogo/2016a911-5b68-4e64-a68b-b130fc065546/default" group-title="Iran | Entertainment",Radio Farhang (576p)
 https://ncdn.telewebion.ir/radiofarhang/live/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="رادیو جوان" tvg-logo="https://static.telewebion.ir/channelsLogo/YzFkOTVmNDI3NTI4MDkzYTEwMWQzNDIyNzhhZmM3NzhmMzc4MTExOTVjYzJmYzI1OWMwOTE5MzM0ZTVkZTVjYQ/default" group-title="Iran | Entertainment",Radio Javan (576p)
-https://ncdn.telewebion.ir/radiojavan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="رادیو پیام" tvg-logo="https://static.telewebion.ir/channelsLogo/OGRiM2I1ZjY3ZmNlOTdlMTgwYjk1MTg1YWY3MDYyYWIwMzZiYzJjNzgzNTViYTIzYWMwNTg3MzFlYjRmZTNhNQ/default" group-title="Iran | Entertainment",Radio Payam (576p)
 https://ncdn.telewebion.ir/radiopayam/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="رادیو سلامت" tvg-logo="https://static.telewebion.ir/channelsLogo/MTFkZDZlMWM2OTJlYWJiZDFkMWZjZTc2ZmRjYmJiODhlOTUzNWZiN2MzYWFhNGExOTk4ZjBhYzA3ZmEwOGY4Mw/default" group-title="Iran | General",Radio Salamat (576p)
@@ -1329,8 +1331,8 @@ https://nethls.wns.live/hls/stream.m3u8
 https://hls.sunmusic.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Iran International Radio" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/iraninternationalradio.default.png" group-title="Persian | News",Radio Iran International
 https://radio.iraninternational.app/iintl_c
-#EXTINF:-1 tvg-id="" tvg-name="Radio Farda" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/radiofarda.default.svg" group-title="Persian | News",Radio Farda
-https://stream.radiojar.com/cp13r2cpn3quv
+#EXTINF:-1 tvg-logo="" group-title="Persian | News",Radio Farda (576p)
+https://rfe-ingest.akamaized.net/hls/live/2033042/tvmc01/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio Hamrah" tvg-logo="https://www.parsatv.com/index_files/channels/radiohamrah.jpg" group-title="Persian | News",Radio Hamrah [?]
 https://stream-148.zeno.fm/nezaycc28vzuv
 #EXTINF:-1 tvg-id="" tvg-name="KIRN 670" tvg-logo="https://www.parsatv.com/index_files/channels/kirn.jpg" group-title="Persian | News",KIRN 670
@@ -1357,8 +1359,6 @@ https://s5.radio.co/sf0a1af54c/listen
 https://radio.mihantv.com/mihan
 #EXTINF:-1 tvg-id="" tvg-name="iFilm English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/IFilm_Logo.png/320px-IFilm_Logo.png" group-title="Iran | Movies",iFilm Englisi [?]
 https://live.presstv.ir/hls/ifilmen.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Aljazeera English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Al_Jazeera_English_Logo.png/320px-Al_Jazeera_English_Logo.png" group-title="Other | News",Aljazeera Englisi (1080p)
-https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="France 24 EN" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/france24.default.svg" group-title="Other | News",France 24 EN (720p)
 https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DW News" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/dwdeutschewelle.default.svg" group-title="Other | News",DW News (1080p)
@@ -1383,8 +1383,8 @@ https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8?renditions
 #EXTINF:-1 tvg-id="" tvg-name="Fashion TV" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/fashiontv.default.svg" group-title="Other | Entertainment",Fashion TV (1080p)
 https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Al Jazeera Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Al_Jazeera_English_channel_logo.svg/320px-Al_Jazeera_English_channel_logo.svg.png" group-title="Other | News",Al Jazeera Arabic
-https://live-hls-web-aja.getaj.net/AJA/01.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Aljazeera Arabic (1080p)
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Al Arabiya" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Al_Arabiya_Logo.png/320px-Al_Arabiya_Logo.png" group-title="Other | News",Al Arabiya
 https://av.alarabiya.net/alarabiapublish/alarabiya_1080p/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="True-Crime" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/truecrime.default.svg" group-title="Other | General",True-Crime (1080p)
@@ -1401,7 +1401,375 @@ https://zedhls.wns.live/hls/stream.m3u8
 https://setarehhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Ekol Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png" group-title="Turkey | Sports",Ekol Sports
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8#all
+#EXTINF:-1 tvg-id="Haber61TV.tr" tvg-chno="7979" tvg-name="Haber61 TV" tvg-logo="https://i.imgur.com/2a2XUKl.png" tvg-country="TR" tvg-language="tur" group-title="Turkey | News" nexus-score="100",Haber61 TV (720p)
+https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-chno="7901" tvg-name="Afroturk TV" tvg-logo="https://i.imgur.com/fWlLvRA.png" tvg-country="TR" tvg-language="eng;fra" group-title="Turkey | General" nexus-score="0",Afroturk TV (1080p) [?]
 https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="NaturalTV.tr" tvg-chno="8023" tvg-name="Natural TV" tvg-logo="https://i.imgur.com/rfcJ674.png" tvg-country="TR" tvg-language="eng;fra" group-title="Turkey | General" nexus-score="0",Natural TV (1080p) [?]
 https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Persian | Entertainment",Manoto TV (IR) [?]
+https://ca-rt.onetv.app:443/manototv/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Persian | News",BBC Persian (IR) [?]
+https://bc-pn.onetv.app/x=3/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2_akamai_hls_live.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Persian | News",Iran International (IR) (720p)
+https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Persian | General",Tapesh TV (1080p)
+http://iptv.tapesh.tv/tapesh/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Persian | General",Tapesh TV (Server 2) [?]
+https://ca-rt.onetv.app:8443/TapeshAmerica/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Persian | General",Tapesh TV (Plus, Server 2) [?]
+https://ca-rt.onetv.app:8443/TAPESH/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | General",ITN (Server 2) [?]
+https://ca-rt.onetv.app:8443/ITN/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/iran_ind_tv.png" group-title="Other | General",Iran Independent TV (720p)
+https://mediamtx.elitelatrade.com/live/stream/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",AFN Music (720p)
+http://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/t2_music.png" group-title="Other | Music",T2 America [?]
+https://ca-rt.onetv.app/T2America/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/t2_music.png" group-title="Other | Music",T2 International [?]
+https://ca-rt.onetv.app/T2International/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/kmc.png" group-title="Other | Music",KMC [?]
+https://ca-rt.onetv.app/kmc/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",PMC MUSIC (Server 2) [?]
+https://ca-rt.onetv.app:8443/PMCMusic/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",RadioJavan (Server 2, IR) [?]
+https://ca-rt.onetv.app:8443/RJTV/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/didar_tv.png" group-title="Other | General",Didar TV
+https://ca.onetvapi.win:8443/hls.oxir.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Iran | Entertainment",AVA Family (Server 2) [?]
+https://ca-rt.onetv.app:8443/AVAFamily/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Persian | Entertainment",Gem TV (Server 2) [?]
+https://ca-rt.onetv.app:8443/gemb/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Persian | Series",Gem Series (Server 2) [?]
+https://ca-rt.onetv.app:8443/gemseries/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/persiana_two_1.png" group-title="Persian | General",Persiana Two
+https://ca.onetvapi.win:8443/twohls.persiana.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/didaniha_tv.png" group-title="Other | General",Didaniha TV (720p)
+https://932y493eljv8-hls-live.5centscdn.com/didiptv3/aniha3.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/itc_tv.png" group-title="Other | General",ITC TV [?]
+https://stream.castr.com/6762194902ac17bd275d775c/live_4f894a10bcd811efba81b178a13fa3de/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/khatereh_tv.png" group-title="Other | General",Khatereh TV [?]
+https://ca-rt.onetv.app/Khatereh/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/khane_honarmandan.png" group-title="Other | General",Khane Honarmandan [?]
+https://ca-rt.onetv.app/Khanehonarmandan/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/khane_honarmandan.png" group-title="Other | General",Khane Honarmandan (IR) [?]
+https://ca-rt.onetvapi.win/Khanehonarmandan/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/amg_tv.png" group-title="Other | Movies",AMG TV [?]
+https://ca-rt.onetv.app/AMG/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Movies",FX 1 TV (IR) [?]
+https://ca.onetvapi.win:8443/fxtvhls.wns.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Series",FX 3 TV [?]
+https://ca-rt.onetv.app:8443/fx3tv/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/family_24_tv.png" group-title="Other | Movies",Family 24 TV [?]
+https://family24hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/box_247_tv.png" group-title="Iran | Entertainment",247 Box TV (IR)
+https://ca.onetvapi.win:8443/hls.247box.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Movies",SL 1 (IR)
+https://ca.onetvapi.win:8443/slonehls.wns.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Movies",SL 2 (IR)
+https://ca.onetvapi.win:8443/sltwohls.wns.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/max_tv.png" group-title="Other | Movies",Max TV
+https://ca.onetvapi.win:8443/maxtvhls.wns.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/metafilm_tv.png" group-title="Other | Movies",Meta Film (IR)
+https://ca.onetvapi.win:8443/metafilmhls.wns.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/today_tv.png" group-title="Other | Movies",Today TV [?]
+https://todayhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/tapesh_2_movies.png" group-title="Persian | Movies",T2 Movies (IR) [?]
+https://ca-rt.onetvapi.win/T2Movies/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/grand_cinema.png" group-title="Other | Movies",Grand Cinema (IR)
+https://ca.onetvapi.win:8443/gcinemahls.wns.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Movies",VOX 2 [?]
+https://ca.onetvapi.win:8443/cdn.northtelecom.org/VOX2.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/glv_tv.png" group-title="Other | General",GLV TV [?]
+https://38b3095.online-server.cloud/hls/live.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Andisheh [?]
+https://ca-rt.onetv.app/Andisheh/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/alternative_shorai.png" group-title="Other | General",Alternative Shorai (1080p)
+https://hlspackager.akamaized.net/live/DB/ALTERNATIVE_SHORAI_TV/HLS/ALTERNATIVE_SHORAI_TV.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/kalemeh_tv.png" group-title="Persian | Religious",Kalemeh TV (IR) [?]
+https://ca-rt.onetv.app:8443/kalemehtv/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/iran_e_farda.png" group-title="Other | General",Iran-e Farda (IR)
+https://ca.onetvapi.win:8443/hls.iranfarda.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Bravo TV
+https://ca.onetvapi.win:8443/bravoohls.wns.live/hls/stream.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Ayeneh TV [?]
+https://2nbyjjx7y53k-hls-live.5centscdn.com/cls040318/b0d2763968fd0bdd2dc0d44ba2abf9ce.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/novintv.png" group-title="Other | General",Novin TV [?]
+https://novin-tv.icdndhcp.com/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/lenz_sport.png" group-title="Other | Sports",Lenz Sport Plus [?]
+http://5.123.1.8:80/wh7f454c46tw698503064_282586153/PLTV/88888888/224/3221226614/index.m3u8?tenantId=9805
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Rudaw (1080p)
+https://live.rudaw.net/hls/rudaw-tv/master.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Kurdsat (1080p)
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Kurdmax [?]
+https://6476e46b58f91.streamlock.net/liveTrans/KURDB3388/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Kurdmax (Server 2) [?]
+https://ca-rt.onetv.app:8443/KurdMaxbb/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Turkey | Entertainment",Kurdmax Show [?]
+https://6476e46b58f91.streamlock.net/liveTrans/SHOWS123/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Turkey | Entertainment",Kurdmax Show (Server 2) [?]
+https://ca-rt.onetv.app:8443/KurdmaxShow/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Kurdmax Music [?]
+https://6476e46b58f91.streamlock.net/music/MUSIC2402/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/nrt_2.png" group-title="Other | General",NRT 2 [?]
+https://ca-rt.onetv.app/NRT2/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | General",AVA TV [?]
+http://wowzaprod219-i.akamaihd.net/hls/live/1003949/c9aa559e/c9aa559e_1_3310000/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Tishk [?]
+https://tishk-tv.ikoflix.com/hls/tishk-tv.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/speda_tv.png" group-title="Other | General",Speda TV [?]
+https://spedanet.store/upload/images/spedahd.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/speda_tv.png" group-title="Other | General",Speda Drama [?]
+https://spedanet.online/upload/images/spedadrama.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/payam_tv.png" group-title="Other | General",Payam TV (720p)
+https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/azhin_tv.png" group-title="Other | General",Azhin TV [?]
+https://ca-rt.onetv.app/hls/azhintv/index.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/channel8_tv.png" group-title="Other | News",Channel 8 (1080p)
+https://live.channel8.com/Channel8-Kurdish/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Sterk [?]
+https://5dab1db4b25fe.streamlock.net/sterk/sterktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Gali Kurdistan (1080p)
+https://live.host247.net/gk/gksat/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",Afarin Kids (1080p)
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",Afarin Baxcha [?]
+https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/waar_tv.png" group-title="Other | General",Waar TV
+https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/kurdistan_24.png" group-title="Other | News",Kurdistan 24 [?]
+https://d1x82nydcxndze.cloudfront.net/live/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Kurdmax (Kurmanci) [?]
+https://6476e46b58f91.streamlock.net/liveTrans/KURDS2211/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Turkey | Entertainment",Kurdmax Show (Kurmanci) [?]
+https://6476e46b58f91.streamlock.net/liveTrans/SHOWB234/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/ronahi_tv.png" group-title="Other | General",Ronahi TV [?]
+https://ca-rt.onetv.app/Ronahi/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/jin_tv.png" group-title="Other | News",Jin TV
+https://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/medya_haber_tv.png" group-title="Turkey | News",Medya Haber TV [?]
+https://muzkurd.com/Medya/live15/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Ashur Sat (720p)
+https://5afd52b55ff79.streamlock.net/AshurSat/_definst_/myStream2023-05/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Ashur Sat Music (720p)
+https://5afd52b55ff79.streamlock.net/MISTV_Music/AshurSat_Music/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/denge_zelal_tv.png" group-title="Other | General",Denge Zelal [?]
+https://dengezelaltv66.ozelip.com:3630/live/dengelive.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Cihan [?]
+http://cdn.dwasat.com:1935/live/cihann/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",TV 360 [?]
+https://stream-02.nyc.dailymotion.com/sec(4wsleh6emjMKklQV7OTPyHpD_Ei6p3I-WchA1FxQT70)/dm/3/x648uq8/s/live-0.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Turkey | General",ATV (Backup) [?]
+https://securevideotoken.tmgrup.com.tr/webtv/secure?289881&url=https%3A%2F%2Ftrkvz.daioncdn.net%2Fatv%2Fatv.m3u8%3Fce%3D3%26app%3Dd1ce2d40-5256-4550-b02e-e73c185a314e
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",NR1 Fashion [?]
+https://stream-04.nyc.dailymotion.com/sec(yMMZhXcH3F9vUXdVEAQnDMckHNSYoPBzixJArDVEoDc)/dm/3/x67ch8g/s/live-0.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/cem_tv.png" group-title="Other | General",CEM TV [?]
+https://tv.cemtv.net:19360/cemtv/cemtv.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/tlc_tv.png" group-title="Other | General",TLC TV (720p)
+https://dogus-blackout.daioncdn.net/tlctv_geoblock.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/cine5_tv.png" group-title="Other | General",CINE 5 TV [?]
+https://cdn-cine5tv.yayin.com.tr/cine5tv/cine5tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/em_tv.png" group-title="Other | General",EM TV [?]
+http://cdn-tvem.yayin.com.tr/TVEM/TVEM/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Sports",Fenerbahce TV [?]
+https://fbtv.fenerbahce.org/fenerbahcetv.stream_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Ucankus TV [?]
+https://ucankus-live.cdnnew.com/ucankus/ucankus.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Turkey | General",Kanal Avrupa TV [?]
+http://51.15.2.151/hls/kanalavrupa.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Azad TV -2H [?]
+http://85.132.81.184:8080/atv-2/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Azad TV -4H [?]
+http://85.132.81.184:8080/atv-4/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",ARB Gunes TV [?]
+http://149.255.152.199/arbgunes.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",AZ News TV [?]
+https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Sports",CBC Sport AZ [?]
+https://s31795.cdn.ngenix.net/s31795-media-origin/lvs/cbcsport/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Gabala TV [?]
+https://qebele.tv/live/stream/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Mugan TV [?]
+https://cdn-mugantv.yayin.com.tr/mugantv/mugantv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Umid TV AZ [?]
+http://cdn1-umudtv.yayin.com.tr/umudtv/ngrp:umudtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Sky News Arabia (1080p)
+https://stream.skynewsarabia.com/hls/sna.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Sat7 Arabic (1080p)
+https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",Sat7 Kids (1080p)
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Alrayyan TV (1080p)
+https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Alhurra TV [?]
+https://mbnv-video-ingest.akamaized.net/hls/live/2038904/MBNV_ALHURRA_MAIN_HLS/merge.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Asharq News [?]
+https://bcovlive-a.akamaihd.net/0b75ef0a49e24704a4ca023d3a82c2df/ap-south-1/6203311941001/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Alaraby News (1080p)
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Al Hadath (1080p)
+https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Al Maghribiya [?]
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_maghribia_snrt/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Al Sharqiya News (1080p)
+http://ns8.indexforce.com:1935/home/mystream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/syria_tv.png" group-title="Other | News",Syria TV (1080p)
+https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/sama_tv_syria.png" group-title="Other | General",Sama TV Syria [?]
+http://157.90.243.220:1935/live/smil:mystream1.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Arabica TV
+http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Laayoune TV [?]
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_aoula_laayoune/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Tamazight TV [?]
+https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/tamazight_tv8_snrt/hls_snrt/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Al Emarat TV [?]
+https://vo-live-media.cdb.cdn.orange.com/Content/Channel/EmiratesChannel/HLS/stream_01/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Alhorreya TV (1080p)
+http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Dubai One [?]
+https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Dubai TV [?]
+https://dmieigthvllta.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Sama Dubai [?]
+https://dmieigthvllta.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Dubai Zaman [?]
+https://dmiffthftl.cdn.mangomolo.com/dubaizaman/smil:dubaizaman.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Noor Dubai [?]
+https://dmiffthvll.cdn.mangomolo.com/noordubaitv/smil:noordubaitv.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Sports",Dubai Sports 2 [?]
+https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Sports",Dubai Sports 3 [?]
+https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Sports",AD Sport 3 [?]
+https://admdn3.cdn.mangomolo.com/adsports3/smil:adsports3.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Sports",Dubai Racing [?]
+https://dmithrvllta.cdn.mgmlcdn.com/dubairacing/smil:dubairacing.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Iran | Sports",IRIB 3 (Server 2) [?]
+https://ca-rt.onetv.app:443/IRIB3bb/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Iran | Sports",IRIB 3 (Server 3) [?]
+https://ca-rt.onetv.app:8443/IRIB3bb/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Iran | Sports",IRIB 3 (Server 4) [?]
+https://edge22.776740.ir.cdn.ir/hls2/tv3.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",IRIB 5 (1080p)
+https://ncdn.telewebion.net/tehran/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Iran | News",Khabar (Server 2) [?]
+https://ca-rt.onetv.app:443/IRINN/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Iran | Sports",Varzesh (Backup 2) [?]
+https://live.aionet.ir/hls/varzesh/varzesh.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",Pouya (1080p)
+https://ncdn.telewebion.net/pooya/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",Javaneh (576p)
+https://ncdn.telewebion.net/javaneh/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Nava (720p)
+https://ncdn.telewebion.net/nava/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Azarbayjan (576p)
+https://ncdn.telewebion.net/azarbayjangharbi/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Kermanshah (576p)
+https://ncdn.telewebion.net/zagros/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Khorasan Jonoobi (576p)
+https://ncdn.telewebion.net/khavaran/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Khorasan Shomali (576p)
+https://ncdn.telewebion.net/atrak/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Khoozestan (576p)
+https://ncdn.telewebion.net/khoozestan/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Mazandaran (576p)
+https://ncdn.telewebion.net/tabarestan/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Taban (576p)
+https://ncdn.telewebion.net/taban/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/cbc_toronto.png" group-title="Other | General",CBC Toronto [?]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master1.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/cbc_vancouver.png" group-title="Other | General",CBC Vancouver [?]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master1.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/cbc_montreal.png" group-title="Other | General",CBC Montreal [?]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master1.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/cbc_radio_toronto.png" group-title="Other | General",CBC Radio Toronto
+https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8?mp3=mp3
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",CBC Radio Music
+https://cbcradiolive.akamaized.net/hls/live/2041057/ES_R2ETR/master.m3u8?mp3=mp3
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",CHFI Radio Toronto
+https://rogers-hls.leanstream.co/rogers/tor981.stream/48k/playlist.m3u8?listeningSessionID=61f8a40205db277e_1379452_0MG7vAgO_NjYuNTUuOTMuMTE2OjgwMDA!_00000004xoa&downloadSessionID=0&environment=web&args=web_01&mp3=mp3
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",PBS Kids [?]
+https://livestream.pbskids.org/out/v1/1e3d77b418ad4a819b3f4c80ac0373b5/est.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Afghanistan International
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",Tolo News [?]
+https://fflivetolonews.b-cdn.net/media_0.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Ariana Afghanistan [?]
+https://iptv.arianaafgtv.com/ariana/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Tolo TV [?]
+https://fflivetolotv.b-cdn.net/media_0.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Lemar TV [?]
+https://fflivelemar.b-cdn.net/media_3.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Pamir TV
+http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/amc_music.png" group-title="Other | Music",AMC [?]
+https://amchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Tolo Music [?]
+https://fflivetolomusic.b-cdn.net/media_0.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Sohail TV (1080p)
+https://iptv.sohailtv.com/sohail/playlist/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Music",Kayhan TV (720p)
+https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Watane Maa (720p)
+https://5caf24a595d94.streamlock.net:1937/8132/8132/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Payame Afghan (1080p)
+http://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Movies",Afghan Nobel Movies [?]
+https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | News",1TV Afghanistan [?]
+https://ca-rt.onetv.app/1tvnews/index-0.m3u8?token=onetv202
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Iman TV [?]
+https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Religious",Maarif TV [?]
+http://51.210.199.51/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Donyai New
+https://dunyanhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Eslah TV
+https://eslahtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Barya TV [?]
+http://51.210.199.56/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/persiana_sports_2.png" group-title="Persian | Sports",Persiana Sports (Test) [?]
+https://ca-rt.onetv.app/persiana_sport/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/lenz_sport.png" group-title="Other | Sports",Lenz Sport [?]
+http://5.123.1.8:80/wh7f454c46tw4248776526_-1196073838/PLTV/88888888/224/3221226611/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports_premium_1.png" group-title="Turkey | Sports",Bein Sports Premium 1 [?]
+https://webudit.onlinewebtv.lol/lb/premium98/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports_premium_2.png" group-title="Turkey | Sports",Bein Sports Premium 2 [?]
+https://webudit.onlinewebtv.lol/lb/premium99/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports_premium_3.png" group-title="Turkey | Sports",Bein Sports Premium 3 [?]
+https://webudit.onlinewebtv.lol/lb/premium100/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports.png" group-title="Turkey | Sports",Bein Sports 1 [?]
+https://webudit.onlinewebtv.lol/lb/premium91/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports.png" group-title="Turkey | Sports",Bein Sports 2 [?]
+https://webudit.onlinewebtv.lol/lb/premium92/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports.png" group-title="Turkey | Sports",Bein Sports 3 [?]
+https://webudit.onlinewebtv.lol/lb/premium93/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports.png" group-title="Turkey | Sports",Bein Sports 4 [?]
+https://webudit.onlinewebtv.lol/lb/premium94/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports.png" group-title="Turkey | Sports",Bein Sports 5 [?]
+https://webudit.onlinewebtv.lol/lb/premium95/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports.png" group-title="Turkey | Sports",Bein Sports 6 [?]
+https://webudit.onlinewebtv.lol/lb/premium96/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports.png" group-title="Turkey | Sports",Bein Sports 7 [?]
+https://webudit.onlinewebtv.lol/lb/premium97/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Rotana Plus [?]
+https://shls-rotanaplus-prod-dub.shahid.net/out/v1/1fc6103458be480b96e6a574b00fe1c0/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | General",Rotana Khalija [?]
+https://shls-rotanakhalijia-prod-dub.shahid.net/out/v1/a639fd49db684f1b8c063d398101a888/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Kids",Rotana Kids [?]
+https://edge.taghtia.com/br/rotana-kids.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Movies",Rotana Cinema 1 [?]
+https://shls-rotanacinema-egy-prod-dub.shahid.net/out/v1/c39c0ecbcbdb46e890e91106776397a8/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Other | Movies",Rotana Cinema 2 [?]
+https://shls-rotanacinema-ksa-prod-dub.shahid.net/out/v1/6cee1c57ea7841e697eb15cefc98e0a6/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/lana_tv.png" group-title="Other | General",Lana TV [?]
+https://eitc.secure2.footprint.net/egress/chandler/emirates/eitc/m3u8/SDI1-720p.m3u8.vod.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/lana_tv_plus.png" group-title="Other | General",Lana TV Plus [?]
+https://eitc.secure2.footprint.net/egress/chandler/emirates/eitc2/m3u8/sdi2-720p.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/bein_sports_english_1.png" group-title="Turkey | Sports",Bein Sports English 1 [?]
+https://webudit.onlinewebtv.lol/lb/premium61/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdnw-onetv.github.io/logo/sky_sports.png" group-title="Other | Sports",Sky Sports [?]
+https://webudit.onlinewebtv.lol/lb/premium60/playlist.m3u8
