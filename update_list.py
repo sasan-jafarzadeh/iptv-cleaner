@@ -125,7 +125,8 @@ def onetv_to_m3u(data):
             title = (row.get("title") or "").strip()
             # Distinct names so other apps do not dedupe servers
             # of one channel into a single row (user 2026-12-13).
-            title = title.replace("(Server ", "- Server ").replace("(Backup", "- Backup").replace(")", "")
+            title = re.sub(r"\(\s*(Server|Backup)\s*(\d*)\s*\)",
+                           lambda m: ("- " + m.group(1) + " " + m.group(2)).strip(), title).strip()
             if not title:
                 continue
             logo = row.get("remoteImageResource") or ""
@@ -1391,6 +1392,10 @@ def _group_base_key(name):
             continue
         m = re.search(r"\s+\[[^\]]*\]$", key)  # trailing " [flag]"
         if m:
+            key = key[:m.start()].strip()
+            continue
+        m = re.search(r"\s+-\s+(Server|Backup)\s*\d*$", key, re.IGNORECASE)
+        if m:  # "IRIB 3 - Server 2" -> "IRIB 3" (distinct name, same group)
             key = key[:m.start()].strip()
             continue
         break
