@@ -134,6 +134,9 @@ def onetv_to_m3u(data):
                 if "youtube" in u:
                     continue
                 lines.append(f'#EXTINF:-1 tvg-logo="{logo}" group-title="{group}",{title}')
+                ref = (row.get("streamingUrlReferer") or "").strip()
+                if ref:
+                    lines.append(f"#EXTVLCOPT:http-referrer={ref}")
                 lines.append(u)
     return "\n".join(lines)
 
