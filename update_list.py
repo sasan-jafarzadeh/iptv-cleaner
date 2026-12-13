@@ -123,6 +123,9 @@ def onetv_to_m3u(data):
     for cat in cats:
         for row in data.get(cat, []):
             title = (row.get("title") or "").strip()
+            # Distinct names so other apps do not dedupe servers
+            # of one channel into a single row (user 2026-12-13).
+            title = title.replace("(Server ", "- Server ").replace("(Backup", "- Backup").replace(")", "")
             if not title:
                 continue
             logo = row.get("remoteImageResource") or ""
