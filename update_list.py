@@ -1922,6 +1922,40 @@ def dedupe_by_url(rows, verdicts):
         ch.pop("_order", None)
     return out_rows
 
+
+def place_server_variants(rows):
+    """Move '- Server N' / '- Backup N' rows directly after their base
+    channel, preserving every other row's order and the total count.
+    Same group-title alone is not 'together': sources are appended in
+    source order, so OneElevate servers landed near the end of the file,
+    far from the main channel inside the same category. Variants whose
+    base channel is absent stay where they are."""
+    variant_re = re.compile(r"\s+-\s+(Server|Backup)\s*\d*\s*(\[\?\])?\s*$", re.IGNORECASE)
+    variants = {}   # base key -> [rows in original order]
+    rest = []
+    for ch in rows:
+        name = ch.get("name", "")
+        if variant_re.search(name):
+            variants.setdefault(_group_base_key(name).lower(), []).append(ch)
+        else:
+            rest.append(ch)
+    if not variants:
+        return rows
+    out = []
+    placed = set()
+    for ch in rest:
+        out.append(ch)
+        key = _group_base_key(ch.get("name", "")).lower()
+        if key in variants and key not in placed:
+            out.extend(variants[key])
+            placed.add(key)
+    # Variants with no base channel: keep them, at their relative end.
+    for key, group in variants.items():
+        if key not in placed:
+            out.extend(group)
+    assert len(out) == len(rows)
+    return out
+
 # ==============================
 # EPG
 # ==============================
@@ -2101,6 +2135,7 @@ def main():
     # (The group comes from the best-grouped sibling entry, not
     # necessarily from the winner entry's name — see dedupe_by_url.)
     live_channels = dedupe_by_url(live_channels, verdicts)
+    live_channels = place_server_variants(live_channels)
 
     # Publish guard: never replace a good list with a shrunken one
     # (e.g. a mass source outage). Refuse and exit 2, writing nothing.
