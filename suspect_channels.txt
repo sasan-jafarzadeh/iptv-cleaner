@@ -38,6 +38,7 @@ Natural TV (720p) [Not 24/7] | http://broadcasttr.com:1935/naturaltv/bant1/playl
 Qaf TV (1080p) | https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8 | HTTP 204
 TRT 4K | http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/4001/index.m3u8 | خطای شبکه: ConnectionError
 Kanal 33 (1080p) | https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8 | خطای شبکه: SSLError
+KANAL B | https://tv.kanalb.tr/hls/kanalb/index.m3u8 | خطای شبکه: SSLError
 KANAL URFA | https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8 | خطای شبکه: SSLError
 METROPOL TV | https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum | خطای شبکه: SSLError
 MUGLA TURK TV | https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8 | خطای شبکه: SSLError
@@ -119,7 +120,7 @@ T2 Movies | https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202 | HTTP 
 Tapesh 2 | https://maxtvhls.wns.live/hls/stream.m3u8 | خطای شبکه: SSLError
 Tekyemadahi | https://ncdn.telewebion.com/tekyemadahi/live/playlist.m3u8 | خطای شبکه: ConnectionError
 Manoto TV | https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202 | HTTP 403
-4 Sport | https://pepsi.abntv.live/hls/4spstream.m3u8 | خطای شبکه: ConnectionError
+4 Sport | https://pepsi.abntv.live/hls/4spstream.m3u8 | timeout
 Channel One | https://pemirateshls.persiana.live/hls/stream.m3u8 | خطای شبکه: SSLError
 FX TV 1 | https://fxtvhls.wns.live/hls/stream.m3u8 | timeout
 GEM Drama Plus | https://still-mud-3642.nqanzvyuupxwcahtfq.workers.dev/?url=https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8 | HTTP 403
@@ -170,7 +171,6 @@ Iran Aryayi | https://oldkors-9u3p1.cfcross.workers.dev/?url=http://iranaryaee.i
 Iran Mostaghel | https://ca-rt.onetv.app/hls/iranindtv/index.m3u8?token=onetv202 | HTTP 403
 Khabarbin | https://khbhls.wns.live/hls/stream.m3u8 | timeout
 Radio Hamrah | https://stream-148.zeno.fm/nezaycc28vzuv | HTTP 401
-Radio London LPR | https://free.rcast.net/247794 | HTTP 500
 Radio Novin | https://radio.novin.live/live | HTTP 403
 Kongere Iranian | https://stream.zenolive.com/kbt00r580feuv | HTTP 401
 iFilm Englisi | https://live.presstv.ir/hls/ifilmen.m3u8 | خطای شبکه: ConnectionError
@@ -181,7 +181,6 @@ Disney Jr. (1080p) | https://saran-live.ercdn.net/disneyjunior/index.m3u8 | HTTP
 Line TV (720p) | https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8 | خطای شبکه: SSLError
 Afroturk TV (1080p) | https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8 | خطای شبکه: SSLError
 Al-Rafidain TV (720p) | https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8 | HTTP 502
-beIN Sports 1 Turk (1080p) | https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad | HTTP 429
 Bursa TV (720p) | https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8 | خطای شبکه: ConnectionError
 DHA (720p) | https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8 | timeout
 FX | https://saran-live.ercdn.net/fx/index.m3u8 | HTTP 401
@@ -294,6 +293,7 @@ AMC | https://amchls.wns.live/hls/stream.m3u8 | خطای شبکه: SSLError
 Tolo Music | https://fflivetolomusic.b-cdn.net/media_0.m3u8 | HTTP 403
 Afghan Nobel Movies | https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u8 | timeout
 1TV Afghanistan | https://ca-rt.onetv.app/1tvnews/index-0.m3u8?token=onetv202 | HTTP 403
+Hasti TV | https://live.hastitv.com/hls/livetv.m3u8 | timeout
 Iman TV | https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8 | timeout
 Maarif TV | http://51.210.199.51/hls/stream.m3u8 | timeout
 Barya TV | http://51.210.199.56/hls/stream.m3u8 | timeout
