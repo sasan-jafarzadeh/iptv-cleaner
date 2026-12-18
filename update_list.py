@@ -2026,6 +2026,19 @@ def source_health(all_channels, verdicts):
 # MAIN
 # ==============================
 
+def pipe_referer_url(url, opts):
+    """Append |Referer=<referer> pipe header when an EXTVLCOPT referrer
+    is emitted, for players that ignore EXTVLCOPT but honour pipe
+    headers (e.g. IRIB 3 Server 2/3 in third-party apps)."""
+    if "|Referer=" in url or "|referer=" in url:
+        return url
+    for opt in opts or []:
+        m = re.match(r"#EXTVLCOPT:http-referrer=(.+)$", opt.strip(), re.IGNORECASE)
+        if m and m.group(1).strip():
+            sep = "&" if "|" in url else "|"
+            return f"{url}{sep}Referer={m.group(1).strip()}"
+    return url
+
 def main():
     all_channels = []
 
@@ -2167,7 +2180,7 @@ def main():
             f.write(f"{ch['extinf']}\n")
             for opt in ch.get("opts", []):
                 f.write(f"{opt}\n")
-            f.write(f"{ch['url']}\n")
+            f.write(f"{pipe_referer_url(ch['url'], ch.get('opts', []))}\n")
 
     with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
         json.dump(live_channels, f, indent=2, ensure_ascii=False)
