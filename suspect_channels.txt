@@ -44,6 +44,7 @@ TRT 2 (1440p) | https://tv-trt2.medya.trt.com.tr/master.m3u8 | HTTP 403
 AKIT TV | https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8 | خطای شبکه: ConnectionError
 TURKHABER | https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8 | خطای شبکه: SSLError
 TH TURK HABER TV | https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8 | خطای شبکه: SSLError
+NR1 Turk | https://stream-04.nyc.dailymotion.com/sec(yMMZhXcH3F9vUXdVEAQnDNP3hJ4V2z78wTX4NIALDYw)/dm/3/x67cguc/s/live-0.m3u8 | خطای شبکه: ConnectionError
 TiViTURK | https://stream.tiviturk.de/live/tiviturk.m3u8 | خطای شبکه: ConnectionError
 KANAL ON 4 TV | https://edge1.socialsmart.tv/on4/bant1/chunks.m3u8 | خطای شبکه: SSLError
 Al QURAN KAREEM - KABE CANLI | https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8 | خطای شبکه: SSLError
@@ -64,7 +65,6 @@ FX 1 | https://fxtvhls.wns.live/hls/stream.m3u8 | timeout
 HodHod Farsi TV (1080p) | https://northtelecom.b-cdn.net/hodhodtv.m3u8 | HTTP 403
 Iran Nama | https://iran613hls.wns.live/hls/stream.m3u8 | خطای شبکه: SSLError
 Iran Press | https://live.presstv.ir/hls/presstv_5_482/index.m3u8 | خطای شبکه: ConnectionError
-IRIB Omid (1082p) | http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8 | HTTP 403
 NewFlix | https://newfhls.wns.live/hls/stream.m3u8 | خطای شبکه: SSLError
 Persiana Reality | https://twohls.persiana.live/hls/stream.m3u8 | خطای شبکه: SSLError
 Persiana Teen | https://kphls.persiana.live/hls/stream.m3u8 | timeout
@@ -138,10 +138,12 @@ Ictimai TV | https://live.itv.az/itv.m3u8 | timeout
 Xezer TV (1080p) | https://xezer.tvstream.az/hls/stream/index.m3u8 | HTTP 403
 CBC Sport (1080p) | https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8 | HTTP 403
 AnewZ TV | https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8 | HTTP 403
+TVP Sport (1080p) | https://tvpi.travny.workers.dev/tvpsport.m3u8 | HTTP 503
 Rai Sport (1080p) | http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8 | HTTP 403
 Radio Hamrah | https://stream-148.zeno.fm/nezaycc28vzuv | HTTP 401
 Radio Novin | https://radio.novin.live/live | HTTP 403
 Kongere Iranian | https://stream.zenolive.com/kbt00r580feuv | HTTP 401
+Kan 11 | https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8?renditions | HTTP 403
 Hispan TV | https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8 | خطای شبکه: ConnectionError
 Khalij TV | https://khalijhls.wns.live/hls/stream.m3u8 | خطای شبکه: SSLError
 Baby TV | https://saran-live.ercdn.net/babytv/index.m3u8#all | HTTP 401
