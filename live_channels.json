@@ -12,7 +12,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 3500000,
-    "candidates": 16
+    "candidates": 23
   },
   {
     "name": "360 (1080p)",
@@ -27,7 +27,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 3500000,
-    "candidates": 15
+    "candidates": 20
   },
   {
     "name": "A2TV (1080p)",
@@ -87,7 +87,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2200000,
-    "candidates": 30
+    "candidates": 49
   },
   {
     "name": "Agro TV (Turkiye) (1080p)",
@@ -105,19 +105,19 @@
     "candidates": 5
   },
   {
-    "name": "AKSU TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"AKSU TV\" tvg-logo=\"https://i.imgur.com/mgDCKiy.png\" group-title=\"Turkey | General\",AKSU TV (720p)",
+    "name": "Aksu TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"AksuTV.tr\" tvg-logo=\"https://i.imgur.com/mgDCKiy.png\" group-title=\"Turkey | General\",Aksu TV (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1457218,
-    "candidates": 7
+    "bandwidth": 1469917,
+    "candidates": 8
   },
   {
     "name": "AL ZAHRA TURK TV (720p)",
@@ -131,22 +131,22 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 10667120,
+    "bandwidth": 3141605,
     "candidates": 2
   },
   {
     "name": "Altas TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Altas TV\" tvg-logo=\"https://i.imgur.com/XaJ7fp6.png\" group-title=\"Turkey | General\",Altas TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"AltasTV.tr\" tvg-logo=\"https://i.imgur.com/XaJ7fp6.png\" group-title=\"Turkey | General\",Altas TV (720p)",
     "opts": [],
-    "url": "https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8#all",
+    "url": "https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1648875,
+    "bandwidth": 1620328,
     "candidates": 5
   },
   {
@@ -161,8 +161,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3384229,
-    "candidates": 7
+    "bandwidth": 3246295,
+    "candidates": 8
   },
   {
     "name": "Aras TV (576p)",
@@ -180,18 +180,18 @@
     "candidates": 2
   },
   {
-    "name": "AS TV (Turkiye) (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"ASTV.tr\" tvg-logo=\"https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png\" group-title=\"Turkey | General\",AS TV (Turkiye) (1080p)",
+    "name": "AS TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"AS TV\" tvg-logo=\"https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png\" group-title=\"Turkey | General\",AS TV (1080p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8",
+    "url": "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8#all",
     "backups": [],
-    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2849054,
+    "bandwidth": 2770080,
     "candidates": 8
   },
   {
@@ -207,7 +207,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2200000,
-    "candidates": 10
+    "candidates": 11
   },
   {
     "name": "ATV - Backup [?]",
@@ -227,19 +227,19 @@
     "candidates": 1
   },
   {
-    "name": "ATV Alanya (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"ATV Alanya\" tvg-logo=\"https://i.imgur.com/bUwarR0.png\" group-title=\"Turkey | General\",ATV Alanya (720p)",
+    "name": "ALANYA ATV (720p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ALANYA ATV (720p)",
     "opts": [],
-    "url": "https://helga.iptv2022.com/sh/AlanyaTV/tracks-v1a1/mono.m3u8#all",
+    "url": "https://helga.iptv2022.com/sh/AlanyaTV/tracks-v1a1/mono.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 40000,
-    "candidates": 6
+    "candidates": 2
   },
   {
     "name": "Automoto la chaine (720p)",
@@ -268,7 +268,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1980000,
+    "bandwidth": 3560000,
     "candidates": 2
   },
   {
@@ -298,7 +298,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 5080000,
+    "bandwidth": 5100000,
     "candidates": 6
   },
   {
@@ -313,7 +313,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 5010000,
+    "bandwidth": 5100000,
     "candidates": 6
   },
   {
@@ -328,7 +328,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 5010000,
+    "bandwidth": 5150000,
     "candidates": 6
   },
   {
@@ -359,7 +359,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2200000,
-    "candidates": 21
+    "candidates": 34
   },
   {
     "name": "Bi Kanal (1080p)",
@@ -388,8 +388,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2638026,
-    "candidates": 7
+    "bandwidth": 2687427,
+    "candidates": 10
   },
   {
     "name": "Bloomberg HT (1080p)",
@@ -438,18 +438,18 @@
   },
   {
     "name": "BRTV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"BRTV\" tvg-logo=\"https://i.imgur.com/U3qlEAp.png\" group-title=\"Turkey | General\",BRTV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"BRTV.tr\" tvg-logo=\"https://i.imgur.com/U3qlEAp.png\" group-title=\"Turkey | General\",BRTV (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 912979,
-    "candidates": 5
+    "bandwidth": 1367048,
+    "candidates": 2
   },
   {
     "name": "Cartoon Network",
@@ -463,7 +463,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 0,
-    "bandwidth": 3292000,
+    "bandwidth": 4641000,
     "candidates": 7
   },
   {
@@ -478,7 +478,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1246793,
+    "bandwidth": 1357826,
     "candidates": 2
   },
   {
@@ -508,7 +508,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1339221,
+    "bandwidth": 1328463,
     "candidates": 2
   },
   {
@@ -524,7 +524,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2890800,
-    "candidates": 7
+    "candidates": 8
   },
   {
     "name": "CNBC-e (1080p)",
@@ -543,18 +543,18 @@
   },
   {
     "name": "CNN Turk (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"CNN Turk\" tvg-logo=\"https://i.ibb.co/bFsmkwJ/cnn-turk.png\" group-title=\"Turkey | News\",CNN Turk (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"CNNTurk.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png\" group-title=\"Turkey | News\",CNN Turk (1080p)",
     "opts": [],
-    "url": "http://85.117.61.84/cnnturk/index.m3u8#all",
+    "url": "http://85.117.61.84/cnnturk/index.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "News",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 7370000,
-    "candidates": 15
+    "bandwidth": 7940000,
+    "candidates": 22
   },
   {
     "name": "Deniz Postasi TV (720p)",
@@ -568,8 +568,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2137359,
-    "candidates": 5
+    "bandwidth": 2140443,
+    "candidates": 6
   },
   {
     "name": "DHA (720p) [?]",
@@ -614,21 +614,21 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2305600,
-    "candidates": 12
+    "candidates": 15
   },
   {
     "name": "Diyar TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Diyar TV\" tvg-logo=\"https://i.imgur.com/qWkHjRA.png\" group-title=\"Turkey | General\",Diyar TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"DiyarTV.tr\" tvg-logo=\"https://i.imgur.com/qWkHjRA.png\" group-title=\"Turkey | Religious\",Diyar TV (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
-    "topic": "General",
+    "topic": "Religious",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1252773,
+    "bandwidth": 1286149,
     "candidates": 6
   },
   {
@@ -644,7 +644,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 4790000,
-    "candidates": 8
+    "candidates": 10
   },
   {
     "name": "DOST TV (720p)",
@@ -659,7 +659,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 0,
-    "candidates": 11
+    "candidates": 16
   },
   {
     "name": "Dream Turk (720p)",
@@ -674,7 +674,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 1577503,
-    "candidates": 11
+    "candidates": 14
   },
   {
     "name": "Edessa TV (1080p)",
@@ -704,7 +704,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 3185600,
-    "candidates": 8
+    "candidates": 9
   },
   {
     "name": "ERTV (1080p)",
@@ -718,7 +718,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2206881,
+    "bandwidth": 2155638,
     "candidates": 2
   },
   {
@@ -733,23 +733,23 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1701079,
-    "candidates": 7
+    "bandwidth": 1708338,
+    "candidates": 8
   },
   {
     "name": "ETV Kayseri (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"ETV Kayseri\" tvg-logo=\"https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj\" group-title=\"Turkey | General\",ETV Kayseri (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"ETVKayseri.tr\" tvg-logo=\"https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj\" group-title=\"Turkey | General\",ETV Kayseri (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1934347,
-    "candidates": 7
+    "bandwidth": 1936050,
+    "candidates": 8
   },
   {
     "name": "ETV Manisa (1080p)",
@@ -763,7 +763,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1623686,
+    "bandwidth": 1594844,
     "candidates": 2
   },
   {
@@ -779,7 +779,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 1301120,
-    "candidates": 11
+    "candidates": 15
   },
   {
     "name": "Eurosport 1 Turkiye (1080p)",
@@ -839,7 +839,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 1696000,
-    "candidates": 11
+    "candidates": 14
   },
   {
     "name": "Finans Turk TV (720p)",
@@ -853,7 +853,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1741394,
+    "bandwidth": 1856335,
     "candidates": 6
   },
   {
@@ -898,7 +898,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 5843920,
+    "bandwidth": 5410912,
     "candidates": 6
   },
   {
@@ -928,8 +928,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1713157,
-    "candidates": 9
+    "bandwidth": 1747032,
+    "candidates": 10
   },
   {
     "name": "Haber61 TV (720p)",
@@ -989,7 +989,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2200000,
-    "candidates": 17
+    "candidates": 23
   },
   {
     "name": "HT SPOR (1080p)",
@@ -1008,18 +1008,18 @@
   },
   {
     "name": "Hunat TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Hunat TV\" tvg-logo=\"https://i.imgur.com/NrxHGnb.png\" group-title=\"Turkey | News\",Hunat TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"HunatTV.tr\" tvg-logo=\"https://i.imgur.com/NrxHGnb.png\" group-title=\"Turkey | News\",Hunat TV (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "News",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1778970,
-    "candidates": 4
+    "bandwidth": 1623119,
+    "candidates": 2
   },
   {
     "name": "Icel TV (1080p)",
@@ -1033,7 +1033,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3199626,
+    "bandwidth": 3196776,
     "candidates": 2
   },
   {
@@ -1063,7 +1063,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 10667120,
+    "bandwidth": 3141605,
     "candidates": 1
   },
   {
@@ -1098,18 +1098,18 @@
   },
   {
     "name": "Kanal 7 Avrupa (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"Kanal7Avrupa.tr\" tvg-logo=\"https://i.imgur.com/wlfyj5l.png\" group-title=\"Turkey | Entertainment\",Kanal 7 Avrupa (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"KANAL.7.HD.tr\" tvg-name=\"Kanal 7 Avrupa\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-7-avrupa-tr.png\" group-title=\"Turkey | Entertainment\",Kanal 7 Avrupa (1080p)",
     "opts": [],
-    "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
+    "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8#all",
     "backups": [],
-    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "country": "Turkey",
     "topic": "Entertainment",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1443965,
-    "candidates": 2
+    "bandwidth": 1406490,
+    "candidates": 16
   },
   {
     "name": "Kanal 12 (720p)",
@@ -1123,23 +1123,23 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1339916,
-    "candidates": 8
+    "bandwidth": 1150966,
+    "candidates": 10
   },
   {
     "name": "Kanal 15 (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal 15\" tvg-logo=\"https://i.imgur.com/wb1Cdc9.png\" group-title=\"Turkey | General\",Kanal 15 (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Kanal15.tr\" tvg-logo=\"https://i.imgur.com/wb1Cdc9.png\" group-title=\"Turkey | General\",Kanal 15 (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1359423,
-    "candidates": 6
+    "bandwidth": 1365181,
+    "candidates": 2
   },
   {
     "name": "Kanal 23 (1080p)",
@@ -1153,8 +1153,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3090000,
-    "candidates": 8
+    "bandwidth": 3250000,
+    "candidates": 10
   },
   {
     "name": "Kanal 26 (720p)",
@@ -1168,8 +1168,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1374478,
-    "candidates": 6
+    "bandwidth": 1383773,
+    "candidates": 8
   },
   {
     "name": "Kanal 32 (720p)",
@@ -1183,7 +1183,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1531440,
+    "bandwidth": 1523411,
     "candidates": 2
   },
   {
@@ -1198,7 +1198,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1345416,
+    "bandwidth": 1247835,
     "candidates": 2
   },
   {
@@ -1214,7 +1214,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2200000,
-    "candidates": 21
+    "candidates": 31
   },
   {
     "name": "Kanal D Drama (1080p)",
@@ -1228,14 +1228,30 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 707000,
+    "bandwidth": 1037000,
     "candidates": 3
   },
   {
     "name": "Kanal Firat (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"KanalFirat.tr\" tvg-logo=\"https://i.imgur.com/3o8Rokp.png\" group-title=\"Turkey | General\",Kanal Firat (720p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"Kanal Fırat\" tvg-logo=\"https://i.imgur.com/3o8Rokp.png\" group-title=\"Turkey | General\",Kanal Firat (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
+    "url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "original_name": "Kanal Fırat",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1268539,
+    "candidates": 8
+  },
+  {
+    "name": "Kanal V (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"KanalV.tr\" tvg-logo=\"https://i.imgur.com/7RNjTno.png\" group-title=\"Turkey | General\",Kanal V (720p)",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
     "backups": [],
     "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
@@ -1243,23 +1259,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1032207,
+    "bandwidth": 1352868,
     "candidates": 2
-  },
-  {
-    "name": "Kanal V (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal V\" tvg-logo=\"https://i.imgur.com/7RNjTno.png\" group-title=\"Turkey | General\",Kanal V (720p)",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1221490,
-    "candidates": 4
   },
   {
     "name": "Kay TV (720p)",
@@ -1273,38 +1274,38 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2872839,
-    "candidates": 4
+    "bandwidth": 2899148,
+    "candidates": 5
   },
   {
     "name": "Kayi TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kayi TV\" tvg-logo=\"https://www.kayitv.tv/assets/kayi-tv-logo.png\" group-title=\"Turkey | General\",Kayi TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"KayiTV.tr\" tvg-logo=\"https://www.kayitv.tv/assets/kayi-tv-logo.png\" group-title=\"Turkey | General\",Kayi TV (1080p)",
     "opts": [],
-    "url": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1084,
-    "bandwidth": 1879144,
-    "candidates": 6
-  },
-  {
-    "name": "Kent Turk (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"KentTurk.tr\" tvg-logo=\"https://i.imgur.com/FQKPjsm.png\" group-title=\"Turkey | General\",Kent Turk (1080p)",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8",
+    "url": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8",
     "backups": [],
     "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
+    "quality": 1084,
+    "bandwidth": 1853760,
+    "candidates": 6
+  },
+  {
+    "name": "Kent Turk (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"Kent Turk\" tvg-logo=\"https://i.imgur.com/FQKPjsm.png\" group-title=\"Turkey | General\",Kent Turk (1080p)",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2081924,
-    "candidates": 2
+    "bandwidth": 2019739,
+    "candidates": 4
   },
   {
     "name": "Kocaeli TV (1080p)",
@@ -1318,22 +1319,22 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3324726,
-    "candidates": 8
+    "bandwidth": 3391070,
+    "candidates": 10
   },
   {
     "name": "Konya Olay TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Konya Olay TV\" tvg-logo=\"https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg\" group-title=\"Turkey | General\",Konya Olay TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"KonyaOlayTV.tr\" tvg-logo=\"https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg\" group-title=\"Turkey | General\",Konya Olay TV (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1715854,
+    "bandwidth": 1782953,
     "candidates": 6
   },
   {
@@ -1349,7 +1350,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 1000000,
-    "candidates": 9
+    "candidates": 10
   },
   {
     "name": "KRT TV (1080p)",
@@ -1364,7 +1365,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 4790000,
-    "candidates": 4
+    "candidates": 5
   },
   {
     "name": "Kurdistan TV (720p)",
@@ -1394,7 +1395,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 4500000,
-    "candidates": 7
+    "candidates": 8
   },
   {
     "name": "LIFE TV (1080p)",
@@ -1408,7 +1409,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2030435,
+    "bandwidth": 2124094,
     "candidates": 2
   },
   {
@@ -1423,7 +1424,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2276044,
+    "bandwidth": 2275989,
     "candidates": 2
   },
   {
@@ -1438,7 +1439,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 6060000,
+    "bandwidth": 5810000,
     "candidates": 3
   },
   {
@@ -1483,23 +1484,23 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1325800,
+    "bandwidth": 1370197,
     "candidates": 2
   },
   {
     "name": "MC TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"MC TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",MC TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"MCTV.de\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/tr/c/ca/MC_TV_logosu.png\" group-title=\"Turkey | Entertainment\",MC TV (720p)",
     "opts": [],
-    "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8",
+    "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
-    "topic": "General",
+    "topic": "Entertainment",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2121367,
-    "candidates": 4
+    "bandwidth": 1857064,
+    "candidates": 5
   },
   {
     "name": "Meltem TV (720p)",
@@ -1513,8 +1514,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2844528,
-    "candidates": 7
+    "bandwidth": 2918444,
+    "candidates": 8
   },
   {
     "name": "Mercan TV (576p)",
@@ -1528,7 +1529,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 576,
-    "bandwidth": 1273959,
+    "bandwidth": 973958,
     "candidates": 2
   },
   {
@@ -1559,7 +1560,7 @@
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 1050000,
-    "candidates": 12
+    "candidates": 14
   },
   {
     "name": "MTurk TV (720p)",
@@ -1573,7 +1574,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1816533,
+    "bandwidth": 1743411,
     "candidates": 5
   },
   {
@@ -1593,18 +1594,18 @@
   },
   {
     "name": "NOW TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"NowTV.tr\" tvg-name=\"Now TV\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/BackgroundEraser_20260822_073112297.png\" group-title=\"Turkey | Entertainment\",NOW TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"NOW TV\"  group-title=\"Turkey | Entertainment\",NOW TV (720p)",
     "opts": [],
     "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
     "country": "Turkey",
     "topic": "Entertainment",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 1050000,
-    "candidates": 7
+    "candidates": 5
   },
   {
     "name": "NTV (Turkiye) (1080p)",
@@ -1619,7 +1620,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2200000,
-    "candidates": 22
+    "candidates": 36
   },
   {
     "name": "NR1 ASK (720p)",
@@ -1633,22 +1634,22 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1179512,
+    "bandwidth": 1169736,
     "candidates": 6
   },
   {
     "name": "NR1 DAMAR (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"Number1Damar.tr\" tvg-logo=\"https://i.imgur.com/rYtbAGZ.png\" group-title=\"Turkey | Music\",NR1 DAMAR (720p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"Number 1 Damar\" tvg-logo=\"https://i.ibb.co/2yCF7ms/nr1-damar.png\" group-title=\"Turkey | Music\",NR1 DAMAR (720p)",
     "opts": [],
-    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8",
+    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8#all",
     "backups": [],
-    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "country": "Turkey",
     "topic": "Music",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1245011,
+    "bandwidth": 1215232,
     "candidates": 6
   },
   {
@@ -1663,7 +1664,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2976447,
+    "bandwidth": 3133506,
     "candidates": 6
   },
   {
@@ -1683,17 +1684,17 @@
   },
   {
     "name": "OBB TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"OBB TV\" tvg-logo=\"https://obbtv.com/obbtv-yeni/assets/logo.png\" group-title=\"Turkey | General\",OBB TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"OBBTV.tr\" tvg-logo=\"https://obbtv.com/obbtv-yeni/assets/logo.png\" group-title=\"Turkey | General\",OBB TV (1080p)",
     "opts": [],
-    "url": "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8#all",
+    "url": "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 4170000,
+    "bandwidth": 3960000,
     "candidates": 6
   },
   {
@@ -1708,8 +1709,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3214114,
-    "candidates": 4
+    "bandwidth": 3246302,
+    "candidates": 6
   },
   {
     "name": "On4 TV (720p)",
@@ -1723,7 +1724,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 935251,
+    "bandwidth": 987299,
     "candidates": 6
   },
   {
@@ -1753,7 +1754,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3010000,
+    "bandwidth": 1910000,
     "candidates": 1
   },
   {
@@ -1798,23 +1799,23 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2784672,
-    "candidates": 7
+    "bandwidth": 2772045,
+    "candidates": 8
   },
   {
-    "name": "Power Love (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"PowerLove.tr\" tvg-logo=\"https://i.imgur.com/0RzUswR.png\" group-title=\"Turkey | Music\",Power Love (1080p)",
+    "name": "POWER LOVE (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"POWER LOVE\" tvg-logo=\"https://i.ibb.co/bJL1VnX/power-love.png\" group-title=\"Turkey | Music\",POWER LOVE (1080p)",
     "opts": [],
-    "url": "https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8",
+    "url": "https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8#all",
     "backups": [],
-    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "country": "Turkey",
     "topic": "Music",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2777669,
-    "candidates": 7
+    "bandwidth": 2765249,
+    "candidates": 8
   },
   {
     "name": "Power TV (Turkiye) (1080p)",
@@ -1835,7 +1836,7 @@
     "name": "POWER TV AKUSTiK (1080p)",
     "extinf": "#EXTINF:-1 tvg-name=\"PowerTurk Akustik\" tvg-logo=\"https://i.imgur.com/driabBO.png\" group-title=\"Turkey | Music\",POWER TV AKUSTiK (1080p)",
     "opts": [],
-    "url": "https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8",
+    "url": "https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8#all",
     "backups": [],
     "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
     "country": "Turkey",
@@ -1843,38 +1844,38 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2779641,
+    "bandwidth": 2831208,
     "candidates": 7
   },
   {
     "name": "PowerTurk Slow (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"PowerTurk Slow\" tvg-logo=\"https://i.ibb.co/R4pcKqK/powerturk-slow.png\" group-title=\"Turkey | Music\",PowerTurk Slow (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"PowerTurkSlow.tr\" tvg-logo=\"https://i.imgur.com/tQSoQXW.png\" group-title=\"Turkey | Music\",PowerTurk Slow (1080p)",
     "opts": [],
-    "url": "https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8",
+    "url": "https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "Music",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2755213,
-    "candidates": 8
+    "bandwidth": 2778233,
+    "candidates": 9
   },
   {
     "name": "POWER TURK TAPTAZE (1080p)",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",POWER TURK TAPTAZE (1080p)",
+    "extinf": "#EXTINF:33,POWER TURK TAPTAZE (1080p)",
     "opts": [],
-    "url": "https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
+    "url": "http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2784189,
-    "candidates": 10
+    "bandwidth": 2791220,
+    "candidates": 13
   },
   {
     "name": "PowerTurk TV (1080p)",
@@ -1888,7 +1889,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 7627116,
+    "bandwidth": 8543173,
     "candidates": 10
   },
   {
@@ -1935,7 +1936,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2737656,
+    "bandwidth": 2747432,
     "candidates": 3
   },
   {
@@ -2034,14 +2035,14 @@
     "opts": [],
     "url": "https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
     "country": "Turkey",
     "topic": "Entertainment",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
     "bandwidth": 1050000,
-    "candidates": 19
+    "candidates": 28
   },
   {
     "name": "Stingray Naturescape (1080p)",
@@ -2070,7 +2071,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1283883,
+    "bandwidth": 1209435,
     "candidates": 2
   },
   {
@@ -2089,19 +2090,21 @@
     "candidates": 7
   },
   {
-    "name": "Tele1",
-    "extinf": "#EXTINF:-1 tvg-name=\"Tele1\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tele1-tr.png\" group-title=\"Turkey | News\",Tele1",
-    "opts": [],
-    "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8#all",
+    "name": "TELE 1 [?]",
+    "extinf": "#EXTINF:-1 tvg-name=\"TELE 1\" tvg-id=\"Tele1.tr\" tvg-logo=\"https://i.ibb.co/6yVTw6f/tele1.png\" group-title=\"Turkey | News\",TELE 1 [?]",
+    "opts": [
+      "#EXTVLCOPT:http-user-agent=Lavf53.32.100"
+    ],
+    "url": "https://tele1dvr.blutv.com/blutv_tele1_dvr2/live_720p2000000kbps/index.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
     "country": "Turkey",
     "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 3000000,
-    "candidates": 10
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 12
   },
   {
     "name": "Tempo TV (720p)",
@@ -2115,23 +2118,23 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1273503,
-    "candidates": 8
+    "bandwidth": 1305707,
+    "candidates": 10
   },
   {
-    "name": "TGRT HABER (1080p)",
-    "extinf": "#EXTINF:-1 group-title=\"Turkey | News\",TGRT HABER (1080p)",
+    "name": "TGRT Haber (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TGRTHaber.tr\" tvg-logo=\"https://i.imgur.com/PrxwKDw.png\" group-title=\"Turkey | News\",TGRT Haber (720p)",
     "opts": [],
-    "url": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8",
+    "url": "https://canli.tgrthaber.com/tgrt.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "News",
     "status": "live",
     "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2200000,
-    "candidates": 19
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 27
   },
   {
     "name": "Tivi 6 (720p)",
@@ -2145,8 +2148,8 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1228194,
-    "candidates": 12
+    "bandwidth": 1226026,
+    "candidates": 18
   },
   {
     "name": "Tivibu Spor (1080p)",
@@ -2191,7 +2194,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 6000000,
-    "candidates": 9
+    "candidates": 10
   },
   {
     "name": "Ton TV (1080p)",
@@ -2205,7 +2208,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3353336,
+    "bandwidth": 3442949,
     "candidates": 2
   },
   {
@@ -2224,31 +2227,19 @@
     "candidates": 5
   },
   {
-    "name": "TRT1 (720p)",
-    "extinf": "#EXTINF:-1 Yedek=\"https://tv-trt1.medya.trt.com.tr/master_1440.m3u8\" Yedek2=\"http://176.65.146.171:9981/stream/channelid/602861748?profile=htsp\" Yedek3=\"https://tv-trt1.medya.trt.com.tr/master_1080.m3u8\" Yedek4=\"http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/2293/index.m3u8\" Yedek5=\"http://89.187.191.41/TRT-1-HD-TR/video.m3u8\" Yedek6=\"https://trt.daioncdn.net/trt-1/master_1080p.m3u8?app=web\" Yedek7=\"https://tv-trt1.medya.trt.com.tr/master_1440.m3u8\" Yedek8=\"https://vavoo.ahkm.workers.dev/?ID=2346924541a665ce2b020a\" Yedek9=\"http://87.246.54.249:8080/TRT1/index.m3u8\" tvg-id=\"TRT1 HD.tr\" Yedek10=\"https://helga.iptv2022.com/sh/trt_1/tracks-v4a1/mono.m3u8?filter.tracks=a1v1v2v3v4\" Yedek11=\"https://vavoo.to/vavoo-iptv/play/2346924541149e465206c7\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/6/6c/TRT_1_logo_%282012-2021%29.png\" group-title=\"Turkey | Entertainment\",TRT1 (720p)",
+    "name": "TRT 1 (1440p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TRT1.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png\" group-title=\"Turkey | Entertainment\",TRT 1 (1440p)",
     "opts": [],
-    "url": "http://89.187.191.41/TRT-1-HD-TR/video.m3u8",
-    "backups": [
-      "https://tv-trt1.medya.trt.com.tr/master_1440.m3u8",
-      "http://176.65.146.171:9981/stream/channelid/602861748?profile=htsp",
-      "https://tv-trt1.medya.trt.com.tr/master_1080.m3u8",
-      "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/2293/index.m3u8",
-      "http://89.187.191.41/TRT-1-HD-TR/video.m3u8",
-      "https://trt.daioncdn.net/trt-1/master_1080p.m3u8?app=web",
-      "https://vavoo.ahkm.workers.dev/?ID=2346924541a665ce2b020a",
-      "http://87.246.54.249:8080/TRT1/index.m3u8",
-      "https://helga.iptv2022.com/sh/trt_1/tracks-v4a1/mono.m3u8?filter.tracks=a1v1v2v3v4",
-      "https://vavoo.to/vavoo-iptv/play/2346924541149e465206c7"
-    ],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+    "backups": [],
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "Entertainment",
-    "status": "backup",
-    "reason": "Yedek: HTTP 200",
-    "quality": 720,
-    "bandwidth": 4220000,
-    "candidates": 25,
-    "original_url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1440,
+    "bandwidth": 11545600,
+    "candidates": 38
   },
   {
     "name": "TRT 2 G (1440p) [?]",
@@ -2293,7 +2284,7 @@
     "reason": "HTTP 200",
     "quality": 1440,
     "bandwidth": 11545600,
-    "candidates": 15
+    "candidates": 19
   },
   {
     "name": "TRT Belgesel (720p) [?]",
@@ -2323,7 +2314,7 @@
     "reason": "HTTP 200",
     "quality": 1440,
     "bandwidth": 9257600,
-    "candidates": 24
+    "candidates": 36
   },
   {
     "name": "TRT COCUK DIYANET",
@@ -2331,14 +2322,14 @@
     "opts": [],
     "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
     "country": "Turkey",
     "topic": "Kids",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 0,
     "bandwidth": 0,
-    "candidates": 2
+    "candidates": 3
   },
   {
     "name": "TRT EBA ORTAKUL (720p)",
@@ -2383,7 +2374,7 @@
     "reason": "HTTP 200",
     "quality": 1440,
     "bandwidth": 11545600,
-    "candidates": 25
+    "candidates": 37
   },
   {
     "name": "TRT Muzik (1440p)",
@@ -2398,7 +2389,7 @@
     "reason": "HTTP 200",
     "quality": 1440,
     "bandwidth": 11545600,
-    "candidates": 17
+    "candidates": 22
   },
   {
     "name": "TRT Spor G (1440p) [?]",
@@ -2443,7 +2434,7 @@
     "reason": "HTTP 200",
     "quality": 1440,
     "bandwidth": 11545600,
-    "candidates": 17
+    "candidates": 24
   },
   {
     "name": "TurkHaber TV (1080p)",
@@ -2457,22 +2448,22 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2762367,
+    "bandwidth": 2717430,
     "candidates": 6
   },
   {
-    "name": "TV 1 (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"TV 1\" tvg-logo=\"https://i.imgur.com/8CtrYVb.png\" group-title=\"Turkey | General\",TV 1 (720p)",
+    "name": "TV 1 (Turkiye) (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TV1.tr\" tvg-logo=\"https://i.imgur.com/8CtrYVb.png\" group-title=\"Turkey | General\",TV 1 (Turkiye) (720p)",
     "opts": [],
-    "url": "https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8#all",
+    "url": "https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1073180,
+    "bandwidth": 1111994,
     "candidates": 6
   },
   {
@@ -2488,7 +2479,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 3500000,
-    "candidates": 13
+    "candidates": 18
   },
   {
     "name": "TV 8 (1080p)",
@@ -2502,30 +2493,30 @@
       "http://89.36.94.225:80/956bassem/BHrMOpKtyb/1633",
       "https://bcovlive-a.akamaihd.net/ccee7091e86040d18e14cd0efef2a51b/eu-central-1/6415845530001/profile_0/chunklist.m3u8"
     ],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
     "country": "Turkey",
     "topic": "Entertainment",
     "status": "backup",
     "reason": "Yedek: HTTP 200",
     "quality": 1080,
-    "bandwidth": 4570000,
-    "candidates": 28,
+    "bandwidth": 4410000,
+    "candidates": 47,
     "original_url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8"
   },
   {
     "name": "TV 41 (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"TV 41\" tvg-logo=\"https://i.imgur.com/6T472LM.png\" group-title=\"Turkey | General\",TV 41 (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TV41.tr\" tvg-logo=\"https://i.imgur.com/6T472LM.png\" group-title=\"Turkey | General\",TV 41 (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1263814,
-    "candidates": 5
+    "bandwidth": 1237750,
+    "candidates": 2
   },
   {
     "name": "TV 42 (480p)",
@@ -2554,7 +2545,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1805485,
+    "bandwidth": 2111060,
     "candidates": 2
   },
   {
@@ -2570,7 +2561,7 @@
     "reason": "HTTP 200",
     "quality": 1080,
     "bandwidth": 2305600,
-    "candidates": 8
+    "candidates": 10
   },
   {
     "name": "TV Den (576p)",
@@ -2599,22 +2590,22 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 4730963,
-    "candidates": 8
+    "bandwidth": 4820753,
+    "candidates": 10
   },
   {
     "name": "Van 65 TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Van 65 TV\" tvg-logo=\"https://van65tv.com/assets/images/logo/logo.png\" group-title=\"Turkey | General\",Van 65 TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Van65TV.tr\" tvg-logo=\"https://van65tv.com/assets/images/logo/logo.png\" group-title=\"Turkey | General\",Van 65 TV (720p)",
     "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8#all",
+    "url": "https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/tur.m3u",
     "country": "Turkey",
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1282457,
+    "bandwidth": 1324963,
     "candidates": 6
   },
   {
@@ -2751,7 +2742,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2914902,
+    "bandwidth": 3003337,
     "candidates": 1
   },
   {
@@ -2833,17 +2824,17 @@
   },
   {
     "name": "Thaqalayn TV (480p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Thaqalayn TV\" tvg-logo=\"https://i.imgur.com/u02FSgI.png\" group-title=\"Turkey | General\",Thaqalayn TV (480p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"ThaqalaynTV.tr\" tvg-logo=\"https://i.imgur.com/u02FSgI.png\" group-title=\"Turkey | Religious\",Thaqalayn TV (480p)",
     "opts": [],
-    "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8#all",
+    "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
     "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "source": "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "country": "Turkey",
-    "topic": "General",
+    "topic": "Religious",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 480,
-    "bandwidth": 1073904,
+    "bandwidth": 1102704,
     "candidates": 4
   },
   {
@@ -2859,7 +2850,7 @@
     "reason": "HTTP 200",
     "quality": 1440,
     "bandwidth": 11545600,
-    "candidates": 13
+    "candidates": 17
   },
   {
     "name": "Zarok TV Kurtce (1080p)",
@@ -2875,6 +2866,1376 @@
     "quality": 1080,
     "bandwidth": 4122624,
     "candidates": 6
+  },
+  {
+    "name": "TRT (2160p) [?]",
+    "extinf": "#EXTINF:-1 tvg-id=\"TRT 4K.tr\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuf0VbbCYUyd_hUcaxw_iOtp84-aGKdfkvog&s\" group-title=\"Turkey | General\",TRT (2160p) [?]",
+    "opts": [],
+    "url": "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/4001/index.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 2160,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "SHOW TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"SHOW TV.tr\" tvg-logo=\"https://dsmart-static-v2.ercdn.net//resize-width/400/content/E/aM/11889/Thumbnail.png\" group-title=\"Turkey | Entertainment\",SHOW TV (1080p)",
+    "opts": [],
+    "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Entertainment",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2200000,
+    "candidates": 23
+  },
+  {
+    "name": "Tabii (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"Tabii\" tvg-id=\"\" tvg-logo=\"https://cms-tabii-assets.tabii.com/thumbnails/23963_781e9dee-cbd8-491a-b166-0b1df25b3bd0_720.jpeg\" group-title=\"Turkey | Series\",Tabii (1080p)",
+    "opts": [],
+    "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Series",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2800000,
+    "candidates": 4
+  },
+  {
+    "name": "TEVE2 (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"TEVE2 HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/teve2.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | Entertainment\",TEVE2 (1080p)",
+    "opts": [],
+    "url": "https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "country": "Turkey",
+    "topic": "Entertainment",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2200000,
+    "candidates": 12
+  },
+  {
+    "name": "TV 100 (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Tv100.tr\" tvg-name=\"Tv100\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/TV100-953551068.png\" group-title=\"Turkey | General\",TV 100 (720p)",
+    "opts": [],
+    "url": "https://ensonhaber-live.ercdn.net/tv100/tv100_1080p.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 0,
+    "candidates": 15
+  },
+  {
+    "name": "HABERTURK (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"HABERTURK HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haberturk.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | News\",HABERTURK (1080p)",
+    "opts": [],
+    "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2200000,
+    "candidates": 18
+  },
+  {
+    "name": "TRT WORLD (1440p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"ext\" tvg-name=\"TRT WORLD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/trt-world-tr.png\" group-title=\"Turkey | News\",TRT WORLD (1440p)",
+    "opts": [],
+    "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1440,
+    "bandwidth": 11545600,
+    "candidates": 15
+  },
+  {
+    "name": "HABER GLOBAL (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"HaberGlobal.tr\" tvg-name=\"Haber Global\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/ei_1787415067044-removebg-preview.png\" group-title=\"Turkey | News\",HABER GLOBAL (720p)",
+    "opts": [],
+    "url": "https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1500000,
+    "candidates": 14
+  },
+  {
+    "name": "KANAL 33 [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | News\",KANAL 33 [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "KANAL 53",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KANAL 53",
+    "opts": [],
+    "url": "https://kanal53.ozelip.com:3448/hybrid/play.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "KANAL AVRUPA (1080p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KANAL AVRUPA (1080p)",
+    "opts": [],
+    "url": "https://api-tv27.yayin.com.tr/kanalavrupa/index.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 3410000,
+    "candidates": 4
+  },
+  {
+    "name": "KANAL B [?]",
+    "extinf": "#EXTINF:-1 tvg-id=\"Kanalb.tr\" tvg-name=\"Kanal B\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/BackgroundEraser_20260830_151929703.png\" group-title=\"Turkey | News\",KANAL B [?]",
+    "opts": [],
+    "url": "https://tv.kanalb.tr/hls/kanalb/index.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "KANAL PLUS (1080p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KANAL PLUS (1080p)",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 3133471,
+    "candidates": 6
+  },
+  {
+    "name": "KANAL URFA [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KANAL URFA [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "KTV Konya (360p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"KTV Konya\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EKK%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",KTV Konya (360p)",
+    "opts": [],
+    "url": "https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 360,
+    "bandwidth": 1901900,
+    "candidates": 6
+  },
+  {
+    "name": "METROPOL TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",METROPOL TV [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "MUGLA TURK TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",MUGLA TURK TV [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "MUGLA TÜRK TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "TARIM TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",TARIM TV [?]",
+    "opts": [],
+    "url": "https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/index-1080p.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "HTTP 403",
+    "quality": 1080,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "TURK KLINIKLERI TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",TURK KLINIKLERI TV [?]",
+    "opts": [],
+    "url": "http://mn-nl.mncdn.com/turkiyeklinikleri/smil:turkiyeklinikleri/chunklist_b3128000.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "TÜRK KLİNİKLERİ TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "TV 25 [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",TV 25 [?]",
+    "opts": [],
+    "url": "https://cdn-tv25.yayin.com.tr/tv25/tv25/chunklist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "TV 48 [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",TV 48 [?]",
+    "opts": [],
+    "url": "https://ajansplay.com:5443/ULUSALApp/streams/tv48.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "VAN GOLU TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",VAN GOLU TV [?]",
+    "opts": [],
+    "url": "https://cdn1-vangolutv.yayin.com.tr/vangolutv/amlst:vangolutv/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "VRT [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",VRT [?]",
+    "opts": [],
+    "url": "https://vrttv.ozelip.com:3644/multi_web/play_720.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "VTV TURK [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",VTV TURK [?]",
+    "opts": [],
+    "url": "https://ip252.ozelip.com:22524/marstv/marstv/chunklist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "VTV TÜRK",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "VUSLAT TV (720p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",VUSLAT TV (720p)",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1290943,
+    "candidates": 5
+  },
+  {
+    "name": "Rize Turk TV (720p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",Rize Turk TV (720p)",
+    "opts": [],
+    "url": "https://yayin.rizeturk.com:3777/hybrid/play.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "PAZARCIK TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",PAZARCIK TV [?]",
+    "opts": [],
+    "url": "https://pazarciktv.ozelip.net:3962/hybrid/play.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "ORDU BEL TV (1080p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ORDU BEL TV (1080p)",
+    "opts": [],
+    "url": "https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 3960000,
+    "candidates": 6
+  },
+  {
+    "name": "FiNEST TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",FiNEST TV [?]",
+    "opts": [],
+    "url": "http://media.finest.tv/hls/live.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "timeout",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "DAMAR TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",DAMAR TV",
+    "opts": [],
+    "url": "https://tvsms.club/tv.php?kanal=damar&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "ARABESK TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ARABESK TV",
+    "opts": [],
+    "url": "https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "SILA TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",SILA TV",
+    "opts": [],
+    "url": "https://tvsms.club/tv.php?kanal=silatv&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "ZEYNO TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ZEYNO TV",
+    "opts": [],
+    "url": "https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "EZO TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",EZO TV",
+    "opts": [],
+    "url": "https://tvsms.club/tvz.php?kanal=ezo&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "TOP POP TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",TOP POP TV",
+    "opts": [],
+    "url": "https://tvsms.club/tvz.php?kanal=toppop&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "A VIVA TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",A VIVA TV",
+    "opts": [],
+    "url": "https://tvsms.club/tv.php?kanal=vivatv&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "A VİVA TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "ARMA TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ARMA TV",
+    "opts": [],
+    "url": "https://tvsms.club/tvz.php?kanal=arma&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "GENC SMS TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",GENC SMS TV",
+    "opts": [],
+    "url": "https://tvsms.club/tv.php?kanal=genctv&file=.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "ONDE TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ONDE TV [?]",
+    "opts": [],
+    "url": "https://ondetv.ozelip.com.tr:3390/hybrid/play.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "ÖNDE TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "timeout",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "ANADOLUM TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ANADOLUM TV [?]",
+    "opts": [],
+    "url": "https://cdn-engelsiztv.yayin.com.tr/engelsiztv/engelsiztv/chunklist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "SiNEMA 1",
+    "extinf": "#EXTINF:-1 tvg-logo=\"https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png\" group-title=\"Turkey | Movies\",SiNEMA 1",
+    "opts": [],
+    "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Movies",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 480,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "TV 8.5 (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"TV 8.5 HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv8-5.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | Entertainment\",TV 8.5 (1080p)",
+    "opts": [],
+    "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "country": "Turkey",
+    "topic": "Entertainment",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2200000,
+    "candidates": 18
+  },
+  {
+    "name": "TVNET (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TVNET.tr\" tvg-name=\"TVNET\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tvnet-tr.png\" group-title=\"Turkey | News\",TVNET (1080p)",
+    "opts": [],
+    "url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 4447478,
+    "candidates": 13
+  },
+  {
+    "name": "SiNEMA TV [?]",
+    "extinf": "#EXTINF:-1 tvg-id=\"SiNEMA Tv.tr\" tvg-logo=\"https://www.tivibu.com.tr/uploads/ChannelFiles/sinematv_logo_A0CC7C58-E100-4C18-8B8D-BF961C4F785E.png\"  group-title=\"Turkey | Movies\",SiNEMA TV [?]",
+    "opts": [],
+    "url": "http://65.108.239.207/sinema/index.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Movies",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "SiNEMA Aile [?]",
+    "extinf": "#EXTINF:-1 tvg-id=\"SiNEMA Tv Aile.tr\" tvg-logo=\"https://www.tivibu.com.tr/uploads/ChannelFiles/sinemaaile_logo_B2AC3808-8447-4546-80EF-EA50B34D6089.png\" group-title=\"Turkey | Movies\",SiNEMA Aile [?]",
+    "opts": [],
+    "url": "http://65.108.239.207/sinemaaile/index.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Movies",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "SiNEMA Aksiyon [?]",
+    "extinf": "#EXTINF:-1 tvg-id=\"SiNEMA Tv Aksiyon.tr\" tvg-logo=\"https://www.tivibu.com.tr/uploads/ChannelFiles/sinemaaksiyon_logo_ECCA8162-A617-4236-82AD-BE14CFBE4C8D.png\"  group-title=\"Turkey | Movies\",SiNEMA Aksiyon [?]",
+    "opts": [],
+    "url": "http://65.108.239.207/sinemaaksiyon/tracks-v1a1/mono.ts.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Movies",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "Film Screen (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Film Screen.tr\" tvg-logo=\"https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7d58e86c-d38e-4ef5-8ee0-fda0a7e65914.png\" group-title=\"Turkey | Movies\",Film Screen (1080p)",
+    "opts": [],
+    "url": "https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Movies",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 5897200,
+    "candidates": 4
+  },
+  {
+    "name": "SPORTS TV [?]",
+    "extinf": "#EXTINF:1600,SPORTS TV [?]",
+    "opts": [],
+    "url": "https://live.SPORtstv.com.tr/hls/low/SPORtstv_hd/index.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Sports",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "EURO D HD SS (720p)",
+    "extinf": "#EXTINF:60,EURO D HD SS (720p)",
+    "opts": [],
+    "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "AKIT TV [?]",
+    "extinf": "#EXTINF:1800,AKIT TV [?]",
+    "opts": [],
+    "url": "https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 3
+  },
+  {
+    "name": "BENGU TURK",
+    "extinf": "#EXTINF:60,BENGU TURK",
+    "opts": [],
+    "url": "https://tv.ensonhaber.com/benguturk/benguturk_720p.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 6
+  },
+  {
+    "name": "TURKHABER [?]",
+    "extinf": "#EXTINF:16,TURKHABER [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "NR1 (720p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"NR1\" tvg-logo=\"https://i.ibb.co/sybLTBG/nr1.png\" group-title=\"Turkey | General\",NR1 (720p)",
+    "opts": [],
+    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1274489,
+    "candidates": 6
+  },
+  {
+    "name": "KRAL POP",
+    "extinf": "#EXTINF:29,KRAL POP",
+    "opts": [],
+    "url": "http://dygvideo.dygdigital.com/live/hls/kralpop",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200 (HEAD)",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "Ulke TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"ÜLKE.TV.HD.tr\" tvg-name=\"Ülke TV\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ulke-tv-tr.png\" group-title=\"Turkey | News\",Ulke TV (720p)",
+    "opts": [],
+    "url": "https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "original_name": "Ülke TV",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1402856,
+    "candidates": 6
+  },
+  {
+    "name": "EKOL TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"EKOL TV HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ekol-tv.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | News\",EKOL TV (720p)",
+    "opts": [],
+    "url": "https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 3000000,
+    "candidates": 8
+  },
+  {
+    "name": "TH TURK HABER TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | News\",TH TURK HABER TV [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "HABER 61 (720p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | News\",HABER 61 (720p)",
+    "opts": [],
+    "url": "http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 2890800,
+    "candidates": 3
+  },
+  {
+    "name": "NR1 Turk [?]",
+    "extinf": "#EXTINF:-1 tvg-logo=\"\" group-title=\"Other | Music\",NR1 Turk [?]",
+    "opts": [],
+    "url": "https://stream-04.nyc.dailymotion.com/sec(yMMZhXcH3F9vUXdVEAQnDNP3hJ4V2z78wTX4NIALDYw)/dm/3/x67cguc/s/live-0.m3u8",
+    "backups": [],
+    "source": "https://cdnw-onetv.github.io/geoindex.json",
+    "country": "Other",
+    "topic": "Music",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 3
+  },
+  {
+    "name": "NR 1 TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",NR 1 TV",
+    "opts": [],
+    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 3
+  },
+  {
+    "name": "POWER TURK (1080p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",POWER TURK (1080p)",
+    "opts": [],
+    "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 7596000,
+    "candidates": 2
+  },
+  {
+    "name": "TiViTURK [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",TiViTURK [?]",
+    "opts": [],
+    "url": "https://stream.tiviturk.de/live/tiviturk.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "ISVICRE TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ISVICRE TV",
+    "opts": [],
+    "url": "https://i41.ozelip.com:3269/hybrid/play.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "İSVİÇRE TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "DIZI TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | Series\",DIZI TV",
+    "opts": [],
+    "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "DİZİ TV",
+    "country": "Turkey",
+    "topic": "Series",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "SEMERKAND TV (1080p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",SEMERKAND TV (1080p)",
+    "opts": [],
+    "url": "http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2305600,
+    "candidates": 6
+  },
+  {
+    "name": "REHBER TV (720p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",REHBER TV (720p)",
+    "opts": [],
+    "url": "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1487200,
+    "candidates": 4
+  },
+  {
+    "name": "KANAL ON 4 TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KANAL ON 4 TV [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/on4/bant1/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "MUKABELE TV (1080p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",MUKABELE TV (1080p)",
+    "opts": [],
+    "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2105474,
+    "candidates": 4
+  },
+  {
+    "name": "Al QURAN KAREEM - KABE CANLI [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | Religious\",Al QURAN KAREEM - KABE CANLI [?]",
+    "opts": [],
+    "url": "https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Religious",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "BODRUM KENT TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",BODRUM KENT TV [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/bodrumkenttv/bant1/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "BURSA LiNE TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",BURSA LiNE TV [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "DERiN TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",DERiN TV [?]",
+    "opts": [],
+    "url": "https://cdn1-derintv.yayin.com.tr/derintv/derintv/chunklist_w1486394141_b1796000.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "Dim TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"DimTV.tr\" tvg-name=\"Dim TV\" tvg-country=\"TR\" tvg-language=\"Turkish\" tvg-logo=\"https://i.imgur.com/X4QFDhk.png\" group-title=\"Turkey | News\" x-tier=\"community\" x-status=\"verified\" x-quality=\"720p\",Dim TV (720p)",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/countries/tr.m3u",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1328756,
+    "candidates": 5
+  },
+  {
+    "name": "ERCIYES TV (720p)",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",ERCIYES TV (720p)",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "ERCİYES TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 2776882,
+    "candidates": 4
+  },
+  {
+    "name": "GRT GAZIANTEP TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | News\",GRT GAZIANTEP TV",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "GRT GAZİANTEP TV",
+    "country": "Turkey",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "Gurbet 24 TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"Gurbet 24 TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EG2T%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",Gurbet 24 TV (1080p)",
+    "opts": [],
+    "url": "http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 1942600,
+    "candidates": 4
+  },
+  {
+    "name": "IZMIR TIME 35 TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"İZMİR TIME 35 TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3E%C4%B0T3%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",IZMIR TIME 35 TV (1080p)",
+    "opts": [],
+    "url": "https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "original_name": "İZMİR TIME 35 TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 4305769,
+    "candidates": 4
+  },
+  {
+    "name": "IKRA TV",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",IKRA TV",
+    "opts": [],
+    "url": "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "İKRA TV",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "KARDELEN TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KARDELEN TV [?]",
+    "opts": [],
+    "url": "https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "TOKAT TV [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",TOKAT TV [?]",
+    "opts": [],
+    "url": "https://cdn-tokattv.yayin.com.tr/tokattv/tokattv/chunklist.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: ConnectionError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 2
+  },
+  {
+    "name": "BELEMTURK [?]",
+    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",BELEMTURK [?]",
+    "opts": [],
+    "url": "https://edge.socialsmart.tv/belemturktv/bant1/chunks.m3u8",
+    "backups": [],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "original_name": "BELEMTÜRK",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "kept-unknown",
+    "reason": "خطای شبکه: SSLError",
+    "quality": 0,
+    "bandwidth": 0,
+    "candidates": 4
+  },
+  {
+    "name": "NR1 FASHION ONE (720p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"NR1 FASHION ONE\" tvg-logo=\"https://i.ibb.co/HV0x9JZ/fashion-one.png\" group-title=\"Turkey | General\",NR1 FASHION ONE (720p)",
+    "opts": [],
+    "url": "http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 1578824,
+    "candidates": 4
+  },
+  {
+    "name": "A2 (1080p)",
+    "extinf": "#EXTINF:-1 Yedek=\"http://stream.tvcdn.net/eglence/a2.m3u8\" Yedek2=\"http://95.174.71.114/TR-A2/index.m3u8\" Yedek3=\"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8\" Yedek4=\"http://89.187.191.41/A2-HD-TR/video.m3u8\" Yedek5=\"https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8\" tvg-id=\"A2 HD.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/tr/e/e8/A2_logosu.jpg\" group-title=\"Turkey | Series\",A2 (1080p)",
+    "opts": [],
+    "url": "http://89.187.191.41/A2-HD-TR/video.m3u8",
+    "backups": [
+      "http://stream.tvcdn.net/eglence/a2.m3u8",
+      "http://95.174.71.114/TR-A2/index.m3u8",
+      "http://89.187.191.41/A2-HD-TR/video.m3u8",
+      "https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8"
+    ],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Series",
+    "status": "backup",
+    "reason": "Yedek: HTTP 200",
+    "quality": 1080,
+    "bandwidth": 4540000,
+    "candidates": 14,
+    "original_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8"
+  },
+  {
+    "name": "TLC (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"Tlc.tr\" tvg-name=\"Tlc tv\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/dfkb47c-ad6b340f-7b45-4330-b683-e1ecdbce7cbb-2363553490.jpg\" group-title=\"Turkey | Entertainment\",TLC (720p)",
+    "opts": [],
+    "url": "http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
+    "country": "Turkey",
+    "topic": "Entertainment",
+    "status": "live",
+    "reason": "HTTP 200 (HEAD)",
+    "quality": 720,
+    "bandwidth": 0,
+    "candidates": 7
+  },
+  {
+    "name": "TAGESSCHAU 24 (720p)",
+    "extinf": "#EXTINF:-1 Yedek1=\"https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master-720p-3328.m3u8\" Yedek2=\"https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8\" tvg-id=\"tagesschau24.de\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/2/20/Tagesschau24_Cornerlogo.png\" group-title=\"Other | News\",TAGESSCHAU 24 (720p)",
+    "opts": [],
+    "url": "https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8",
+    "backups": [
+      "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master-720p-3328.m3u8"
+    ],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Other",
+    "topic": "News",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 720,
+    "bandwidth": 4224000,
+    "candidates": 4
+  },
+  {
+    "name": "NDR (1080p)",
+    "extinf": "#EXTINF:-1 Yedek1=\"http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/15181/index.m3u8\" Yedek2=\"https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/d/de/NDR_Dachmarke.png\" group-title=\"Turkey | General\",NDR (1080p)",
+    "opts": [],
+    "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
+    "backups": [
+      "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/15181/index.m3u8"
+    ],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 6520800,
+    "candidates": 4
+  },
+  {
+    "name": "MAKKAH TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"MAKKAH TV\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJCVPXXnt4LxrLpCI6sRKfYu0bZkjHUg1WkQ&s\" group-title=\"Turkey | General\",MAKKAH TV (1080p)",
+    "opts": [],
+    "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8#all",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 3794563,
+    "candidates": 5
+  },
+  {
+    "name": "MADINAH TV (360p)",
+    "extinf": "#EXTINF:-1 Yedek1=\"https://cdn22lhr.tamashaweb.com:8087/jazzauth/SaudiSunnah(NW)-abr/playlist.m3u8\" Yedek2=\"https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8\" tvg-logo=\"https://e7.pngegg.com/pngimages/758/259/png-clipart-medina-mecca-television-channel-streaming-media-others-miscellaneous-television.png\" group-title=\"Turkey | General\",MADINAH TV (360p)",
+    "opts": [],
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+    "backups": [
+      "https://cdn22lhr.tamashaweb.com:8087/jazzauth/SaudiSunnah(NW)-abr/playlist.m3u8",
+      "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"
+    ],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "General",
+    "status": "backup",
+    "reason": "Yedek: HTTP 200",
+    "quality": 384,
+    "bandwidth": 861360,
+    "candidates": 7,
+    "original_url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3.m3u8"
+  },
+  {
+    "name": "TRT SPOR (720p)",
+    "extinf": "#EXTINF:-1 Yedek=\"http://78.128.125.60:9980/play/a01n/index.m3u8\" Yedek2=\"https://helga.iptv2022.com/sh/trt_spor/tracks-v3a1/mono.m3u8?filter.tracks=a1v1v2v3v4\" Yedek3=\"https://iptv-worker.mark-clark.workers.dev/?ID=20\" Yedek4=\"http://31.222.206.98/8827/tracks-v1a1/mono.ts.m3u8?token=test\" Yedek5=\"https://trn03.tulix.tv/gt-trtspor1/index.m3u8\" Yedek6=\"http://176.65.146.171:9981/stream/channelid/835819132?profile=htsp\" Yedek7=\"http://85.209.248.3:9897/trt3spor\" tvg-id=\"TRT SPOR HD.tr\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNu1KowYW0Ywy_-lMPzCvLGBMUaNIUAUIcwGGX1iLjHzhRclixpxWjf4lLG9QeYDPg754&usqp=CAU\" group-title=\"Turkey | Sports\",TRT SPOR (720p)",
+    "opts": [],
+    "url": "https://helga.iptv2022.com/sh/trt_spor/tracks-v3a1/mono.m3u8?filter.tracks=a1v1v2v3v4",
+    "backups": [
+      "http://78.128.125.60:9980/play/a01n/index.m3u8",
+      "https://helga.iptv2022.com/sh/trt_spor/tracks-v3a1/mono.m3u8?filter.tracks=a1v1v2v3v4",
+      "https://iptv-worker.mark-clark.workers.dev/?ID=20",
+      "http://31.222.206.98/8827/tracks-v1a1/mono.ts.m3u8?token=test",
+      "https://trn03.tulix.tv/gt-trtspor1/index.m3u8",
+      "http://85.209.248.3:9897/trt3spor"
+    ],
+    "source": "https://onureroz.com/indirmeler/turk/index.m3u",
+    "country": "Turkey",
+    "topic": "Sports",
+    "status": "backup",
+    "reason": "Yedek: HTTP 200",
+    "quality": 720,
+    "bandwidth": 40000,
+    "candidates": 21,
+    "original_url": "http://176.65.146.171:9981/stream/channelid/835819132?profile=htsp"
   },
   {
     "name": "4Kurd (2160p)",
@@ -2963,7 +4324,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1842128,
+    "bandwidth": 1865254,
     "candidates": 7
   },
   {
@@ -3368,7 +4729,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 486,
-    "bandwidth": 6395384,
+    "bandwidth": 6519088,
     "candidates": 3
   },
   {
@@ -3488,7 +4849,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1587213,
+    "bandwidth": 3451768,
     "candidates": 3
   },
   {
@@ -3593,7 +4954,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 576,
-    "bandwidth": 2310000,
+    "bandwidth": 2320000,
     "candidates": 2
   },
   {
@@ -3743,7 +5104,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1550126,
+    "bandwidth": 1516620,
     "candidates": 5
   },
   {
@@ -3902,17 +5263,17 @@
   },
   {
     "name": "IRIB 4 (576p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"IRIB4.ir\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_TV4_logo.svg/960px-IRIB_TV4_logo.svg.png\" group-title=\"Iran | Documentary\",IRIB 4 (576p)",
+    "extinf": "#EXTINF:-1 tvg-logo=\"\" group-title=\"Iran | Documentary\",IRIB 4 (576p)",
     "opts": [],
-    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
+    "url": "https://ncdn.telewebion.net/tv4/live/playlist.m3u8",
     "backups": [],
-    "source": "https://iptv-org.github.io/iptv/languages/fas.m3u",
+    "source": "https://cdnw-onetv.github.io/geoindex.json",
     "country": "Iran",
     "topic": "Documentary",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 576,
-    "bandwidth": 1900000,
+    "bandwidth": 1515800,
     "candidates": 6
   },
   {
@@ -3931,18 +5292,18 @@
     "candidates": 5
   },
   {
-    "name": "Omid (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"IRIBOmid.ir\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png\" group-title=\"Iran | Kids\",Omid (1080p)",
+    "name": "IRIB Omid (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"IRIBOmid.ir\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png\" group-title=\"Iran | Kids\",IRIB Omid (1080p)",
     "opts": [],
-    "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
     "backups": [],
     "source": "https://iptv-org.github.io/iptv/languages/fas.m3u",
     "country": "Iran",
     "topic": "Kids",
     "status": "live",
     "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2756600,
+    "quality": 1082,
+    "bandwidth": 3170000,
     "candidates": 4
   },
   {
@@ -4227,7 +5588,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 2246912,
+    "bandwidth": 2189496,
     "candidates": 2
   },
   {
@@ -4441,21 +5802,6 @@
     "candidates": 4
   },
   {
-    "name": "Omid Iran",
-    "extinf": "#EXTINF:-1 tvg-id=\"OmideIranTV.us\" tvg-logo=\"https://i.imgur.com/CeMf68L.png\" group-title=\"Persian | Entertainment\",Omid Iran",
-    "opts": [],
-    "url": "https://oitnhls.wns.live/hls/stream.m3u8",
-    "backups": [],
-    "source": "https://iptv-org.github.io/iptv/languages/fas.m3u",
-    "country": "Persian",
-    "topic": "Entertainment",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
     "name": "OXIR TV",
     "extinf": "#EXTINF:-1 tvg-id=\"OXIRTV.ir\" tvg-logo=\"https://i.imgur.com/MGMhUDx.png\" group-title=\"Iran | Entertainment\",OXIR TV",
     "opts": [],
@@ -4512,7 +5858,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 3340208,
+    "bandwidth": 8429318,
     "candidates": 3
   },
   {
@@ -4542,7 +5888,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 3880000,
+    "bandwidth": 4340000,
     "candidates": 2
   },
   {
@@ -4947,7 +6293,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3100000,
+    "bandwidth": 3250000,
     "candidates": 5
   },
   {
@@ -5209,15 +6555,15 @@
     "name": "Tamasha (1080p)",
     "extinf": "#EXTINF:-1 tvg-id=\"Tamasha.ir\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png\" group-title=\"Iran | Series\",Tamasha (1080p)",
     "opts": [],
-    "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
     "backups": [],
     "source": "https://iptv-org.github.io/iptv/languages/fas.m3u",
     "country": "Iran",
     "topic": "Series",
     "status": "live",
     "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2756600,
+    "quality": 1082,
+    "bandwidth": 3380000,
     "candidates": 7
   },
   {
@@ -5282,17 +6628,17 @@
   },
   {
     "name": "Tin TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"TinTV.us\" tvg-chno=\"10026\" tvg-name=\"Tin TV\" tvg-logo=\"https://i.imgur.com/hMqGs94.png\" tvg-country=\"US\" tvg-language=\"fas\" group-title=\"Persian | Entertainment\" nexus-score=\"100\",Tin TV (720p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"TinTV.us\" tvg-logo=\"https://i.imgur.com/hMqGs94.png\" group-title=\"Persian | Entertainment\",Tin TV (720p)",
     "opts": [],
-    "url": "https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8",
+    "url": "https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8",
     "backups": [],
-    "source": "https://dearbulut.github.io/iptv/playlists/language/fas.m3u",
+    "source": "https://iptv-org.github.io/iptv/languages/fas.m3u",
     "country": "Persian",
     "topic": "Entertainment",
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1672650,
+    "bandwidth": 1588577,
     "candidates": 6
   },
   {
@@ -5506,7 +6852,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 576,
-    "bandwidth": 1390000,
+    "bandwidth": 1780000,
     "candidates": 3
   },
   {
@@ -5657,7 +7003,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1751063,
+    "bandwidth": 1749382,
     "candidates": 3
   },
   {
@@ -6096,7 +7442,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 4022698,
+    "bandwidth": 3980586,
     "candidates": 1
   },
   {
@@ -6308,6 +7654,22 @@
     "quality": 576,
     "bandwidth": 1515800,
     "candidates": 2
+  },
+  {
+    "name": "Omid (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"IRIB Omid\" tvg-logo=\"https://i.imgur.com/s9iUe1l.png\" tvg-id=\"IRIBOmid.ir\" tvg-chno=\"16\" tvg-country=\"IR\" group-title=\"Iran | Kids\",Omid (1080p)",
+    "opts": [],
+    "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iran.m3u8",
+    "original_name": "IRIB Omid Ⓢ",
+    "country": "Iran",
+    "topic": "Kids",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2756600,
+    "candidates": 1
   },
   {
     "name": "Palestine [?]",
@@ -6568,21 +7930,6 @@
     "candidates": 1
   },
   {
-    "name": "TRT World (1440p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"TRT World\" tvg-logo=\"https://i.imgur.com/JEA2xpv.png\" tvg-id=\"TRTWorld.tr\" tvg-chno=\"12\" tvg-country=\"TR\" group-title=\"Turkey | News\",TRT World (1440p)",
-    "opts": [],
-    "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1440,
-    "bandwidth": 11545600,
-    "candidates": 11
-  },
-  {
     "name": "TRT EBA Ilkokul (720p)",
     "extinf": "#EXTINF:-1 tvg-name=\"TRT EBA Ilkokul\" tvg-logo=\"https://i.imgur.com/wDvZfk8.png\" tvg-chno=\"14\" tvg-country=\"TR\" group-title=\"Turkey | Kids\",TRT EBA Ilkokul (720p)",
     "opts": [],
@@ -6644,6 +7991,21 @@
     "candidates": 1
   },
   {
+    "name": "IRIB Tamasha (1080p)",
+    "extinf": "#EXTINF:-1 tvg-name=\"IRIB Tamasha\" tvg-logo=\"https://i.imgur.com/YffSCWH.png\" tvg-id=\"Tamasha.ir\" tvg-chno=\"17\" tvg-country=\"IR\" group-title=\"Iran | Series\",IRIB Tamasha (1080p)",
+    "opts": [],
+    "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+    "backups": [],
+    "source": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_iran.m3u8",
+    "country": "Iran",
+    "topic": "Series",
+    "status": "live",
+    "reason": "HTTP 200",
+    "quality": 1080,
+    "bandwidth": 2756600,
+    "candidates": 1
+  },
+  {
     "name": "Al-Alam News Network S (576p)",
     "extinf": "#EXTINF:-1 tvg-name=\"Al-Alam News Network\" tvg-logo=\"https://i.imgur.com/UbD0Ndr.png\" tvg-id=\"AlalamNewsChannel.ir\" tvg-chno=\"12\" tvg-country=\"IR\" group-title=\"Iran | News\",Al-Alam News Network S (576p)",
     "opts": [],
@@ -6676,51 +8038,6 @@
     "candidates": 1
   },
   {
-    "name": "ULKE TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"UlkeTV.tr\" tvg-name=\"Ulke TV\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/BackgroundEraser_20260822_074454126.png\" group-title=\"Turkey | News\",ULKE TV (720p)",
-    "opts": [],
-    "url": "https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1403232,
-    "candidates": 5
-  },
-  {
-    "name": "TVNET (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"TVNET.tr\" tvg-name=\"TVNET\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tvnet-tr.png\" group-title=\"Turkey | News\",TVNET (1080p)",
-    "opts": [],
-    "url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 4483724,
-    "candidates": 8
-  },
-  {
-    "name": "HABERTURK (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"HABERTURK HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/haberturk.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | News\",HABERTURK (1080p)",
-    "opts": [],
-    "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2200000,
-    "candidates": 10
-  },
-  {
     "name": "SEMERKAND (720p)",
     "extinf": "#EXTINF:-1 tvg-id=\"SemerkandTV.tr\" tvg-name=\"Semerkand Tv\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/1787378147567.jpg\" group-title=\"Turkey | General\",SEMERKAND (720p)",
     "opts": [],
@@ -6751,36 +8068,6 @@
     "candidates": 1
   },
   {
-    "name": "HABER GLOBAL (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"HaberGlobal.tr\" tvg-name=\"Haber Global\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/ei_1787415067044-removebg-preview.png\" group-title=\"Turkey | News\",HABER GLOBAL (720p)",
-    "opts": [],
-    "url": "https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1500000,
-    "candidates": 11
-  },
-  {
-    "name": "TV 100 (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"Tv100.tr\" tvg-name=\"Tv100\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/TV100-953551068.png\" group-title=\"Turkey | General\",TV 100 (720p)",
-    "opts": [],
-    "url": "https://ensonhaber-live.ercdn.net/tv100/tv100_1080p.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 0,
-    "candidates": 10
-  },
-  {
     "name": "FLASH HABER (720p)",
     "extinf": "#EXTINF:-1 tvg-id=\"flashhaber.tr\" tvg-name=\"Flash Haber\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logo-v4-49838623.png\" group-title=\"Turkey | News\",FLASH HABER (720p)",
     "opts": [],
@@ -6794,21 +8081,6 @@
     "quality": 720,
     "bandwidth": 0,
     "candidates": 1
-  },
-  {
-    "name": "AKIT TV (720p) [?]",
-    "extinf": "#EXTINF:-1 tvg-id=\"Akittv.tr\" tvg-name=\"Akit Tv\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/akit.png\" group-title=\"Turkey | News\",AKIT TV (720p) [?]",
-    "opts": [],
-    "url": "https://akit-tv-yayin-linki.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 720,
-    "bandwidth": 0,
-    "candidates": 2
   },
   {
     "name": "FM TV [?]",
@@ -6826,21 +8098,6 @@
     "candidates": 1
   },
   {
-    "name": "TLC (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"Tlc.tr\" tvg-name=\"Tlc tv\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/dfkb47c-ad6b340f-7b45-4330-b683-e1ecdbce7cbb-2363553490.jpg\" group-title=\"Turkey | Entertainment\",TLC (720p)",
-    "opts": [],
-    "url": "http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
-    "country": "Turkey",
-    "topic": "Entertainment",
-    "status": "live",
-    "reason": "HTTP 200 (HEAD)",
-    "quality": 720,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
     "name": "TV 5 [?]",
     "extinf": "#EXTINF:-1 tvg-id=\"Tv5.tr\" tvg-name=\"Tv 5\" tvg-logo=\"\" group-title=\"Turkey | General\",TV 5 [?]",
     "opts": [],
@@ -6856,34 +8113,19 @@
     "candidates": 1
   },
   {
-    "name": "KON TV [?]",
-    "extinf": "#EXTINF:-1 tvg-id=\"Kontv.tr\" tvg-name=\"Kon tv\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/kontv-logo-26656D89C2-seeklogo.com.png\" group-title=\"Turkey | General\",KON TV [?]",
+    "name": "KON TV",
+    "extinf": "#EXTINF:-1 tvg-id=\"Kontv.tr\" tvg-name=\"Kon tv\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/kontv-logo-26656D89C2-seeklogo.com.png\" group-title=\"Turkey | General\",KON TV",
     "opts": [],
     "url": "https://canli.kontv.com.tr/live/kontv.m3u8",
     "backups": [],
     "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
     "country": "Turkey",
     "topic": "General",
-    "status": "kept-unknown",
-    "reason": "timeout",
+    "status": "live",
+    "reason": "HTTP 200",
     "quality": 0,
-    "bandwidth": 0,
+    "bandwidth": 1,
     "candidates": 1
-  },
-  {
-    "name": "KANAL B [?]",
-    "extinf": "#EXTINF:-1 tvg-id=\"Kanalb.tr\" tvg-name=\"Kanal B\" tvg-logo=\"https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/logos/BackgroundEraser_20260830_151929703.png\" group-title=\"Turkey | News\",KANAL B [?]",
-    "opts": [],
-    "url": "https://tv.kanalb.tr/hls/kanalb/index.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/Olcayyk12/Turksat-4A/main/kanal_listesi.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
   },
   {
     "name": "ALEM FM",
@@ -6943,7 +8185,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 3170000,
+    "bandwidth": 3050000,
     "candidates": 1
   },
   {
@@ -7018,7 +8260,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1991608,
+    "bandwidth": 2008320,
     "candidates": 1
   },
   {
@@ -7066,7 +8308,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3760000,
+    "bandwidth": 4010000,
     "candidates": 1
   },
   {
@@ -7081,7 +8323,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 6550000,
+    "bandwidth": 6470000,
     "candidates": 1
   },
   {
@@ -7158,21 +8400,6 @@
     "quality": 1080,
     "bandwidth": 1000000,
     "candidates": 1
-  },
-  {
-    "name": "Show TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"ShowTV.tr\" tvg-logo=\"https://i.imgur.com/1l7SCCu.png\" group-title=\"Turkey | Entertainment\",Show TV (1080p)",
-    "opts": [],
-    "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hesenrustamli/az-iptv/main/playlist.m3u",
-    "country": "Turkey",
-    "topic": "Entertainment",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2200000,
-    "candidates": 14
   },
   {
     "name": "NTV (1080p)",
@@ -7295,7 +8522,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1000000,
+    "bandwidth": 1020000,
     "candidates": 1
   },
   {
@@ -7355,7 +8582,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 6280000,
+    "bandwidth": 9320000,
     "candidates": 1
   },
   {
@@ -7400,7 +8627,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 9100000,
+    "bandwidth": 9230000,
     "candidates": 1
   },
   {
@@ -7449,8 +8676,8 @@
     "candidates": 1
   },
   {
-    "name": "FUEL TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"FUELTV.pt\" tvg-logo=\"https://i.imgur.com/I8mviBy.png\" group-title=\"Other | Sports\",FUEL TV (720p)",
+    "name": "FUEL TV (1080p)",
+    "extinf": "#EXTINF:-1 tvg-id=\"FUELTV.pt\" tvg-logo=\"https://i.imgur.com/I8mviBy.png\" group-title=\"Other | Sports\",FUEL TV (1080p)",
     "opts": [],
     "url": "https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8",
     "backups": [],
@@ -7459,8 +8686,8 @@
     "topic": "Sports",
     "status": "live",
     "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 2657600,
+    "quality": 1080,
+    "bandwidth": 4716800,
     "candidates": 1
   },
   {
@@ -7550,7 +8777,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 3963260,
+    "bandwidth": 3979012,
     "candidates": 1
   },
   {
@@ -7655,7 +8882,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 576,
-    "bandwidth": 2550000,
+    "bandwidth": 2330000,
     "candidates": 1
   },
   {
@@ -7880,7 +9107,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 576,
-    "bandwidth": 3940000,
+    "bandwidth": 2670000,
     "candidates": 1
   },
   {
@@ -7895,7 +9122,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 576,
-    "bandwidth": 3650000,
+    "bandwidth": 3560000,
     "candidates": 1
   },
   {
@@ -8637,7 +9864,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 360,
-    "bandwidth": 558964,
+    "bandwidth": 540228,
     "candidates": 1
   },
   {
@@ -8969,7 +10196,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2533400,
+    "bandwidth": 2439093,
     "candidates": 1
   },
   {
@@ -9258,181 +10485,6 @@
     "candidates": 2
   },
   {
-    "name": "A VIVA TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"A VİVA TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAVT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",A VIVA TV",
-    "opts": [],
-    "url": "https://tvsms.club/tv.php?kanal=vivatv&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "A VİVA TV",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "A2 (1080p)",
-    "extinf": "#EXTINF:-1 Yedek=\"http://stream.tvcdn.net/eglence/a2.m3u8\" Yedek2=\"http://95.174.71.114/TR-A2/index.m3u8\" Yedek3=\"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8\" Yedek4=\"http://89.187.191.41/A2-HD-TR/video.m3u8\" Yedek5=\"https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8\" tvg-id=\"A2 HD.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/tr/e/e8/A2_logosu.jpg\" group-title=\"Turkey | Series\",A2 (1080p)",
-    "opts": [],
-    "url": "http://89.187.191.41/A2-HD-TR/video.m3u8",
-    "backups": [
-      "http://stream.tvcdn.net/eglence/a2.m3u8",
-      "http://95.174.71.114/TR-A2/index.m3u8",
-      "http://89.187.191.41/A2-HD-TR/video.m3u8",
-      "https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8"
-    ],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "Series",
-    "status": "backup",
-    "reason": "Yedek: HTTP 200",
-    "quality": 1080,
-    "bandwidth": 4570000,
-    "candidates": 9,
-    "original_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8"
-  },
-  {
-    "name": "Al QURAN KAREEM - KABE CANLI [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Al QURAN KAREEM - KABE CANLI\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAQK%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | Religious\",Al QURAN KAREEM - KABE CANLI [?]",
-    "opts": [],
-    "url": "https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "Religious",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "ARABESK TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"ARABESK TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",ARABESK TV",
-    "opts": [],
-    "url": "https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "ARMA TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"ARMA TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EAT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",ARMA TV",
-    "opts": [],
-    "url": "https://tvsms.club/tvz.php?kanal=arma&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "BELEMTURK [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"BELEMTÜRK\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EBEL%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",BELEMTURK [?]",
-    "opts": [],
-    "url": "https://edge.socialsmart.tv/belemturktv/bant1/chunks.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "BELEMTÜRK",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Bodrum Kent TV [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Bodrum Kent TV\" tvg-logo=\"https://static.daktilo.com/sites/1600/uploads/2024/07/27/social.png\" group-title=\"Turkey | General\",Bodrum Kent TV [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/bodrumkenttv/bant1/chunks.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "BRUKSEL TURK [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"BRÜKSEL TÜRK\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EBT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",BRUKSEL TURK [?]",
-    "opts": [],
-    "url": "https://live.euromediacenter.com/brukselturk/tracks-v1a1/mono.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "BRÜKSEL TÜRK",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "DAMAR TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"DAMAR TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EDT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",DAMAR TV",
-    "opts": [],
-    "url": "https://tvsms.club/tv.php?kanal=damar&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Dim TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"DimTV.tr\" tvg-name=\"Dim TV\" tvg-country=\"TR\" tvg-language=\"Turkish\" tvg-logo=\"https://i.imgur.com/X4QFDhk.png\" group-title=\"Turkey | News\" x-tier=\"community\" x-status=\"verified\" x-quality=\"720p\",Dim TV (720p)",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/countries/tr.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1031960,
-    "candidates": 4
-  },
-  {
-    "name": "DIZI TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"DİZİ TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EDT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | Series\",DIZI TV",
-    "opts": [],
-    "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "DİZİ TV",
-    "country": "Turkey",
-    "topic": "Series",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
     "name": "Ekol Sports",
     "extinf": "#EXTINF:-1 tvg-name=\"Ekol Sports\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png\" group-title=\"Turkey | Sports\",Ekol Sports",
     "opts": [],
@@ -9448,1140 +10500,6 @@
     "candidates": 2
   },
   {
-    "name": "EKOL TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"EKOL TV HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/ekol-tv.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | News\",EKOL TV (720p)",
-    "opts": [],
-    "url": "https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 3000000,
-    "candidates": 7
-  },
-  {
-    "name": "Erciyes TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Erciyes TV\" tvg-logo=\"https://s.erciyestv.com.tr/dosya/logo/erciyes-tv-og.jpg\" group-title=\"Turkey | General\",Erciyes TV (720p)",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 2756989,
-    "candidates": 3
-  },
-  {
-    "name": "EZO TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"EZO TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EET%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",EZO TV",
-    "opts": [],
-    "url": "https://tvsms.club/tvz.php?kanal=ezo&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "Film Screen (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Film Screen HD\" tvg-logo=\"https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/7d58e86c-d38e-4ef5-8ee0-fda0a7e65914.png\" group-title=\"Turkey | Movies\",Film Screen (1080p)",
-    "opts": [],
-    "url": "https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "Movies",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 5897200,
-    "candidates": 3
-  },
-  {
-    "name": "Gaziantep GRT TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"Gaziantep GRT TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EGGT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | News\",Gaziantep GRT TV",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "GENC SMS TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"GENC SMS TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EGST%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",GENC SMS TV",
-    "opts": [],
-    "url": "https://tvsms.club/tv.php?kanal=genctv&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Gurbet 24 TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Gurbet 24 TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EG2T%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",Gurbet 24 TV (1080p)",
-    "opts": [],
-    "url": "http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 1945900,
-    "candidates": 3
-  },
-  {
-    "name": "HUR TV [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"HÜR TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EHT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",HUR TV [?]",
-    "opts": [],
-    "url": "https://live.euromediacenter.com/hurtv/tracks-v1a1/mono.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "HÜR TV",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "IKRA TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"İKRA TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3E%C4%B0T%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",IKRA TV",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "İKRA TV",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "ISVICRE TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"İSVİÇRE TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3E%C4%B0T%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",ISVICRE TV",
-    "opts": [],
-    "url": "https://i41.ozelip.com:3269/hybrid/play.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "İSVİÇRE TV",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "IZMIR TIME 35 TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"İZMİR TIME 35 TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3E%C4%B0T3%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",IZMIR TIME 35 TV (1080p)",
-    "opts": [],
-    "url": "https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "İZMİR TIME 35 TV",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 4293084,
-    "candidates": 3
-  },
-  {
-    "name": "Kanal 19 [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal 19\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%2090%22%20width%3D%22160%22%20height%3D%2290%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g19%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b91c1c%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23dc2626%22%2F%3E%3C%2Fdefs%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22url(%23g19)%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2236%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2216%22%20fill%3D%22%23ffffff%22%20letter-spacing%3D%223%22%3EKANAL%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2268%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2230%22%20fill%3D%22%23fef08a%22%3E19%3C%2Ftext%3E%3C%2Fsvg%3E\" group-title=\"Turkey | General\",Kanal 19 [?]",
-    "opts": [],
-    "url": "https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Kanal 33 [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal 33\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-33-tr.png\" group-title=\"Turkey | News\",Kanal 33 [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "Kanal 34 [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal 34\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EK3%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",Kanal 34 [?]",
-    "opts": [],
-    "url": "https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "Kanal 53",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal 53\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EK5%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",Kanal 53",
-    "opts": [],
-    "url": "https://kanal53.ozelip.com:3448/hybrid/play.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "Kanal Ada (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal Ada\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EKA%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",Kanal Ada (720p)",
-    "opts": [],
-    "url": "http://145.239.58.133:28008/kanalada/kanalada/sec-f5-v1-a1.m3u8?app=supersatforum#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 874275,
-    "candidates": 3
-  },
-  {
-    "name": "Kanal Plus (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal Plus\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%2090%22%20width%3D%22160%22%20height%3D%2290%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22gplus%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230f172a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231e293b%22%2F%3E%3C%2Fdefs%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22url(%23gplus)%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2244%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2219%22%20fill%3D%22%23ffffff%22%20letter-spacing%3D%222%22%3EKANAL%3C%2Ftext%3E%3Ctext%20x%3D%2282%25%22%20y%3D%2252%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2228%22%20fill%3D%22%2338bdf8%22%3E%2B%3C%2Ftext%3E%3C%2Fsvg%3E\" group-title=\"Turkey | General\",Kanal Plus (1080p)",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 3461308,
-    "candidates": 4
-  },
-  {
-    "name": "Kanal Urfa [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Kanal Urfa\" tvg-logo=\"https://www.kanalurfa.com/upload/masaustu.png\" group-title=\"Turkey | General\",Kanal Urfa [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "KTV Konya (360p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"KTV Konya\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EKK%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",KTV Konya (360p)",
-    "opts": [],
-    "url": "https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 360,
-    "bandwidth": 2000900,
-    "candidates": 4
-  },
-  {
-    "name": "MADINAH TV (360p)",
-    "extinf": "#EXTINF:-1 Yedek1=\"https://cdn22lhr.tamashaweb.com:8087/jazzauth/SaudiSunnah(NW)-abr/playlist.m3u8\" Yedek2=\"https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8\" tvg-logo=\"https://e7.pngegg.com/pngimages/758/259/png-clipart-medina-mecca-television-channel-streaming-media-others-miscellaneous-television.png\" group-title=\"Other | General\",MADINAH TV (360p)",
-    "opts": [],
-    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
-    "backups": [
-      "https://cdn22lhr.tamashaweb.com:8087/jazzauth/SaudiSunnah(NW)-abr/playlist.m3u8",
-      "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"
-    ],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "backup",
-    "reason": "Yedek: HTTP 200",
-    "quality": 384,
-    "bandwidth": 861360,
-    "candidates": 4,
-    "original_url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3.m3u8"
-  },
-  {
-    "name": "MAKKAH TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"MAKKAH TV\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJCVPXXnt4LxrLpCI6sRKfYu0bZkjHUg1WkQ&s\" group-title=\"Turkey | General\",MAKKAH TV (1080p)",
-    "opts": [],
-    "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 3791134,
-    "candidates": 3
-  },
-  {
-    "name": "VUSLAT TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Malatya Vuslat TV\" tvg-logo=\"https://vuslattv.com.tr/uploads/logo/logo_66bdb4352c7ab7-60769650.png\" group-title=\"Turkey | General\",VUSLAT TV (720p)",
-    "opts": [],
-    "url": "https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1328190,
-    "candidates": 2
-  },
-  {
-    "name": "METROPOL TV [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"METROPOL TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",METROPOL TV [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "Mugla Turk TV [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Muğla Türk TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMTT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",Mugla Turk TV [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "original_name": "Muğla Türk TV",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "MUKABELE TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"MUKABELE TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EMT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",MUKABELE TV (1080p)",
-    "opts": [],
-    "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2105474,
-    "candidates": 3
-  },
-  {
-    "name": "NR1 (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"NR1\" tvg-logo=\"https://i.ibb.co/sybLTBG/nr1.png\" group-title=\"Turkey | Music\",NR1 (720p)",
-    "opts": [],
-    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "Music",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1276294,
-    "candidates": 4
-  },
-  {
-    "name": "NR1 FASHION ONE (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"NR1 FASHION ONE\" tvg-logo=\"https://i.ibb.co/HV0x9JZ/fashion-one.png\" group-title=\"Turkey | General\",NR1 FASHION ONE (720p)",
-    "opts": [],
-    "url": "http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1669816,
-    "candidates": 3
-  },
-  {
-    "name": "Ordu Bel TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Ordu Bel TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EOBT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",Ordu Bel TV (1080p)",
-    "opts": [],
-    "url": "https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 4170000,
-    "candidates": 4
-  },
-  {
-    "name": "Rehber TV (720p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Rehber TV\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/rehber-tv-tr.png\" group-title=\"Turkey | General\",Rehber TV (720p)",
-    "opts": [],
-    "url": "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 1645600,
-    "candidates": 3
-  },
-  {
-    "name": "Rize Turk TV (720p)",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",Rize Turk TV (720p)",
-    "opts": [],
-    "url": "https://yayin.rizeturk.com:3777/hybrid/play.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "SAGLIK CHANEL [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"SAGLIK CHANEL\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3ESC%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",SAGLIK CHANEL [?]",
-    "opts": [],
-    "url": "https://live.euromediacenter.com/saglikchannel/tracks-v1a1/mono.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "Semerkand TV (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"Semerkand TV\" tvg-logo=\"https://i.imgur.com/UVGGrQd.png\" group-title=\"Turkey | General\",Semerkand TV (1080p)",
-    "opts": [],
-    "url": "http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2305600,
-    "candidates": 5
-  },
-  {
-    "name": "SILA TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"SILA TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EST%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",SILA TV",
-    "opts": [],
-    "url": "https://tvsms.club/tv.php?kanal=silatv&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Sinema 1",
-    "extinf": "#EXTINF:-1 tvg-name=\"Sinema 1\" tvg-logo=\"https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png\" group-title=\"Turkey | Movies\",Sinema 1",
-    "opts": [],
-    "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "Movies",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 480,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Sinema Aile [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Sinema Aile\" tvg-logo=\"https://www.tivibu.com.tr/uploads/ChannelFiles/sinemaaile_logo_B2AC3808-8447-4546-80EF-EA50B34D6089.png\" group-title=\"Turkey | Movies\",Sinema Aile [?]",
-    "opts": [],
-    "url": "http://65.108.239.207/sinemaaile/index.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "Movies",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Sinema TV [?]",
-    "extinf": "#EXTINF:-1 tvg-name=\"Sinema TV\" tvg-logo=\"https://www.tivibu.com.tr/uploads/ChannelFiles/sinematv_logo_A0CC7C58-E100-4C18-8B8D-BF961C4F785E.png\" group-title=\"Turkey | Movies\",Sinema TV [?]",
-    "opts": [],
-    "url": "http://65.108.239.207/sinema/index.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "Movies",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "Tabii (1080p)",
-    "extinf": "#EXTINF:-1 tvg-id=\"TABİİ.tr\" tvg-name=\"Tabii\" tvg-logo=\"https://cms-tabii-assets.tabii.com/thumbnails/23963_781e9dee-cbd8-491a-b166-0b1df25b3bd0_720.jpeg\" group-title=\"Turkey | Series\",Tabii (1080p)",
-    "opts": [],
-    "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "Series",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2800000,
-    "candidates": 3
-  },
-  {
-    "name": "TEVE2 (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"TEVE2 HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/teve2.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | Entertainment\",TEVE2 (1080p)",
-    "opts": [],
-    "url": "https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "Entertainment",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2200000,
-    "candidates": 7
-  },
-  {
-    "name": "TOP POP TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"TOP POP TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3ETPT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",TOP POP TV",
-    "opts": [],
-    "url": "https://tvsms.club/tvz.php?kanal=toppop&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "TRT SPOR (720p)",
-    "extinf": "#EXTINF:-1 Yedek=\"http://78.128.125.60:9980/play/a01n/index.m3u8\" Yedek2=\"https://helga.iptv2022.com/sh/trt_spor/tracks-v3a1/mono.m3u8?filter.tracks=a1v1v2v3v4\" Yedek3=\"https://iptv-worker.mark-clark.workers.dev/?ID=20\" Yedek4=\"http://31.222.206.98/8827/tracks-v1a1/mono.ts.m3u8?token=test\" Yedek5=\"https://trn03.tulix.tv/gt-trtspor1/index.m3u8\" Yedek6=\"http://176.65.146.171:9981/stream/channelid/835819132?profile=htsp\" Yedek7=\"http://85.209.248.3:9897/trt3spor\" tvg-id=\"TRT SPOR HD.tr\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNu1KowYW0Ywy_-lMPzCvLGBMUaNIUAUIcwGGX1iLjHzhRclixpxWjf4lLG9QeYDPg754&usqp=CAU\" group-title=\"Turkey | Sports\",TRT SPOR (720p)",
-    "opts": [],
-    "url": "https://helga.iptv2022.com/sh/trt_spor/tracks-v3a1/mono.m3u8?filter.tracks=a1v1v2v3v4",
-    "backups": [
-      "http://78.128.125.60:9980/play/a01n/index.m3u8",
-      "https://helga.iptv2022.com/sh/trt_spor/tracks-v3a1/mono.m3u8?filter.tracks=a1v1v2v3v4",
-      "https://iptv-worker.mark-clark.workers.dev/?ID=20",
-      "http://31.222.206.98/8827/tracks-v1a1/mono.ts.m3u8?token=test",
-      "https://trn03.tulix.tv/gt-trtspor1/index.m3u8",
-      "http://85.209.248.3:9897/trt3spor"
-    ],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "Sports",
-    "status": "backup",
-    "reason": "Yedek: HTTP 200",
-    "quality": 720,
-    "bandwidth": 40000,
-    "candidates": 14,
-    "original_url": "http://176.65.146.171:9981/stream/channelid/835819132?profile=htsp"
-  },
-  {
-    "name": "TV 8.5 (1080p)",
-    "extinf": "#EXTINF:-1 tvg-name=\"TV 8.5 HD\" tvg-logo=\"https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/tv8-5.png\" tvg-country=\"TR\" tvg-language=\"tur\" group-title=\"Turkey | Entertainment\",TV 8.5 (1080p)",
-    "opts": [],
-    "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "Entertainment",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 2200000,
-    "candidates": 11
-  },
-  {
-    "name": "ZEYNO TV",
-    "extinf": "#EXTINF:-1 tvg-name=\"ZEYNO TV\" tvg-logo=\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EZT%3C/text%3E%3C/svg%3E\" group-title=\"Turkey | General\",ZEYNO TV",
-    "opts": [],
-    "url": "https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8#all",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 4
-  },
-  {
-    "name": "TRT (2160p) [?]",
-    "extinf": "#EXTINF:-1 tvg-id=\"TRT 4K.tr\" tvg-logo=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuf0VbbCYUyd_hUcaxw_iOtp84-aGKdfkvog&s\" group-title=\"Turkey | General\",TRT (2160p) [?]",
-    "opts": [],
-    "url": "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/4001/index.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 2160,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "KANAL AVRUPA (1080p)",
-    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KANAL AVRUPA (1080p)",
-    "opts": [],
-    "url": "https://api-tv27.yayin.com.tr/kanalavrupa/index.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 3030000,
-    "candidates": 2
-  },
-  {
-    "name": "TARIM TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",TARIM TV [?]",
-    "opts": [],
-    "url": "https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/index-1080p.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "HTTP 403",
-    "quality": 1080,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "TURK KLINIKLERI TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",TURK KLINIKLERI TV [?]",
-    "opts": [],
-    "url": "http://mn-nl.mncdn.com/turkiyeklinikleri/smil:turkiyeklinikleri/chunklist_b3128000.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "original_name": "TÜRK KLİNİKLERİ TV",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "TV 25 [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",TV 25 [?]",
-    "opts": [],
-    "url": "https://cdn-tv25.yayin.com.tr/tv25/tv25/chunklist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "TV 48 [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",TV 48 [?]",
-    "opts": [],
-    "url": "https://ajansplay.com:5443/ULUSALApp/streams/tv48.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "VAN GOLU TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",VAN GOLU TV [?]",
-    "opts": [],
-    "url": "https://cdn1-vangolutv.yayin.com.tr/vangolutv/amlst:vangolutv/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "VRT [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",VRT [?]",
-    "opts": [],
-    "url": "https://vrttv.ozelip.com:3644/multi_web/play_720.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "VTV TURK [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",VTV TURK [?]",
-    "opts": [],
-    "url": "https://ip252.ozelip.com:22524/marstv/marstv/chunklist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "original_name": "VTV TÜRK",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "PAZARCIK TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",PAZARCIK TV [?]",
-    "opts": [],
-    "url": "https://pazarciktv.ozelip.net:3962/hybrid/play.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "FiNEST TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",FiNEST TV [?]",
-    "opts": [],
-    "url": "http://media.finest.tv/hls/live.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "timeout",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "ONDE TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",ONDE TV [?]",
-    "opts": [],
-    "url": "https://ondetv.ozelip.com.tr:3390/hybrid/play.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "original_name": "ÖNDE TV",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "timeout",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "ANADOLUM TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",ANADOLUM TV [?]",
-    "opts": [],
-    "url": "https://cdn-engelsiztv.yayin.com.tr/engelsiztv/engelsiztv/chunklist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "SiNEMA Aksiyon [?]",
-    "extinf": "#EXTINF:-1 tvg-id=\"SiNEMA Tv Aksiyon.tr\" tvg-logo=\"https://www.tivibu.com.tr/uploads/ChannelFiles/sinemaaksiyon_logo_ECCA8162-A617-4236-82AD-BE14CFBE4C8D.png\"  group-title=\"Turkey | Movies\",SiNEMA Aksiyon [?]",
-    "opts": [],
-    "url": "http://65.108.239.207/sinemaaksiyon/tracks-v1a1/mono.ts.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "Movies",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "SPORTS TV [?]",
-    "extinf": "#EXTINF:1600,SPORTS TV [?]",
-    "opts": [],
-    "url": "https://live.SPORtstv.com.tr/hls/low/SPORtstv_hd/index.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "Sports",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 720,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "EURO D HD SS (720p)",
-    "extinf": "#EXTINF:60,EURO D HD SS (720p)",
-    "opts": [],
-    "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "BENGU TURK",
-    "extinf": "#EXTINF:60,BENGU TURK",
-    "opts": [],
-    "url": "https://tv.ensonhaber.com/benguturk/benguturk_720p.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 0,
-    "candidates": 3
-  },
-  {
-    "name": "TURKHABER [?]",
-    "extinf": "#EXTINF:16,TURKHABER [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "KRAL POP",
-    "extinf": "#EXTINF:29,KRAL POP",
-    "opts": [],
-    "url": "http://dygvideo.dygdigital.com/live/hls/kralpop",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200 (HEAD)",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "TH TURK HABER TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Turkey | News\",TH TURK HABER TV [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "HABER 61 (720p)",
-    "extinf": "#EXTINF:-1 group-title=\"Turkey | News\",HABER 61 (720p)",
-    "opts": [],
-    "url": "http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 2890800,
-    "candidates": 2
-  },
-  {
-    "name": "NR 1 TURK",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",NR 1 TURK",
-    "opts": [],
-    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "NR 1 TV",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",NR 1 TV",
-    "opts": [],
-    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 2
-  },
-  {
-    "name": "POWER TURK (1080p)",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",POWER TURK (1080p)",
-    "opts": [],
-    "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 7596000,
-    "candidates": 1
-  },
-  {
-    "name": "TiViTURK [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",TiViTURK [?]",
-    "opts": [],
-    "url": "https://stream.tiviturk.de/live/tiviturk.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "KANAL ON 4 TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Turkey | General\",KANAL ON 4 TV [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/on4/bant1/chunks.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Turkey",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "BURSA LiNE TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",BURSA LiNE TV [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "DERiN TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",DERiN TV [?]",
-    "opts": [],
-    "url": "https://cdn1-derintv.yayin.com.tr/derintv/derintv/chunklist_w1486394141_b1796000.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "KARDELEN TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",KARDELEN TV [?]",
-    "opts": [],
-    "url": "https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: SSLError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "TOKAT TV [?]",
-    "extinf": "#EXTINF:-1 group-title=\"Other | General\",TOKAT TV [?]",
-    "opts": [],
-    "url": "https://cdn-tokattv.yayin.com.tr/tokattv/tokattv/chunklist.m3u8",
-    "backups": [],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "kept-unknown",
-    "reason": "خطای شبکه: ConnectionError",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "TAGESSCHAU 24 (720p)",
-    "extinf": "#EXTINF:-1 Yedek1=\"https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master-720p-3328.m3u8\" Yedek2=\"https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8\" tvg-id=\"tagesschau24.de\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/2/20/Tagesschau24_Cornerlogo.png\" group-title=\"Other | News\",TAGESSCHAU 24 (720p)",
-    "opts": [],
-    "url": "https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8",
-    "backups": [
-      "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master-720p-3328.m3u8"
-    ],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "News",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 720,
-    "bandwidth": 4224000,
-    "candidates": 2
-  },
-  {
-    "name": "NDR (1080p)",
-    "extinf": "#EXTINF:-1 Yedek1=\"http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/15181/index.m3u8\" Yedek2=\"https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/d/de/NDR_Dachmarke.png\" group-title=\"Other | General\",NDR (1080p)",
-    "opts": [],
-    "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
-    "backups": [
-      "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/15181/index.m3u8"
-    ],
-    "source": "https://raw.githubusercontent.com/hayatiptv/iptv/master/index.m3u",
-    "country": "Other",
-    "topic": "General",
-    "status": "live",
-    "reason": "HTTP 200",
-    "quality": 1080,
-    "bandwidth": 6520800,
-    "candidates": 2
-  },
-  {
     "name": "Afroturk TV (1080p)",
     "extinf": "#EXTINF:-1 tvg-id=\"AfroturkTV.tr\" tvg-chno=\"7901\" tvg-name=\"Afroturk TV\" tvg-logo=\"https://i.imgur.com/fWlLvRA.png\" tvg-country=\"TR\" tvg-language=\"eng;fra\" group-title=\"Turkey | General\" nexus-score=\"100\",Afroturk TV (1080p)",
     "opts": [],
@@ -10593,7 +10511,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1625057,
+    "bandwidth": 1689935,
     "candidates": 2
   },
   {
@@ -10608,7 +10526,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 4494704,
+    "bandwidth": 4662099,
     "candidates": 1
   },
   {
@@ -10734,7 +10652,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1695760,
+    "bandwidth": 1431808,
     "candidates": 2
   },
   {
@@ -10749,7 +10667,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1861157,
+    "bandwidth": 1879259,
     "candidates": 2
   },
   {
@@ -10879,7 +10797,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 3644129,
+    "bandwidth": 106645,
     "candidates": 1
   },
   {
@@ -11486,7 +11404,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1355104,
+    "bandwidth": 1345704,
     "candidates": 1
   },
   {
@@ -11520,7 +11438,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 5080000,
+    "bandwidth": 4780000,
     "candidates": 1
   },
   {
@@ -11550,7 +11468,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 5137062,
+    "bandwidth": 5148823,
     "candidates": 1
   },
   {
@@ -11565,7 +11483,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3145866,
+    "bandwidth": 2278560,
     "candidates": 1
   },
   {
@@ -11704,7 +11622,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1550152,
+    "bandwidth": 1319391,
     "candidates": 1
   },
   {
@@ -11719,7 +11637,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 1737590,
+    "bandwidth": 1740175,
     "candidates": 1
   },
   {
@@ -12051,7 +11969,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3037328,
+    "bandwidth": 4005904,
     "candidates": 1
   },
   {
@@ -12066,7 +11984,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 3042592,
+    "bandwidth": 3887088,
     "candidates": 1
   },
   {
@@ -12081,7 +11999,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 4779348,
+    "bandwidth": 4728890,
     "candidates": 1
   },
   {
@@ -12126,7 +12044,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 6721376,
+    "bandwidth": 5708432,
     "candidates": 1
   },
   {
@@ -12141,7 +12059,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 7670400,
+    "bandwidth": 6461184,
     "candidates": 1
   },
   {
@@ -12171,7 +12089,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 868108,
+    "bandwidth": 886683,
     "candidates": 1
   },
   {
@@ -12186,7 +12104,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 5069489,
+    "bandwidth": 5020601,
     "candidates": 1
   },
   {
@@ -12831,7 +12749,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2308790,
+    "bandwidth": 2243529,
     "candidates": 1
   },
   {
@@ -12846,7 +12764,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 720,
-    "bandwidth": 2407177,
+    "bandwidth": 2503263,
     "candidates": 1
   },
   {
@@ -12861,7 +12779,7 @@
     "status": "live",
     "reason": "HTTP 200",
     "quality": 1080,
-    "bandwidth": 1189125,
+    "bandwidth": 1171580,
     "candidates": 1
   },
   {
@@ -12952,21 +12870,6 @@
     "topic": "General",
     "status": "live",
     "reason": "HTTP 200",
-    "quality": 0,
-    "bandwidth": 0,
-    "candidates": 1
-  },
-  {
-    "name": "Solh Sports TV [?]",
-    "extinf": "#EXTINF:-1 tvg-logo=\"\" group-title=\"Other | Sports\",Solh Sports TV [?]",
-    "opts": [],
-    "url": "https://stream.snexus.co/live/SN_WILDLIFE/index.m3u8",
-    "backups": [],
-    "source": "https://cdnw-onetv.github.io/geoindex.json",
-    "country": "Other",
-    "topic": "Sports",
-    "status": "kept-unknown",
-    "reason": "timeout",
     "quality": 0,
     "bandwidth": 0,
     "candidates": 1
